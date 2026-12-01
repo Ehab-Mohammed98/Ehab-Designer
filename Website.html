@@ -1,393 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <script src="https://kit.fontawesome.com/62edd5cf92.js" crossorigin="anonymous"></script>
-
-    <link rel="stylesheet" href="Css/styles.css">
-    <link rel="stylesheet" href="Css/styles1.css">
-    <title>Ehab Design |  Web Designer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ehab Designer | Web & Graphic Design Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
 
-<!-- ================= HEADER ================= -->
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">Ehab <span>Designer</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="btn btn-primary">Request Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-<header>
-
-    <a href="#" class="logo">Ehab Design</a>
-
-    <nav class="navigtion">
-
-        <a href="index.html">Service</a>
-
-        <a href="#oiogfoigogoetgo">Project</a>
-
-        <a href="#contact">Contact</a>
-<a class="main-btn" href="froom.html">  Requst Now </a>
-    </nav>
-
-</header><!-- ================= MAIN ================= --><!-- ================= ABOUT / SERVICE DESCRIPTION ================= -->
-
-<section class="about" id="about">
-
-    <h2 class="title">
-        About My Services 
-    </h2>
-
-    <div class="">
-
-        <p>
-
-            I am a Web Designer passionate about
-            transforming ideas into creative and professional
-            visual experiences. I work on a variety of design
-            projects, combining creativity, simplicity and
-            modern design principles to deliver designs that
-            communicate the idea clearly and effectively.
-
-            <br><br>
-
-         We design modern, fast, and fully responsive websites for all devices, with a strong focus on usability,
-            user experience, and professional appearance. Our services include landing page design, complete website development, 
-            database integration, and connecting websites with APIs and external services.
-
-
-            <br><br>
-
-            My goal is to provide every project with a unique
-            visual style that reflects the client's identity
-            and helps their brand stand out.
-
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Welcome to Ehab Designer</p>
+        <h1>Design Your Future Today</h1>
+        <p class="hero-subtitle">
+          Crafting responsive websites and distinctive brand identities that elevate your digital presence.
         </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#contact" class="btn btn-outline">Start a Project</a>
+        </div>
+      </div>
+    </section>
 
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">My Services</h2>
+        <div class="grid-2">
+          <article class="card service-card">
+            <h3>Website Design</h3>
+            <p>Specialized responsive website design for all devices, focused on clean code and a seamless user experience.</p>
+            <a href="#projects" class="btn btn-secondary">View Web Work</a>
+          </article>
+
+          <article class="card service-card">
+            <h3>Graphic Design</h3>
+            <p>Comprehensive visual content, logos, and print materials tailored to align with and strengthen your brand identity.</p>
+            <a href="#projects" class="btn btn-secondary">View Graphic Work</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="grid-3">
+          <article class="card project-card">
+            <img src="images/business-card.jpg" alt="Business card design for Examination Announcement" loading="lazy" />
+            <div class="card-body">
+              <span class="tag">Print Design</span>
+              <h3>Business Card Design</h3>
+              <p>Announcement of Examinations</p>
+              <a href="#" class="card-link">View Project →</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="images/social-media.jpg" alt="Cultural Day social media campaign graphics" loading="lazy" />
+            <div class="card-body">
+              <span class="tag">Social Media</span>
+              <h3>Cultural Day Campaign</h3>
+              <p>Social Media Visual Content</p>
+              <a href="#" class="card-link">View Project →</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="images/logo-company.jpg" alt="Corporate logo and visual identity mockup" loading="lazy" />
+            <div class="card-body">
+              <span class="tag">Brand Identity</span>
+              <h3>Company Logo Identity</h3>
+              <p>Professional visual identity system for businesses</p>
+              <a href="#" class="card-link">View Project →</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="images/dev-books.jpg" alt="Dev Books results announcement layout" loading="lazy" />
+            <div class="card-body">
+              <span class="tag">Editorial & Web</span>
+              <h3>Dev Books</h3>
+              <p>Announcement of Results Portal</p>
+              <a href="#" class="card-link">Visit Page →</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="images/sports-day.jpg" alt="Sports Day event website interface" loading="lazy" />
+            <div class="card-body">
+              <span class="tag">Web Design</span>
+              <h3>Sports Day Website</h3>
+              <p>Event showcase and interactive schedule</p>
+              <a href="#" class="card-link">Visit Website →</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img src="images/code-saad.jpg" alt="Code Saad web platform preview" loading="lazy" />
+            <div class="card-body">
+              <span class="tag">Web Development</span>
+              <h3>Code Saad</h3>
+              <p>Educational web platform and resources</p>
+              <a href="#" class="card-link">Visit Website →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Let's Work Together</h2>
+        <div class="grid-2 contact-grid">
+          <div class="card contact-card">
+            <h3>Phone & WhatsApp</h3>
+            <a href="tel:+966569060751">+966 56 906 0751</a>
+          </div>
+          <div class="card contact-card">
+            <h3>Email</h3>
+            <a href="mailto:eabuleyaman@gmail.com">eabuleyaman@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Ehab Abuelyaman. All rights reserved.</p>
     </div>
-
-</section>
-
-
-<!-- ================= PROJECTS ================= -->
-
-<section class="projects" id="oiogfoigogoetgo">
-
-    <h2 class="title">
-        My Projects
-    </h2>
-
-    <div class="content">
-
-
-        <!-- PROJECT 1 -->
-
-        <div class="project-card">
-
-            <div class="project-image">
-
-                <img src="images/YouTube.png" alt="Announcement of Examinations">
-
-            </div>
-
-            <div class="project-info">
-
-                <p class="project-category">
-                    Announcement of Examinations
-                </p>
-
-                <strong class="project-title">
-
-                    <span>
-                        YouTube Page Design
-                    </span>
-
-                    <a href="https://ehab-mohammed98.github.io/Youtube/" class="more-details">vist Website </a>
-
-                </strong>
-
-            </div>
-
-        </div>
-
-
-        <!-- PROJECT 2 -->
-
-        <div class="project-card">
-
-            <div class="project-image">
-
-                <img src="images/Code Saad .png" alt="Cultural Day">
-
-            </div>
-
-            <div class="project-info">
-
-                <p class="project-category">
-                    Cultural Day
-                </p>
-
-                <strong class="project-title">
-
-                    <span>
-                      Code Saad Design
-                    </span>
-
-                    <a href="https://ehab-mohammed98.github.io/SaadCode/" class="more-details">
-Vist Websit                    </a>
-
-                </strong>
-
-            </div>
-
-        </div>
-
-
-        <!-- PROJECT 3 -->
-
-        <div class="project-card">
-
-            <div class="project-image">
-
-                <img src="images/Abu-Anan.png" alt="Honors Ceremony">
-
-            </div>
-
-            <div class="project-info">
-
-                <p class="project-category">
-                    Honors Ceremony
-                </p>
-
-                <strong class="project-title">
-
-                    <span>
-                 Abu-Anan Designer
-                    </span>
-
-                    <a href="https://ehab-mohammed98.github.io/AbuAnan/" class="more-details">
-Viste Websit                    </a>
-
-                </strong>
-
-            </div>
-
-        </div>
-
-
-        <!-- PROJECT 4 -->
-
-        <div class="project-card">
-
-            <div class="project-image">
-
-                <img src="images/ShihabCoffe.png" alt="Announcement of Results">
-
-            </div>
-
-            <div class="project-info">
-
-                <p class="project-category">
-                    Announcement of Results
-                </p>
-
-                <strong class="project-title">
-
-                    <span>
-                     Shihab Cofe Design
-                    </span>
-
-                    <a href="https://ehab-mohammed98.github.io/Shihab-Cafe/" class="more-details">
-                        More details
-                    </a>
-
-                </strong>
-
-            </div>
-
-        </div>
-
-        <!-- PROJECT 5 -->
-
-        <div class="project-card">
-
-            <div class="project-image">
-
-                <img src="images/Alryan School.jpg" alt="Announcement of Results" >
-
-            </div>
-
-            <div class="project-info">
-
-                <p class="project-category">
-                    World Arabic Language Day
-                </p>
-
-                <strong class="project-title">
-
-                    <span>
-Database Integration Consulting & Design                    </span>
-
-                    <a href="https://ehab-mohammed98.github.io/Ryan/" class="more-details">
-                        More details
-                    </a>
-
-                </strong>
-
-            </div>
-
-        </div>
-
-
-        <!-- PROJECT 6-->
-
-        <div class="project-card">
-
-            <div class="project-image">
-
-                <img src="images/BARQ EXPRESS.jpg" alt="Cultural Day">
-
-            </div>
-
-            <div class="project-info">
-
-                <p class="project-category">
-                    Cultural Day
-                </p>
-
-                <strong class="project-title">
-
-                    <span>
-                      Code Saad Design
-                    </span>
-
-                    <a href="https://ehab-mohammed98.github.io/Barq-Express/#home" class="more-details">
-Vist Websit                    </a>
-
-                </strong>
-
-            </div>
-
-        </div>
-        
-
-    </div>
-
-</section>
-
-
-<!-- ================= CONTACT ================= -->
-
-<section class="cards content" id="contact">
-
-    <h2 class="title">
-        Let's Work Together
-    </h2>
-
-    <div class="content">
-
-
-        <!-- PHONE -->
-
-        <div class="card">
-
-            <div class="icon">
-
-                <i class="fas fa-phone"></i>
-
-            </div>
-
-            <div class="info">
-
-                <h3>
-                    Phone
-                </h3>
-
-                <p>
-                    <a href="https://wa.me/966569060751">
-                        +966 569 060 751
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- EMAIL -->
-
-        <div class="card">
-
-            <div class="icon">
-
-                <i class="fas fa-envelope"></i>
-
-            </div>
-
-            <div class="info">
-
-                <h3>
-                    Email
-                </h3>
-
-                <p>
-
-                    <a href="mailto:eabuleyaman@gmail.com">
-
-                        eabuleyaman@gmail.com
-
-                    </a>
-
-                </p>
-
-            </div>
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-<!-- ================= FOOTER ================= -->
-
-<footer class="footer">
-
-    <p class="footer-title">
-
-        Copyrights © 2026
-
-        <span>
-            Ehab Design
-        </span>
-
-    </p>
-
-
-    <div class="social-icons">
-
-        <a href="https://www.facebook.com/share/14qPc9TDyNh/">
-            <i class="fab fa-facebook-f"></i>
-        </a>
-
-        <a href="https://x.com/EhabMohamed85">
-            <i class="fab fa-x-twitter"></i>
-        </a>
-
-        <a href="https://www.linkedin.com/in/ehab-abu-elyaman-838b85245">
-            <i class="fab fa-linkedin"></i>
-        </a>
-
-        <a href="https://www.instagram.com/ehabdesigner98">
-            <i class="fab fa-instagram"></i>
-        </a>
-
-    </div>
-
-</footer>
-
+  </footer>
 
 </body>
 </html>
-```
