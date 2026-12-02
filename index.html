@@ -1,210 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://kit.fontawesome.com/62edd5cf92.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="Css/styles.css">
-    <title>Ehab Desine</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الموقع الشخصي | الاسم الكامل</title>
+  <!-- خط Cairo من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<header>
-  <a href="#" class="logo"> Ehab Designe</a>
-  <nav class="navigtion">
-      <nav class="navigtion">
-         <a href="#SSS">Service</a>
-         <a href="#oiogfoigogoetgo">Project</a>
-         <a href="#contact">Contact</a>
-         <a class="main-btn" href="froom.html">Requst Now</a>
+
+  <!-- الشريط العلوي -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">الاسم<span>.</span></a>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#work">الأعمال</a>
+        <a href="#process">كيف أعمل</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="#lab">الاهتمامات والمسودات</a>
       </nav>
-     
-</header>
-
-<section class="main">
-  <div>
-    <h2>Welcome To Page, Ehab Designe <br> <span>Design your future today</span></h2>
-    <h3>Unleash your potential with exceptional education for all ages</h3>
-    <a href="froom.html"  class="main-btn" id="#oiogfoigogoetgo"> Requst Now </a>
-    <div class="social-icons">
-      <a href="https://www.facebook.com/share/14qPc9TDyNh/">
-        <i class="fa-brands fa-facebook-f"></i></a>
-      <a href="https://x.com/EhabMohamed85">
-        <i class="fa-brands fa-x-twitter"></i></a>
-      <a href="https://www.linkedin.com/in/ehab-abu-elyaman-838b85245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
-        <i class="fa-brands fa-linkedin"></i></i></a>
-      <a href="https://www.instagram.com/ehabdesigner98?igsi=ZHdveXdzMWNmZ2Jk">
-        <i class="fa-brands fa-instagram"></i></a>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="تبديل المظهر" title="تبديل الوضع الليلي/النهاري">
+          🌙
+        </button>
+      </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-    <section class="services" id="SSS">
-        <!-- البطاقة الأولى -->
-        <div class="card">
-       <i class="fa-solid fa-code"></i>
-   <h2>WEBSITE DESIGNER</h2>
-            <p>
-                Specialized website design for all devices, with a user-friendly experience.
-            </p>
-            <a href="Website.html" class="btn">
-                VIEW
-            </a>
-
+  <main>
+    <!-- 1. المسار البصري والتجريبي: الواجهة العلوية + بطاقة التعريف -->
+    <section class="hero container">
+      <div class="profile-card">
+        <div class="status-badge">
+          <span class="dot"></span>
+          متاح لاستقبال مشاريع جديدة
         </div>
-
-
-        <!-- البطاقة الثانية -->
-        <div class="card">
-            <i class="fa-solid fa-pen"></i>
-            <h2>GRAPHIC DESIGNER </h2>
-
-            <p>
-                I provide graphic design services and a wide range of visual content, creating diverse designs that align with and complement the project’s
-                brand identity.
-            </p>
-
-            <a href="Graphic.html" class="btn">
-                VIEW
-            </a>
-
+        <h1>أهلاً، أنا <span class="highlight">[اسمك هنا]</span> — أصمّم وأطوّر تجارب رقمية واضحة وفعّالة.</h1>
+        <p class="hero-desc">
+          أساعد أصحاب المشاريع والجهات على تحويل أفكارهم إلى واجهات ويب سريعة وهويات بصرية متماسكة، بخطوات واضحة ونتائج قابلة للقياس.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">استعراض الأعمال</a>
+          <button id="copyEmailBtn" class="btn btn-secondary" data-email="hello@example.com">
+            <span id="copyText">نسخ البريد الإلكتروني</span>
+          </button>
         </div>
-    </div>
+      </div>
     </section>
-    
-<section class="projects" id="oiogfoigogoetgo">
-  <h2 class="title"> Some My Project </h2>
-  <div class="content">
-      <div class="project-card">
-          <div class="project-image">
-             <img src="images/BUSSINES CARD/كرت 4(1).jfif">>
-          </div>
-          <div class="project-info">
-              <p class="project-category">Announcement of Examinations</p>
-              <strong class="project-title">
-                  <span>Designe Bussines Card</span>
-                  <a href="View 3.html" class="more-details">More details</a>
-              </strong>
-          </div>
+
+    <!-- 2. مسار جذب العملاء: مختارات من الأعمال -->
+    <section id="work" class="section container">
+      <div class="section-header">
+        <h2>أعمال مختارة</h2>
+        <p>نماذج من مشاريع تجمع بين وضوح التجربة وجودة التنفيذ.</p>
       </div>
 
-      <div class="project-card">
-          <div class="project-image">
-              <img src="images/1.png" />
+      <div class="grid-2">
+        <article class="card project-card">
+          <div class="project-meta">تصميم وتطوير واجهات • 2026</div>
+          <h3>بوابة القبول والتسجيل الرقمية</h3>
+          <p>إعادة بناء تجربة تسجيل الطلاب بالكامل لتقليل خطوات الإدخال وتحسين التجاوب على الجوال بنسبة كبيرة.</p>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
           </div>
-          <div class="project-info">
-              <p class="project-category">Cultural Day</p>
-              <strong class="project-title">
-                  <span> Designe Social Medai </span>
-                  <a href="View8.html
-                     " class="more-details">Vist Page</a>
-              </strong>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-meta">هوية بصرية ومحتوى • 2026</div>
+          <h3>الهوية البصرية لمعرض تقني</h3>
+          <p>تصميم نظام بصري مرن يشمل الشعار والمطبوعات والرسوم التوضيحية الرقمية المتوافقة مع رسالة الحدث.</p>
+          <div class="tags">
+            <span>تصميم هويات</span>
+            <span>رسوم توضيحية</span>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. مسار جذب العملاء: رحلة "كيف أعمل" -->
+    <section id="process" class="section container">
+      <div class="section-header">
+        <h2>كيف أعمل معك؟</h2>
+        <p>مسار واضح من 4 خطوات يضمن الشفافية من أول رسالة حتى التسليم.</p>
       </div>
 
-      <div class="project-card">
-          <div class="project-image">
-              <img src="images/logo .png" />
-          </div>
-          <div class="project-info">
-              <p class="project-category"> Introduce your company through a professional visual identity design. </p>
-              <strong class="project-title">
-                  <span>Designe Logo Company</span>
-                  <a href="View.html" class="more-details">Viset Page </a>
-              </strong>
-          </div>
+      <div class="grid-4">
+        <div class="card step-card">
+          <span class="step-num">01</span>
+          <h3>فهم الاحتياج</h3>
+          <p>نحدد الهدف من المشروع، الجمهور المستهدف، والمخرجات المطلوبة بدقة.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">02</span>
+          <h3>التخطيط والهيكلة</h3>
+          <p>رسم تصور أولي للصفحات أو المسار البصري واعتماد الجدول الزمني.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">03</span>
+          <h3>التنفيذ والمراجعة</h3>
+          <p>بناء النسخة الفعلية مع جولات مراجعة منظمة لضمان مطابقة التوقعات.</p>
+        </div>
+        <div class="card step-card">
+          <span class="step-num">04</span>
+          <h3>التسليم والدعم</h3>
+          <p>تسليم الملفات النهائية أو نشر الموقع مع شرح طريقة الإدارة والتحديث.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. مسار جذب العملاء: الأسئلة الشائعة الصريحة -->
+    <section id="faq" class="section container">
+      <div class="section-header">
+        <h2>أسئلة شائعة بصراحة</h2>
+        <p>إجابات مباشرة تساعدك في اتخاذ القرار قبل التواصل.</p>
       </div>
 
-      <div class="project-card">
-          <div class="project-image">
-              <img src="images/Abu-Anan.png" />
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>ما المدة المتوقعة لتنفيذ موقع شخصي أو صفحة هبوط؟</summary>
+          <p>تتراوح غالباً بين 5 إلى 10 أيام عمل حسب جاهزية النصوص والصور وعدد الأقسام المطلوبة.</p>
+        </details>
 
-          </div>
-          <div class="project-info">
-              <p class="project-category">Announcement of Results</p>
-              <strong class="project-title">
-                  <span>Dev Books</span>
-                  <a href="View2.html" class="more-details">Vist Page </a>
-              </strong>
-          </div>
+        <details class="faq-item">
+          <summary>كيف تتم آلية التعديلات أثناء العمل؟</summary>
+          <p>يتضمن كل مشروع جولتي مراجعة رئيسيتين بعد تسليم النسخة الأولية لضبط التفاصيل قبل الاعتماد النهائي.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>ماذا تحتاج مني للبدء؟</summary>
+          <p>نبذة مختصرة عن هدف المشروع، أمثلة تعجبك إن وجدت، والمحتوى الأولي — وسأساعدك في ترتيب الباقي.</p>
+        </details>
       </div>
+    </section>
 
-      <div class="project-card">
-          <div class="project-image">
-              <img src="images/YouTube.png" />
-          </div>
-          <div class="project-info">
-              <p class="project-category">Sports Day</p>
-              <strong class="project-title">
-                  <span>Viste Website</span>
-                  <a href="https://ehab-mohammed98.github.io/Youtube/" class="more-details">More details</a>
-              </strong>
-          </div>
+    <!-- 3. مسار الحضور المهني والمعرفي: خريطة الاهتمامات + أرشيف المسودات -->
+    <section id="lab" class="section container">
+      <div class="section-header">
+        <h2>الاهتمامات الحالية وأرشيف المسودات</h2>
+        <p>مساحة لتوثيق ما أتعلمه حالياً وتجارب أولية من خلف الكواليس.</p>
       </div>
 
-      <div class="project-card">
-          <div class="project-image">
-              <img src="images/Code Saad .png" />
-          </div>
-          <div class="project-info">
-              <p class="project-category">Code Saad</p>
-              <strong class="project-title">
-                  <span>Internet</span>
-                  <a href="https://ehab-mohammed98.github.io/SaadCode/" class="more-details"> Vist Website</a>
-              </strong>
-          </div>
-      </div>
-  </div>
-</section>
-    
-<section class="cards content" id="contact">
-  <h2 class="title">Let's work together</h2>
-  <div class="content">
-      <div class="card">
-          <div class="icon">
-              <i class="fas fa-phone"></i>
-          </div>
-          <div class="info">
-              <h3>Phone</h3>
-              <p> <a href="https://wa.me/+971569060751"> +966569060751 </a> </p>
-          </div>
-      </div>
-      <div class="card">
-          <div class="icon">
-              <i class="fas fa-envelope"></i>
-          </div>
-          <div class="info">
-              <h3>Email</h3>
-              <p> <a href="mailto:eabuleyaman@gmail.com">eabuleyaman@gmail.com </a></p>
-          </div>
-      </div>
-  </div>
-</section>
+      <div class="grid-2">
+        <!-- خريطة الاهتمامات -->
+        <div class="card">
+          <div class="card-badge">خريطة الاهتمامات • محدّث</div>
+          <h3>ما يشغل تفكيري حالياً</h3>
+          <ul class="clean-list">
+            <li>
+              <strong>تبسيط المفاهيم التقنية:</strong> إعداد شروحات بصرية مبسطة للخوارزميات وأساسيات البرمجة.
+            </li>
+            <li>
+              <strong>تحسين أداء الواجهات:</strong> تقليل الاعتماد على المكتبات الثقيلة والتركيز على CSS الحديث.
+            </li>
+            <li>
+              <strong>ضمان جودة البرمجيات:</strong> تطبيق معايير اختبار قابلية الوصول وتجربة المستخدم.
+            </li>
+          </ul>
+        </div>
 
-<footer class="footer">
-  <p class="footer-title">Copyrights @ 2020 <span> .Ehab Abuelyaman</span></p>
-  <div class="social-icons">
-      <a href="https://www.facebook.com/share/14qPc9TDyNh/"><i class="fab fa-facebook-f"></i></a>
-      <a href="https://x.com/EhabMohamed85"><i class="fab fa-x-twitter"></i></a>
-      <a href="https://www.linkedin.com/in/ehab-abu-elyaman-838b85245?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app  "><i class="fab fa-linkedin"></i></a>
-      <a href="https://www.instagram.com/ehabdesigner98?igsi=ZHdveXdzMWNmZ2Jk"><i class="fab fa-instagram"></i></a>
-  </div>
-</footer>
- <script src="documents.js"></script>
+        <!-- أرشيف المسودات -->
+        <div class="card">
+          <div class="card-badge">أرشيف المسودات</div>
+          <h3>تجارب غير مكتملة ودروس مستفادة</h3>
+          <ul class="clean-list">
+            <li>
+              <strong>نموذج لوحة تحكم داكنة (مسودة 01):</strong> تجربة توزيع بطاقات بيانات؛ تعلّمت منها أن تقليل الألوان يزيد وضوح الأرقام.
+            </li>
+            <li>
+              <strong>مكوّن تصفية مشاريع بدون JS:</strong> محاولة للاعتماد على CSS فقط؛ نجحت بصرياً لكنها احتاجت تحسيناً لقارئات الشاشة.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 [اسمك هنا]. صُمّم وبُني بعناية.</p>
+      <div class="social-links">
+        <a href="#">GitHub</a>
+        <a href="#">Behance</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. تبديل الوضع الليلي / النهاري
+    const themeToggle = document.getElementById('themeToggle');
+    const htmlEl = document.documentElement;
+
+    themeToggle.addEventListener('click', () => {
+      const current = htmlEl.getAttribute('data-theme');
+      const next = current === 'light' ? 'dark' : 'light';
+      htmlEl.setAttribute('data-theme', next);
+      themeToggle.textContent = next === 'light' ? '🌙' : '☀️';
+    });
+
+    // 2. نسخ البريد الإلكتروني بنقرة واحدة
+    const copyBtn = document.getElementById('copyEmailBtn');
+    const copyText = document.getElementById('copyText');
+
+    copyBtn.addEventListener('click', () => {
+      const email = copyBtn.getAttribute('data-email');
+      navigator.clipboard.writeText(email).then(() => {
+        copyText.textContent = 'تم نسخ البريد ✓';
+        setTimeout(() => {
+          copyText.textContent = 'نسخ البريد الإلكتروني';
+        }, 2200);
+      });
+    });
+  </script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
