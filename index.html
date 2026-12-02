@@ -1,220 +1,175 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="light">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>الموقع الشخصي | الاسم الكامل</title>
-  <!-- خط Cairo من Google Fonts -->
+  <title>بورتفوليو | تصميم Bento عصري</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- الشريط العلوي -->
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#" class="logo">الاسم<span>.</span></a>
-      <nav class="nav-links" aria-label="التنقل الرئيسي">
-        <a href="#work">الأعمال</a>
-        <a href="#process">كيف أعمل</a>
-        <a href="#faq">الأسئلة الشائعة</a>
-        <a href="#lab">الاهتمامات والمسودات</a>
-      </nav>
-      <div class="nav-actions">
-        <button id="themeToggle" class="icon-btn" aria-label="تبديل المظهر" title="تبديل الوضع الليلي/النهاري">
-          🌙
-        </button>
-      </div>
-    </div>
-  </header>
+  <main class="bento-wrapper">
+    <div class="bento-grid">
 
-  <main>
-    <!-- 1. المسار البصري والتجريبي: الواجهة العلوية + بطاقة التعريف -->
-    <section class="hero container">
-      <div class="profile-card">
-        <div class="status-badge">
-          <span class="dot"></span>
-          متاح لاستقبال مشاريع جديدة
+      <!-- 1. بطاقة الهوية الرئيسية (تأخذ عمودين) -->
+      <section class="tile tile-hero" id="about">
+        <div class="top-row">
+          <span class="pill-live"><i class="pulse"></i> متاح لمشاريع جديدة</span>
+          <span class="location">📍 جدة • عن بُعد</span>
         </div>
-        <h1>أهلاً، أنا <span class="highlight">[اسمك هنا]</span> — أصمّم وأطوّر تجارب رقمية واضحة وفعّالة.</h1>
-        <p class="hero-desc">
-          أساعد أصحاب المشاريع والجهات على تحويل أفكارهم إلى واجهات ويب سريعة وهويات بصرية متماسكة، بخطوات واضحة ونتائج قابلة للقياس.
+        <h1>مرحباً، أنا <span class="gradient-text">[اسمك]</span>.<br>أبني واجهات رقمية وهويات بصرية تترك أثراً.</h1>
+        <p class="sub">
+          أجمع بين الدقة التقنية في تطوير الويب والحس البصري في التصميم لتقديم تجارب سريعة وواضحة.
         </p>
-        <div class="hero-actions">
-          <a href="#work" class="btn btn-primary">استعراض الأعمال</a>
-          <button id="copyEmailBtn" class="btn btn-secondary" data-email="hello@example.com">
-            <span id="copyText">نسخ البريد الإلكتروني</span>
+        <div class="cta-row">
+          <a href="#projects" class="btn-main">شاهد المختارات ↙</a>
+          <button class="btn-ghost" id="copyMail" data-mail="contact@domain.com">
+            <span id="mailLabel">contact@domain.com 📋</span>
           </button>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 2. مسار جذب العملاء: مختارات من الأعمال -->
-    <section id="work" class="section container">
-      <div class="section-header">
-        <h2>أعمال مختارة</h2>
-        <p>نماذج من مشاريع تجمع بين وضوح التجربة وجودة التنفيذ.</p>
-      </div>
+      <!-- 2. بطاقة الإحصائيات السريعة والمهارات -->
+      <section class="tile tile-stats">
+        <div class="stat-box">
+          <span class="num">+4</span>
+          <span class="lbl">سنوات خبرة</span>
+        </div>
+        <div class="divider"></div>
+        <div class="stat-box">
+          <span class="num">+25</span>
+          <span class="lbl">مشروع مكتمل</span>
+        </div>
+        <div class="skills-cloud">
+          <span>HTML/CSS</span>
+          <span>JavaScript</span>
+          <span>UI Design</span>
+          <span>هويات بصرية</span>
+          <span>جودة البرمجيات</span>
+        </div>
+      </section>
 
-      <div class="grid-2">
-        <article class="card project-card">
-          <div class="project-meta">تصميم وتطوير واجهات • 2026</div>
-          <h3>بوابة القبول والتسجيل الرقمية</h3>
-          <p>إعادة بناء تجربة تسجيل الطلاب بالكامل لتقليل خطوات الإدخال وتحسين التجاوب على الجوال بنسبة كبيرة.</p>
-          <div class="tags">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
+      <!-- 3. رحلة العمل المختصرة (كيف أعمل) -->
+      <section class="tile tile-process" id="process">
+        <div class="tile-label">01 / كيف أعمل</div>
+        <h2>من الفكرة إلى الإطلاق</h2>
+        <div class="timeline-mini">
+          <div class="t-step">
+            <b>1. استكشاف</b>
+            <span>تحديد الهدف والنطاق</span>
           </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-meta">هوية بصرية ومحتوى • 2026</div>
-          <h3>الهوية البصرية لمعرض تقني</h3>
-          <p>تصميم نظام بصري مرن يشمل الشعار والمطبوعات والرسوم التوضيحية الرقمية المتوافقة مع رسالة الحدث.</p>
-          <div class="tags">
-            <span>تصميم هويات</span>
-            <span>رسوم توضيحية</span>
+          <div class="t-step">
+            <b>2. هيكلة</b>
+            <span>تصميم التجربة والواجهة</span>
           </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 2. مسار جذب العملاء: رحلة "كيف أعمل" -->
-    <section id="process" class="section container">
-      <div class="section-header">
-        <h2>كيف أعمل معك؟</h2>
-        <p>مسار واضح من 4 خطوات يضمن الشفافية من أول رسالة حتى التسليم.</p>
-      </div>
-
-      <div class="grid-4">
-        <div class="card step-card">
-          <span class="step-num">01</span>
-          <h3>فهم الاحتياج</h3>
-          <p>نحدد الهدف من المشروع، الجمهور المستهدف، والمخرجات المطلوبة بدقة.</p>
+          <div class="t-step">
+            <b>3. بناء</b>
+            <span>تطوير واختبار الجودة</span>
+          </div>
+          <div class="t-step">
+            <b>4. تسليم</b>
+            <span>إطلاق ودعم فني</span>
+          </div>
         </div>
-        <div class="card step-card">
-          <span class="step-num">02</span>
-          <h3>التخطيط والهيكلة</h3>
-          <p>رسم تصور أولي للصفحات أو المسار البصري واعتماد الجدول الزمني.</p>
+      </section>
+
+      <!-- 4. مشروع مميز 1 -->
+      <article class="tile tile-project accent-card" id="projects">
+        <div class="tile-label">02 / مشروع مختار</div>
+        <h3>منصة التسجيل الأكاديمي</h3>
+        <p>إعادة تصميم كاملة لبوابة القبول لتبسيط خطوات التسجيل ورفع سرعة التصفح على الهواتف.</p>
+        <div class="project-footer">
+          <span class="tag-pill">تطوير واجهات</span>
+          <a href="#" class="arrow-link" aria-label="عرض المشروع">↗</a>
         </div>
-        <div class="card step-card">
-          <span class="step-num">03</span>
-          <h3>التنفيذ والمراجعة</h3>
-          <p>بناء النسخة الفعلية مع جولات مراجعة منظمة لضمان مطابقة التوقعات.</p>
+      </article>
+
+      <!-- 5. مشروع مميز 2 -->
+      <article class="tile tile-project">
+        <div class="tile-label">03 / هوية ومحتوى</div>
+        <h3>الهوية البصرية لمعرض تقني</h3>
+        <p>تصميم نظام بصري متكامل يشمل الشعار والرسوم التوضيحية الرقمية.</p>
+        <div class="project-footer">
+          <span class="tag-pill">تصميم جرافيك</span>
+          <a href="#" class="arrow-link" aria-label="عرض المشروع">↗</a>
         </div>
-        <div class="card step-card">
-          <span class="step-num">04</span>
-          <h3>التسليم والدعم</h3>
-          <p>تسليم الملفات النهائية أو نشر الموقع مع شرح طريقة الإدارة والتحديث.</p>
+      </article>
+
+      <!-- 6. خريطة الاهتمامات وأرشيف المسودات (مبوّبة تفاعلياً) -->
+      <section class="tile tile-lab" id="lab">
+        <div class="tab-header">
+          <button class="tab-btn active" data-tab="interests">ما أتابعه حالياً</button>
+          <button class="tab-btn" data-tab="drafts">أرشيف المسودات</button>
         </div>
-      </div>
-    </section>
 
-    <!-- 2. مسار جذب العملاء: الأسئلة الشائعة الصريحة -->
-    <section id="faq" class="section container">
-      <div class="section-header">
-        <h2>أسئلة شائعة بصراحة</h2>
-        <p>إجابات مباشرة تساعدك في اتخاذ القرار قبل التواصل.</p>
-      </div>
-
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary>ما المدة المتوقعة لتنفيذ موقع شخصي أو صفحة هبوط؟</summary>
-          <p>تتراوح غالباً بين 5 إلى 10 أيام عمل حسب جاهزية النصوص والصور وعدد الأقسام المطلوبة.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>كيف تتم آلية التعديلات أثناء العمل؟</summary>
-          <p>يتضمن كل مشروع جولتي مراجعة رئيسيتين بعد تسليم النسخة الأولية لضبط التفاصيل قبل الاعتماد النهائي.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>ماذا تحتاج مني للبدء؟</summary>
-          <p>نبذة مختصرة عن هدف المشروع، أمثلة تعجبك إن وجدت، والمحتوى الأولي — وسأساعدك في ترتيب الباقي.</p>
-        </details>
-      </div>
-    </section>
-
-    <!-- 3. مسار الحضور المهني والمعرفي: خريطة الاهتمامات + أرشيف المسودات -->
-    <section id="lab" class="section container">
-      <div class="section-header">
-        <h2>الاهتمامات الحالية وأرشيف المسودات</h2>
-        <p>مساحة لتوثيق ما أتعلمه حالياً وتجارب أولية من خلف الكواليس.</p>
-      </div>
-
-      <div class="grid-2">
-        <!-- خريطة الاهتمامات -->
-        <div class="card">
-          <div class="card-badge">خريطة الاهتمامات • محدّث</div>
-          <h3>ما يشغل تفكيري حالياً</h3>
-          <ul class="clean-list">
-            <li>
-              <strong>تبسيط المفاهيم التقنية:</strong> إعداد شروحات بصرية مبسطة للخوارزميات وأساسيات البرمجة.
-            </li>
-            <li>
-              <strong>تحسين أداء الواجهات:</strong> تقليل الاعتماد على المكتبات الثقيلة والتركيز على CSS الحديث.
-            </li>
-            <li>
-              <strong>ضمان جودة البرمجيات:</strong> تطبيق معايير اختبار قابلية الوصول وتجربة المستخدم.
-            </li>
+        <div class="tab-body active" id="interests">
+          <ul class="mini-list">
+            <li><span>📖</span> تبسيط مفاهيم الخوارزميات بصرياً.</li>
+            <li><span>⚡</span> بناء واجهات سريعة بدون مكتبات ثقيلة.</li>
+            <li><span>🎯</span> معايير اختبار تجربة المستخدم (UX QA).</li>
           </ul>
         </div>
 
-        <!-- أرشيف المسودات -->
-        <div class="card">
-          <div class="card-badge">أرشيف المسودات</div>
-          <h3>تجارب غير مكتملة ودروس مستفادة</h3>
-          <ul class="clean-list">
-            <li>
-              <strong>نموذج لوحة تحكم داكنة (مسودة 01):</strong> تجربة توزيع بطاقات بيانات؛ تعلّمت منها أن تقليل الألوان يزيد وضوح الأرقام.
-            </li>
-            <li>
-              <strong>مكوّن تصفية مشاريع بدون JS:</strong> محاولة للاعتماد على CSS فقط؛ نجحت بصرياً لكنها احتاجت تحسيناً لقارئات الشاشة.
-            </li>
+        <div class="tab-body" id="drafts">
+          <ul class="mini-list">
+            <li><span>🧪</span> <b>مسودة #01:</b> تجربة قائمة تنقل عائمة بتأثير زجاجي.</li>
+            <li><span>🧪</span> <b>مسودة #02:</b> نظام بطاقات داكن عالي التباين.</li>
           </ul>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- 7. الأسئلة الشائعة المدمجة -->
+      <section class="tile tile-faq" id="faq">
+        <div class="tile-label">04 / أسئلة صريحة</div>
+        <div class="accordion">
+          <details open>
+            <summary>كم يستغرق تنفيذ الموقع الشخصي؟</summary>
+            <p>من 5 إلى 10 أيام عمل حسب حجم المحتوى وجاهزيته.</p>
+          </details>
+          <details>
+            <summary>هل يشمل العمل التجاوب مع الجوال؟</summary>
+            <p>نعم، كل مشروع يُختبر على مختلف مقاسات الشاشات قبل التسليم.</p>
+          </details>
+        </div>
+      </section>
+
+    </div>
   </main>
 
-  <!-- التذييل -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>© 2026 [اسمك هنا]. صُمّم وبُني بعناية.</p>
-      <div class="social-links">
-        <a href="#">GitHub</a>
-        <a href="#">Behance</a>
-        <a href="#">LinkedIn</a>
-      </div>
-    </div>
-  </footer>
+  <!-- شريط تنقل عائم في الأسفل (Floating Dock) -->
+  <nav class="floating-dock" aria-label="التنقل السريع">
+    <a href="#about">الرئيسية</a>
+    <a href="#process">كيف أعمل</a>
+    <a href="#projects">الأعمال</a>
+    <a href="#lab">المختبر</a>
+    <a href="#faq">أسئلة</a>
+  </nav>
 
   <script>
-    // 1. تبديل الوضع الليلي / النهاري
-    const themeToggle = document.getElementById('themeToggle');
-    const htmlEl = document.documentElement;
+    // التبديل بين تبويبات الاهتمامات والمسودات
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabBodies = document.querySelectorAll('.tab-body');
 
-    themeToggle.addEventListener('click', () => {
-      const current = htmlEl.getAttribute('data-theme');
-      const next = current === 'light' ? 'dark' : 'light';
-      htmlEl.setAttribute('data-theme', next);
-      themeToggle.textContent = next === 'light' ? '🌙' : '☀️';
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        tabBodies.forEach(body => body.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
     });
 
-    // 2. نسخ البريد الإلكتروني بنقرة واحدة
-    const copyBtn = document.getElementById('copyEmailBtn');
-    const copyText = document.getElementById('copyText');
-
-    copyBtn.addEventListener('click', () => {
-      const email = copyBtn.getAttribute('data-email');
-      navigator.clipboard.writeText(email).then(() => {
-        copyText.textContent = 'تم نسخ البريد ✓';
-        setTimeout(() => {
-          copyText.textContent = 'نسخ البريد الإلكتروني';
-        }, 2200);
+    // نسخ البريد الإلكتروني
+    const copyMail = document.getElementById('copyMail');
+    const mailLabel = document.getElementById('mailLabel');
+    copyMail.addEventListener('click', () => {
+      navigator.clipboard.writeText(copyMail.dataset.mail).then(() => {
+        const original = mailLabel.textContent;
+        mailLabel.textContent = 'تم النسخ بنجاح ✓';
+        setTimeout(() => mailLabel.textContent = original, 2000);
       });
     });
   </script>
