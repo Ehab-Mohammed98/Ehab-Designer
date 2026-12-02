@@ -1,5 +1,3 @@
-  
-  <style>
     /* ================= المتغيرات والأساسيات ================= */
     :root {
       --bg: #f8fafc;
@@ -442,4 +440,3 @@
       .nav-menu { display: none; }
       section { padding-block: 3rem; }
     }
-  </style>
