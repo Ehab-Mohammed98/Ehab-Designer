@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>معرض الأعمال الشخصي | الاسم الكامل</title>
+  <title id="pageTitle">معرض الأعمال | تصميم جرافيك وتطوير مواقع</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
   <style>
     /* ================= المتغيرات والأساسيات ================= */
     :root {
@@ -17,11 +17,12 @@
       --text: #0f172a;
       --text-muted: #475569;
       --border: #e2e8f0;
-      --accent: #2563eb;
-      --accent-hover: #1d4ed8;
-      --accent-soft: rgba(37, 99, 235, 0.1);
-      --radius: 16px;
-      --shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+      --accent: #0f766e;       /* أخضر زمردي احترافي */
+      --accent-hover: #115e59;
+      --accent-soft: rgba(15, 118, 110, 0.1);
+      --secondary: #e11d48;    /* لمسة إبداعية للجرافيك */
+      --radius: 18px;
+      --shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08);
     }
 
     [data-theme="dark"] {
@@ -31,14 +32,16 @@
       --text: #f8fafc;
       --text-muted: #94a3b8;
       --border: #1e293b;
-      --accent: #3b82f6;
-      --accent-hover: #60a5fa;
-      --accent-soft: rgba(59, 130, 246, 0.15);
-      --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.4);
+      --accent: #2dd4bf;
+      --accent-hover: #5eead4;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+      --secondary: #fb7185;
+      --shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.45);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+
     body {
       font-family: 'Cairo', sans-serif;
       background: var(--bg);
@@ -47,7 +50,12 @@
       transition: background 0.3s, color 0.3s;
     }
 
-    .container { width: min(1140px, 92%); margin-inline: auto; }
+    html[lang="en"] body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+    }
+
+    .container { width: min(1160px, 92%); margin-inline: auto; }
     section { padding-block: 4.5rem; }
 
     /* ================= الشريط العلوي ================= */
@@ -64,11 +72,11 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 72px;
+      height: 74px;
     }
 
     .brand {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       font-weight: 900;
       color: var(--text);
       text-decoration: none;
@@ -85,67 +93,78 @@
     }
     .nav-menu a:hover { color: var(--accent); }
 
-    .nav-controls { display: flex; align-items: center; gap: 0.75rem; }
-    .theme-btn {
+    .nav-controls { display: flex; align-items: center; gap: 0.6rem; }
+
+    .icon-btn {
       background: var(--surface);
       border: 1px solid var(--border);
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
+      height: 40px;
+      padding-inline: 0.85rem;
+      border-radius: 10px;
       cursor: pointer;
-      font-size: 1.1rem;
-      display: grid;
-      place-items: center;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.88rem;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.2s;
     }
+    .icon-btn:hover { border-color: var(--accent); color: var(--accent); }
 
     /* ================= الواجهة الرئيسية (Hero) ================= */
     .hero {
-      padding-block: 5rem 3.5rem;
+      padding-block: 4.5rem 3rem;
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 3rem;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 2.5rem;
       align-items: center;
     }
 
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: var(--accent-soft);
-      color: var(--accent);
-      padding: 0.4rem 1rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 700;
+    .role-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
       margin-bottom: 1.25rem;
     }
 
-    .badge .dot {
-      width: 8px;
-      height: 8px;
-      background: #10b981;
-      border-radius: 50%;
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .pill.graphic {
+      background: rgba(225, 29, 72, 0.1);
+      color: var(--secondary);
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4vw, 3rem);
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
       font-weight: 900;
-      line-height: 1.25;
-      margin-bottom: 1.25rem;
+      line-height: 1.28;
+      margin-bottom: 1.15rem;
     }
 
     .hero h1 span { color: var(--accent); }
 
     .hero p {
       color: var(--text-muted);
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       margin-bottom: 2rem;
-      max-width: 55ch;
+      max-width: 56ch;
     }
 
-    .btn-group { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.9rem; }
     .btn {
-      padding: 0.8rem 1.75rem;
+      padding: 0.8rem 1.7rem;
       border-radius: 12px;
       font-family: inherit;
       font-weight: 700;
@@ -154,9 +173,13 @@
       cursor: pointer;
       border: 1px solid transparent;
       transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
     }
 
     .btn-primary { background: var(--accent); color: #fff; }
+    [data-theme="dark"] .btn-primary { color: #090d16; }
     .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
 
     .btn-outline {
@@ -166,52 +189,53 @@
     }
     .btn-outline:hover { border-color: var(--accent); }
 
-    /* بطاقة الملخص الجانبية في الهيرو */
     .hero-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 2rem;
+      padding: 1.85rem;
       box-shadow: var(--shadow);
     }
 
-    .stats-grid {
+    .dual-stats {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 1.25rem;
+      gap: 1rem;
       margin-bottom: 1.5rem;
     }
 
-    .stat-item {
+    .stat-box {
       background: var(--surface-alt);
       padding: 1rem;
       border-radius: 12px;
       text-align: center;
     }
-    .stat-item strong { display: block; font-size: 1.75rem; color: var(--accent); font-weight: 900; }
-    .stat-item span { font-size: 0.85rem; color: var(--text-muted); font-weight: 600; }
+    .stat-box strong { display: block; font-size: 1.7rem; font-weight: 900; color: var(--accent); }
+    .stat-box span { font-size: 0.84rem; color: var(--text-muted); font-weight: 600; }
 
-    .tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .tech-stack span {
-      font-size: 0.8rem;
+    .tools-group { margin-top: 1rem; }
+    .tools-label { font-size: 0.85rem; font-weight: 800; margin-bottom: 0.5rem; display: block; }
+    .tags-cloud { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .tags-cloud span {
+      font-size: 0.78rem;
       background: var(--surface-alt);
-      padding: 0.3rem 0.75rem;
-      border-radius: 8px;
-      font-weight: 600;
       color: var(--text-muted);
+      padding: 0.25rem 0.65rem;
+      border-radius: 7px;
+      font-weight: 600;
     }
 
     /* ================= عناوين الأقسام ================= */
-    .sec-head { text-align: center; max-width: 600px; margin: 0 auto 3rem; }
+    .sec-head { text-align: center; max-width: 640px; margin: 0 auto 2.75rem; }
     .sec-head h2 { font-size: 2rem; font-weight: 900; margin-bottom: 0.5rem; }
     .sec-head p { color: var(--text-muted); }
 
-    /* ================= معرض الأعمال والتصفية ================= */
+    /* ================= معرض الأعمال (مواقع + جرافيك) ================= */
     .filter-bar {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 0.65rem;
+      gap: 0.6rem;
       margin-bottom: 2.5rem;
     }
 
@@ -233,10 +257,11 @@
       color: #fff;
       border-color: var(--accent);
     }
+    [data-theme="dark"] .filter-btn.active { color: #090d16; }
 
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
       gap: 1.75rem;
     }
 
@@ -254,35 +279,68 @@
     .project-card:hover { transform: translateY(-6px); border-color: var(--accent); }
     .project-card.hidden { display: none; }
 
-    /* معاينة بصرية للمشروع (Placeholder أنيق قابل للاستبدال بصورة حقيقية) */
-    .project-thumb {
-      height: 200px;
-      background: linear-gradient(135deg, var(--accent), #0f172a);
+    /* حاوية الصورة / المعاينة */
+    .media-box {
+      position: relative;
+      height: 220px;
+      background: var(--surface-alt);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .project-card:hover .media-box img { transform: scale(1.05); }
+
+    /* خلفية بديلة أنيقة في حال لم تُوضع صورة بعد */
+    .fallback-art {
+      width: 100%;
+      height: 100%;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       color: #fff;
-      font-size: 2.5rem;
-      font-weight: 900;
-      position: relative;
+      font-weight: 800;
+      gap: 0.4rem;
+      padding: 1rem;
+      text-align: center;
     }
+    .bg-web { background: linear-gradient(135deg, #0f766e, #134e4a); }
+    .bg-graphic { background: linear-gradient(135deg, #be123c, #4c0519); }
+    .bg-visual { background: linear-gradient(135deg, #1d4ed8, #1e1b4b); }
 
-    .project-thumb.alt-1 { background: linear-gradient(135deg, #0d9488, #115e59); }
-    .project-thumb.alt-2 { background: linear-gradient(135deg, #d97706, #92400e); }
-    .project-thumb.alt-3 { background: linear-gradient(135deg, #4f46e5, #312e81); }
-
-    .cat-tag {
+    .cat-badge {
       position: absolute;
-      top: 1rem;
-      right: 1rem;
-      background: rgba(0, 0, 0, 0.55);
-      backdrop-filter: blur(4px);
+      top: 0.9rem;
+      inset-inline-start: 0.9rem;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(6px);
       color: #fff;
       font-size: 0.78rem;
       padding: 0.25rem 0.75rem;
       border-radius: 999px;
-      font-weight: 600;
+      font-weight: 700;
     }
+
+    .zoom-hint {
+      position: absolute;
+      bottom: 0.8rem;
+      inset-inline-end: 0.8rem;
+      background: rgba(15, 23, 42, 0.75);
+      color: #fff;
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .media-box:hover .zoom-hint { opacity: 1; }
 
     .project-body {
       padding: 1.5rem;
@@ -292,15 +350,15 @@
       justify-content: space-between;
     }
 
-    .project-body h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
-    .project-body p { color: var(--text-muted); font-size: 0.93rem; margin-bottom: 1.25rem; }
+    .project-body h3 { font-size: 1.2rem; margin-bottom: 0.45rem; }
+    .project-body p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.2rem; }
 
-    .project-actions {
+    .project-footer {
       display: flex;
       justify-content: space-between;
       align-items: center;
       border-top: 1px solid var(--border);
-      padding-top: 1rem;
+      padding-top: 0.95rem;
     }
 
     .details-btn {
@@ -309,70 +367,69 @@
       color: var(--accent);
       font-family: inherit;
       font-weight: 800;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       cursor: pointer;
     }
     .details-btn:hover { text-decoration: underline; }
 
-    .live-link {
+    .ext-link {
       font-size: 0.85rem;
       color: var(--text-muted);
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 700;
     }
-    .live-link:hover { color: var(--text); }
+    .ext-link:hover { color: var(--text); }
 
-    /* ================= الخدمات وطريقة العمل ================= */
+    /* ================= الخدمات المزدوجة ================= */
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 1.5rem;
     }
 
-    .service-box {
+    .service-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 2rem;
     }
 
-    .service-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: var(--accent-soft);
+    .service-card h3 { font-size: 1.25rem; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.6rem; }
+    .service-card ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1rem; }
+    .service-card li {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      padding-inline-start: 1.1rem;
+      position: relative;
+    }
+    .service-card li::before {
+      content: "•";
       color: var(--accent);
-      display: grid;
-      place-items: center;
-      font-size: 1.4rem;
-      margin-bottom: 1.25rem;
+      font-weight: 900;
+      position: absolute;
+      inset-inline-start: 0;
     }
 
-    .service-box h3 { font-size: 1.15rem; margin-bottom: 0.6rem; }
-    .service-box p { color: var(--text-muted); font-size: 0.94rem; }
-
     /* ================= قسم التواصل ================= */
-    .contact-wrap {
+    .contact-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 3rem;
       display: grid;
       grid-template-columns: 1fr 1.2fr;
-      gap: 3rem;
+      gap: 2.5rem;
       box-shadow: var(--shadow);
     }
 
-    .contact-info h3 { font-size: 1.6rem; margin-bottom: 0.75rem; }
-    .contact-info p { color: var(--text-muted); margin-bottom: 1.5rem; }
-
-    .info-list { list-style: none; display: flex; flex-direction: column; gap: 0.85rem; }
-    .info-list li { font-weight: 600; font-size: 0.95rem; }
+    .contact-details h3 { font-size: 1.6rem; margin-bottom: 0.75rem; }
+    .contact-details p { color: var(--text-muted); margin-bottom: 1.5rem; }
+    .direct-links { display: flex; flex-direction: column; gap: 0.75rem; font-weight: 700; font-size: 0.95rem; }
 
     .contact-form { display: flex; flex-direction: column; gap: 1rem; }
-    .form-group { display: flex; flex-direction: column; gap: 0.35rem; }
-    .form-group label { font-size: 0.9rem; font-weight: 700; }
-    .form-group input, .form-group textarea, .form-group select {
+    .field { display: flex; flex-direction: column; gap: 0.35rem; }
+    .field label { font-size: 0.9rem; font-weight: 700; }
+    .field input, .field select, .field textarea {
       padding: 0.75rem 1rem;
       border-radius: 10px;
       border: 1px solid var(--border);
@@ -381,17 +438,14 @@
       font-family: inherit;
       font-size: 0.95rem;
     }
-    .form-group input:focus, .form-group textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-    }
+    .field input:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
 
-    /* ================= النافذة المنبثقة لدراسة الحالة (Modal) ================= */
+    /* ================= النافذة المنبثقة (دراسة حالة + تكبير صورة) ================= */
     .modal-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.7);
-      backdrop-filter: blur(4px);
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(5px);
       display: none;
       place-items: center;
       padding: 1rem;
@@ -399,11 +453,11 @@
     }
     .modal-overlay.open { display: grid; }
 
-    .modal-box {
+    .modal-content {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      max-width: 650px;
+      max-width: 720px;
       width: 100%;
       padding: 2rem;
       position: relative;
@@ -411,27 +465,36 @@
       overflow-y: auto;
     }
 
-    .close-modal {
+    .modal-close {
       position: absolute;
-      top: 1.25rem;
-      left: 1.25rem;
+      top: 1rem;
+      inset-inline-end: 1rem;
       background: var(--surface-alt);
       border: none;
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      font-size: 1.2rem;
+      font-size: 1.25rem;
       cursor: pointer;
       color: var(--text);
     }
 
-    .modal-box h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
-    .modal-meta { color: var(--accent); font-weight: 700; font-size: 0.9rem; margin-bottom: 1.25rem; }
-    .modal-section { margin-bottom: 1.25rem; }
-    .modal-section h4 { font-size: 1rem; margin-bottom: 0.3rem; color: var(--text); }
-    .modal-section p { color: var(--text-muted); font-size: 0.95rem; }
+    .modal-preview-img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      background: var(--surface-alt);
+      border-radius: 12px;
+      margin-bottom: 1.25rem;
+      display: none;
+    }
 
-    /* ================= التذييل ================= */
+    .modal-meta { color: var(--accent); font-weight: 800; font-size: 0.88rem; margin-bottom: 0.4rem; }
+    .modal-content h3 { font-size: 1.45rem; margin-bottom: 1rem; }
+    .modal-block { margin-bottom: 1rem; }
+    .modal-block h4 { font-size: 0.98rem; margin-bottom: 0.25rem; }
+    .modal-block p { color: var(--text-muted); font-size: 0.94rem; }
+
     footer {
       border-top: 1px solid var(--border);
       padding-block: 2rem;
@@ -440,11 +503,10 @@
       font-size: 0.9rem;
     }
 
-    /* ================= التجاوب مع الشاشات ================= */
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; padding-block: 3rem 2rem; }
       .services-grid { grid-template-columns: 1fr; }
-      .contact-wrap { grid-template-columns: 1fr; padding: 1.75rem; }
+      .contact-box { grid-template-columns: 1fr; padding: 1.75rem; }
     }
 
     @media (max-width: 640px) {
@@ -455,212 +517,272 @@
 </head>
 <body>
 
-  <!-- 1. الشريط العلوي -->
+  <!-- الشريط العلوي -->
   <header>
     <div class="container nav">
-      <a href="#" class="brand">ايهاب ابواليمن<span>.</span></a>
+      <a href="#" class="brand"><span data-i18n="brand">إيهاب</span><span>.</span></a>
       <ul class="nav-menu">
-        <li><a href="#portfolio">معرض الأعمال</a></li>
-        <li><a href="#services">الخدمات</a></li>
-        <li><a href="#contact">تواصل معي</a></li>
+        <li><a href="#portfolio" data-i18n="navWork">معرض الأعمال</a></li>
+        <li><a href="#services" data-i18n="navServices">الخدمات</a></li>
+        <li><a href="#contact" data-i18n="navContact">تواصل معي</a></li>
       </ul>
       <div class="nav-controls">
-        <button class="theme-btn" id="themeToggle" aria-label="تبديل الوضع الليلي">🌙</button>
-        <a href="#contact" class="btn btn-primary" style="padding: 0.55rem 1.1rem;">اطلب مشروعاً</a>
+        <button class="icon-btn" id="langToggle" aria-label="Switch Language">EN</button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle Theme">🌙</button>
+        <a href="#contact" class="btn btn-primary" style="padding: 0.5rem 1.1rem;" data-i18n="navCta">ابدأ مشروعك</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- 2. الواجهة التعريفية -->
+    <!-- الواجهة التعريفية -->
     <section class="container hero">
       <div>
-        <div class="badge"><span class="dot"></span> متاح لاستقبال مشاريع جديدة</div>
-        <h1>أصمّم وأطوّر <span>مواقع وتجارب رقمية</span> تبرز قيمة أعمالك.</h1>
-        <p>
-          متخصص في تصميم وتطوير واجهات الويب الحديثة، وبناء الهويات البصرية المتكاملة بأسلوب يجمع بين سرعة الأداء ووضوح التجربة.
+        <div class="role-pills">
+          <span class="pill" data-i18n="pillWeb">💻 تطوير واجهات الويب</span>
+          <span class="pill graphic" data-i18n="pillGraphic">🎨 تصميم جرافيك وهويات</span>
+        </div>
+        <h1 data-i18n="heroTitle">أجمع بين <span>برمجة المواقع</span> و<span>التصميم الجرافيكي</span> لبناء حضور رقمي متكامل.</h1>
+        <p data-i18n="heroDesc">
+          أساعد العلامات التجارية والمشاريع على الظهور بهوية بصرية مميزة ومواقع إلكترونية سريعة ومتجاوبة تترك انطباعاً احترافياً من اللحظة الأولى.
         </p>
         <div class="btn-group">
-          <a href="#portfolio" class="btn btn-primary">تصفح أعمالي</a>
-          <a href="#contact" class="btn btn-outline">تواصل مباشر</a>
+          <a href="#portfolio" class="btn btn-primary" data-i18n="btnExplore">استعراض الأعمال</a>
+          <a href="#contact" class="btn btn-outline" data-i18n="btnHire">طلب عرض سعر</a>
         </div>
       </div>
 
       <div class="hero-card">
-        <div class="stats-grid">
-          <div class="stat-item">
-            <strong>+30</strong>
-            <span>مشروع منجز</span>
+        <div class="dual-stats">
+          <div class="stat-box">
+            <strong>+25</strong>
+            <span data-i18n="statWeb">موقع وواجهة رقمية</span>
           </div>
-          <div class="stat-item">
-            <strong>100%</strong>
-            <span>تجاوب مع الجوال</span>
+          <div class="stat-box">
+            <strong>+40</strong>
+            <span data-i18n="statGraphic">هوية وتصميم جرافيكي</span>
           </div>
         </div>
-        <p style="font-size: 0.9rem; font-weight: 700; margin-bottom: 0.75rem;">الأدوات والتقنيات:</p>
-        <div class="tech-stack">
-          <span>HTML5</span>
-          <span>CSS3</span>
-          <span>JavaScript</span>
-          <span>تصميم UI/UX</span>
-          <span>هويات بصرية</span>
-          <span>اختبار الجودة QA</span>
+
+        <div class="tools-group">
+          <span class="tools-label" data-i18n="lblWebTools">أدوات تطوير الويب:</span>
+          <div class="tags-cloud">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Responsive UI</span>
+            <span>QA Testing</span>
+          </div>
+        </div>
+
+        <div class="tools-group">
+          <span class="tools-label" data-i18n="lblGraphicTools">أدوات التصميم الجرافيكي:</span>
+          <div class="tags-cloud">
+            <span data-i18n="toolBrand">الهويات البصرية</span>
+            <span data-i18n="toolLogo">تصميم الشعارات</span>
+            <span data-i18n="toolExpo">تصاميم المعارض</span>
+            <span data-i18n="tool3d">الرسوم التوضيحية 3D</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. معرض الأعمال مع أزرار التصفية -->
+    <!-- معرض الأعمال (مواقع + جرافيك) -->
     <section id="portfolio" class="container">
       <div class="sec-head">
-        <h2>معرض الأعمال المختارة</h2>
-        <p>اختر التصنيف لاستعراض المشاريع، واضغط على "تفاصيل المشروع" لقراءة دراسة الحالة.</p>
+        <h2 data-i18n="portTitle">معرض الأعمال</h2>
+        <p data-i18n="portSub">تصفّح أعمالي في تصميم الجرافيك وتطوير المواقع، واضغط على أي عمل لمعاينة التفاصيل أو تكبير التصميم.</p>
       </div>
 
       <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">الكل</button>
-        <button class="filter-btn" data-filter="web"> هويات وتصميم </button>
-        <button class="filter-btn" data-filter="branding"> تصميم وتطوير مواقع</button>
-        <button class="filter-btn" data-filter="visuals">تصميم وطباعة دروع</button>
+        <button class="filter-btn active" data-filter="all" data-i18n="fAll">الكل</button>
+        <button class="filter-btn" data-filter="graphic" data-i18n="fGraphic">تصميم جرافيك وهويات</button>
+        <button class="filter-btn" data-filter="web" data-i18n="fWeb">تطوير مواقع</button>
+        <button class="filter-btn" data-filter="visual" data-i18n="fVisual">رسوم ومحتوى بصري</button>
       </div>
 
       <div class="projects-grid">
-        <!-- مشروع 1 -->
+        <!-- عمل 1: تطوير مواقع -->
         <article class="project-card" data-category="web">
-          <div class="project-thumb">
-            <span class="cat-tag">هويات وتصميم </span>
-         <img src="images/logoDesign.png" alt="معاينة مشروع كود سعد" style="width:100%; height:200px; object-fit:cover;" />
+          <div class="media-box" onclick="openModal('w1')">
+            <span class="cat-badge" data-i18n="fWeb">تطوير مواقع</span>
+            <!-- لاستبدال الخلفية بصورة حقيقية احذف div.fallback-art وضع: <img src="images/ryan-portal.png" alt="بوابة الريان" /> -->
+            <div class="fallback-art bg-web">
+              <span style="font-size: 2rem;">🌐</span>
+              <span data-i18n="w1Thumb">واجهة بوابة القبول والتسجيل</span>
+            </div>
+            <span class="zoom-hint" data-i18n="hintDetails">معاينة التفاصيل</span>
           </div>
           <div class="project-body">
             <div>
-              <h3>بوابة القبول والتسجيل الرقمية</h3>
-              <p>منصة ويب متجاوبة لتسجيل الطلاب وتسهيل إدخال البيانات والتحقق الفوري منها.</p>
+              <h3 data-i18n="w1Title">موقع وبوابة تسجيل مدرسة الريان</h3>
+              <p data-i18n="w1Desc">تصميم وتطوير موقع تعريفي ونموذج تسجيل طلابي متجاوب بالكامل باللغة العربية.</p>
             </div>
-            <div class="project-actions">
-              <button class="details-btn" onclick="openModal('p1')">تفاصيل المشروع ←</button>
-              <a href="#" class="live-link" target="_blank">معاينة حية ↗</a>
+            <div class="project-footer">
+              <button class="details-btn" onclick="openModal('w1')" data-i18n="btnCase">دراسة الحالة ←</button>
+              <a href="https://ehab-mohammed98.github.io/Ryan/index.html" target="_blank" class="ext-link" data-i18n="btnVisit">زيارة الموقع ↗</a>
             </div>
           </div>
         </article>
 
-        <!-- مشروع 2 -->
-        <article class="project-card" data-category="branding">
-          <div class="project-thumb alt-1">
-            <span class="cat-tag">تصميم وتطوير </span>
-            <img src="images/Code Saad .png" alt="معاينة مشروع كود سعد" style="width:100%; height:200px; object-fit:cover;" />
+        <!-- عمل 2: تصميم جرافيك -->
+        <article class="project-card" data-category="graphic">
+          <div class="media-box" onclick="openModal('g1')">
+            <span class="cat-badge" data-i18n="fGraphic">تصميم جرافيك وهويات</span>
+            <!-- مثال إدراج صورتك بشكل صحيح بدون مسافات في الاسم: <img src="images/code-saad.png" alt="تصميم كود سعد" /> -->
+            <div class="fallback-art bg-graphic">
+              <span style="font-size: 2rem;">✒️</span>
+              <span data-i18n="g1Thumb">هوية وشعار Code Saad</span>
+            </div>
+            <span class="zoom-hint" data-i18n="hintZoom">تكبير التصميم 🔍</span>
           </div>
           <div class="project-body">
             <div>
-              <h3>الهوية البصرية لمعرض تقني</h3>
-              <p>تصميم شعار وهوية بصرية كاملة متوافقة مع المنصات الرقمية والمطبوعات.</p>
+              <h3 data-i18n="g1Title">تصميم شعار وهوية Code Saad</h3>
+              <p data-i18n="g1Desc">بناء هوية بصرية عصرية تجمع بين الطابع التقني والوضوح البصري للاستخدام الرقمي والمطبوع.</p>
             </div>
-            <div class="project-actions">
-              <button class="details-btn" onclick="openModal('p2')">تفاصيل المشروع ←</button>
-              <a href="#" class="live-link" target="_blank">معرض الصور ↗</a>
+            <div class="project-footer">
+              <button class="details-btn" onclick="openModal('g1')" data-i18n="btnCase">تفاصيل التصميم ←</button>
+              <a href="#contact" class="ext-link" data-i18n="btnSimilar">اطلب تصميماً مماثلاً</a>
             </div>
           </div>
         </article>
 
-        <!-- مشروع 3 -->
+        <!-- عمل 3: تصميم جرافيك للمعارض -->
+        <article class="project-card" data-category="graphic">
+          <div class="media-box" onclick="openModal('g2')">
+            <span class="cat-badge" data-i18n="fGraphic">تصميم جرافيك وهويات</span>
+            <div class="fallback-art bg-graphic" style="background: linear-gradient(135deg, #9333ea, #3b0764);">
+              <span style="font-size: 2rem;">🏛️</span>
+              <span data-i18n="g2Thumb">الهوية البصرية للمعارض</span>
+            </div>
+            <span class="zoom-hint" data-i18n="hintZoom">تكبير التصميم 🔍</span>
+          </div>
+          <div class="project-body">
+            <div>
+              <h3 data-i18n="g2Title">شعارات وهويات المعارض التجارية</h3>
+              <p data-i18n="g2Desc">تصميم حزمة بصرية متكاملة للأجنحة واللافتات والمنشورات التعريفية للفعاليات.</p>
+            </div>
+            <div class="project-footer">
+              <button class="details-btn" onclick="openModal('g2')" data-i18n="btnCase">تفاصيل التصميم ←</button>
+              <a href="#contact" class="ext-link" data-i18n="btnSimilar">اطلب تصميماً مماثلاً</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- عمل 4: تطوير مواقع -->
         <article class="project-card" data-category="web">
-          <div class="project-thumb alt-2">
-            <span class="cat-tag">تطوير مواقع</span>
-            03
+          <div class="media-box" onclick="openModal('w2')">
+            <span class="cat-badge" data-i18n="fWeb">تطوير مواقع</span>
+            <div class="fallback-art bg-web" style="background: linear-gradient(135deg, #0369a1, #0c4a6e);">
+              <span style="font-size: 2rem;">📱</span>
+              <span data-i18n="w2Thumb">واجهة تطبيق توصيل وتنقل</span>
+            </div>
+            <span class="zoom-hint" data-i18n="hintDetails">معاينة التفاصيل</span>
           </div>
           <div class="project-body">
             <div>
-              <h3>واجهة تطبيق توصيل وتنقل</h3>
-              <p>تصميم وتكويد واجهة مستخدم تفاعلية لتتبع الطلبات وحساب التكلفة بوضوح.</p>
+              <h3 data-i18n="w2Title">واجهات تطبيق توصيل وتنقل ذكي</h3>
+              <p data-i18n="w2Desc">تصميم وتطوير واجهات مستخدم تفاعلية لتتبع الرحلات والطلبات بسلاسة على الجوال.</p>
             </div>
-            <div class="project-actions">
-              <button class="details-btn" onclick="openModal('p3')">تفاصيل المشروع ←</button>
-              <a href="#" class="live-link" target="_blank">معاينة حية ↗</a>
+            <div class="project-footer">
+              <button class="details-btn" onclick="openModal('w2')" data-i18n="btnCase">دراسة الحالة ←</button>
+              <a href="#contact" class="ext-link" data-i18n="btnDemo">طلب عرض توضيحي</a>
             </div>
           </div>
         </article>
 
-        <!-- مشروع 4 -->
-        <article class="project-card" data-category="visuals">
-          <div class="project-thumb alt-3">
-            <span class="cat-tag">رسوم ومحتوى</span>
-            04
+        <!-- عمل 5: رسوم ومحتوى بصري -->
+        <article class="project-card" data-category="visual">
+          <div class="media-box" onclick="openModal('v1')">
+            <span class="cat-badge" data-i18n="fVisual">رسوم ومحتوى بصري</span>
+            <div class="fallback-art bg-visual">
+              <span style="font-size: 2rem;">🤖</span>
+              <span data-i18n="v1Thumb">رسوم توضيحية تعليمية 3D</span>
+            </div>
+            <span class="zoom-hint" data-i18n="hintZoom">تكبير التصميم 🔍</span>
           </div>
           <div class="project-body">
             <div>
-              <h3>سلسلة رسوم تعليمية للخوارزميات</h3>
-              <p>إعداد مخططات بصرية وشخصيات ثلاثية الأبعاد لشرح المفاهيم البرمجية ببساطة.</p>
+              <h3 data-i18n="v1Title">سلسلة رسوم توضيحية لشرح الخوارزميات</h3>
+              <p data-i18n="v1Desc">تصميم شخصيات ومخططات بصرية ثلاثية الأبعاد لتبسيط المفاهيم البرمجية للمحتوى المرئي.</p>
             </div>
-            <div class="project-actions">
-              <button class="details-btn" onclick="openModal('p4')">تفاصيل المشروع ←</button>
-              <a href="#" class="live-link" target="_blank">مشاهدة العرض ↗</a>
+            <div class="project-footer">
+              <button class="details-btn" onclick="openModal('v1')" data-i18n="btnCase">تفاصيل العمل ←</button>
+              <a href="#contact" class="ext-link" data-i18n="btnSimilar">اطلب عملاً مماثلاً</a>
             </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- 4. الخدمات -->
+    <!-- الخدمات -->
     <section id="services" class="container">
       <div class="sec-head">
-        <h2>كيف يمكنني مساعدتك؟</h2>
-        <p>خدمات متكاملة من التخطيط وحتى التسليم النهائي.</p>
+        <h2 data-i18n="srvTitle">الخدمات التي أقدمها</h2>
+        <p data-i18n="srvSub">حلول متكاملة تجمع بين الجاذبية البصرية والأداء التقني.</p>
       </div>
 
       <div class="services-grid">
-        <div class="service-box">
-          <div class="service-icon">💻</div>
-          <h3>تصميم وتطوير المواقع</h3>
-          <p>بناء مواقع تعريفية وصفحات هبوط سريعة ومتجاوبة بالكامل باللغة العربية مع كود نظيف وسهل التطوير.</p>
+        <div class="service-card">
+          <h3 data-i18n="sGraphicHead">🎨 خدمات التصميم الجرافيكي</h3>
+          <p style="color: var(--text-muted); font-size: 0.94rem;" data-i18n="sGraphicSub">بناء صورة بصرية احترافية تعبّر عن هوية مشروعك.</p>
+          <ul>
+            <li data-i18n="sg1">تصميم الشعارات والهويات البصرية المتكاملة.</li>
+            <li data-i18n="sg2">تصميم شعارات المعارض والمطبوعات الترويجية.</li>
+            <li data-i18n="sg3">إنتاج الرسوم التوضيحية والمحتوى البصري للمنصات الرقمية.</li>
+          </ul>
         </div>
-        <div class="service-box">
-          <div class="service-icon">🎨</div>
-          <h3>تصميم الهويات البصرية</h3>
-          <p>ابتكار شعارات وأنظمة بصرية متناسقة تعكس احترافية علامتك التجارية في المعارض والمنصات الرقمية.</p>
-        </div>
-        <div class="service-box">
-          <div class="service-icon">✅</div>
-          <h3>مراجعة الجودة وتجربة المستخدم</h3>
-          <p>فحص المواقع والتطبيقات لاكتشاف الأخطاء البرمجية وتحسين سهولة الاستخدام وسرعة الاستجابة.</p>
+
+        <div class="service-card">
+          <h3 data-i18n="sWebHead">💻 خدمات تصميم وتطوير المواقع</h3>
+          <p style="color: var(--text-muted); font-size: 0.94rem;" data-i18n="sWebSub">تحويل الأفكار والتصاميم إلى مواقع سريعة وعملية.</p>
+          <ul>
+            <li data-i18n="sw1">تصميم وتكويد المواقع الشخصية ومواقع الشركات (HTML/CSS/JS).</li>
+            <li data-i18n="sw2">ضمان التجاوب الكامل مع الهواتف ودعم اللغتين العربية والإنجليزية.</li>
+            <li data-i18n="sw3">فحص جودة البرمجيات وتحسين تجربة المستخدم وسرعة التحميل.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- 5. قسم التواصل -->
+    <!-- التواصل -->
     <section id="contact" class="container">
-      <div class="contact-wrap">
-        <div class="contact-info">
-          <h3>لديك مشروع في بالك؟</h3>
-          <p>أرسل تفاصيل فكرتك وسأرد عليك خلال 24 ساعة بخطة عمل مقترحة وتقدير للمدة والتكلفة.</p>
-          <ul class="info-list">
-            <li>📧 البريد: your.email@example.com</li>
-            <li>📍 الموقع: جدة، المملكة العربية السعودية</li>
-            <li>🔗 روابط: GitHub • Behance • LinkedIn</li>
-          </ul>
+      <div class="contact-box">
+        <div class="contact-details">
+          <h3 data-i18n="cntTitle">لنبدأ العمل على مشروعك القادم</h3>
+          <p data-i18n="cntDesc">سواء كنت تحتاج إلى هوية بصرية جديدة أو موقع إلكتروني متكامل، أرسل تفاصيل طلبك وسأتواصل معك قريباً.</p>
+          <div class="direct-links">
+            <span>📧 your.email@example.com</span>
+            <span data-i18n="cntCity">📍 جدة، المملكة العربية السعودية</span>
+            <span>🔗 GitHub • Behance • LinkedIn</span>
+          </div>
         </div>
 
         <form class="contact-form" id="contactForm">
-          <div class="form-group">
-            <label for="name">الاسم الكامل</label>
-            <input type="text" id="name" required placeholder="أدخل اسمك" />
+          <div class="field">
+            <label for="cName" data-i18n="lblName">الاسم</label>
+            <input type="text" id="cName" required data-ph-ar="اكتب اسمك الكامل" data-ph-en="Enter your full name" placeholder="اكتب اسمك الكامل" />
           </div>
-          <div class="form-group">
-            <label for="email">البريد الإلكتروني</label>
-            <input type="email" id="email" required placeholder="name@example.com" />
+          <div class="field">
+            <label for="cEmail" data-i18n="lblEmail">البريد الإلكتروني</label>
+            <input type="email" id="cEmail" required placeholder="name@example.com" />
           </div>
-          <div class="form-group">
-            <label for="type">نوع المشروع</label>
-            <select id="type">
-              <option>موقع شخصي / تعريفي</option>
-              <option>هوية بصرية وشعار</option>
-              <option>محتوى بصري / رسوم توضيحية</option>
-              <option>أخرى</option>
+          <div class="field">
+            <label for="cService" data-i18n="lblService">نوع الخدمة المطلوبة</label>
+            <select id="cService">
+              <option data-i18n="opt1">تصميم وتطوير موقع إلكتروني</option>
+              <option data-i18n="opt2">تصميم شعار وهوية بصرية</option>
+              <option data-i18n="opt3">باقة متكاملة (هوية + موقع)</option>
+              <option data-i18n="opt4">رسوم توضيحية ومحتوى بصري</option>
             </select>
           </div>
-          <div class="form-group">
-            <label for="msg">تفاصيل المشروع</label>
-            <textarea id="msg" rows="4" required placeholder="اشرح باختصار ما تريد تنفيذه..."></textarea>
+          <div class="field">
+            <label for="cMsg" data-i18n="lblMsg">تفاصيل المشروع</label>
+            <textarea id="cMsg" rows="4" required data-ph-ar="حدثني عن مشروعك والهدف منه..." data-ph-en="Tell me about your project and goals..." placeholder="حدثني عن مشروعك والهدف منه..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
-          <p id="formFeedback" style="font-size: 0.9rem; color: #10b981; font-weight: 700;"></p>
+          <button type="submit" class="btn btn-primary" data-i18n="btnSend">إرسال الطلب</button>
+          <p id="formMsg" style="font-size: 0.9rem; color: var(--accent); font-weight: 700;"></p>
         </form>
       </div>
     </section>
@@ -668,33 +790,304 @@
 
   <footer>
     <div class="container">
-      <p>© 2026 جميع الحقوق محفوظة — [اسمك هنا]</p>
+      <p data-i18n="footer">© 2026 جميع الحقوق محفوظة — إيهاب محمد</p>
     </div>
   </footer>
 
-  <!-- النافذة المنبثقة لدراسة الحالة -->
-  <div class="modal-overlay" id="projectModal">
-    <div class="modal-box">
-      <button class="close-modal" onclick="closeModal()" aria-label="إغلاق">×</button>
-      <div class="modal-meta" id="mCategory">تصنيف المشروع</div>
-      <h3 id="mTitle">عنوان المشروع</h3>
-      <div class="modal-section">
-        <h4>التحدي والمشكلة:</h4>
-        <p id="mProblem"></p>
+  <!-- النافذة المنبثقة (دراسة الحالة + معاينة الصورة) -->
+  <div class="modal-overlay" id="workModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
+      <img id="mImg" class="modal-preview-img" src="" alt="" />
+      <div class="modal-meta" id="mMeta"></div>
+      <h3 id="mTitle"></h3>
+      <div class="modal-block">
+        <h4 data-i18n="mGoalHead">الهدف من العمل:</h4>
+        <p id="mGoal"></p>
       </div>
-      <div class="modal-section">
-        <h4>الحل والتنفيذ:</h4>
-        <p id="mSolution"></p>
+      <div class="modal-block">
+        <h4 data-i18n="mExecHead">التنفيذ والأدوات:</h4>
+        <p id="mExec"></p>
       </div>
-      <div class="modal-section">
-        <h4>النتيجة والأدوات المستخدمة:</h4>
-        <p id="mResult"></p>
+      <div class="modal-block">
+        <h4 data-i18n="mOutHead">النتيجة:</h4>
+        <p id="mOut"></p>
       </div>
     </div>
   </div>
 
   <script>
-    // 1. تبديل الوضع الليلي والنهاري
+    let lang = 'ar';
+
+    const dict = {
+      ar: {
+        pageTitle: "معرض الأعمال | تصميم جرافيك وتطوير مواقع",
+        brand: "إيهاب",
+        navWork: "معرض الأعمال",
+        navServices: "الخدمات",
+        navContact: "تواصل معي",
+        navCta: "ابدأ مشروعك",
+        pillWeb: "💻 تطوير واجهات الويب",
+        pillGraphic: "🎨 تصميم جرافيك وهويات",
+        heroTitle: "أجمع بين <span>برمجة المواقع</span> و<span>التصميم الجرافيكي</span> لبناء حضور رقمي متكامل.",
+        heroDesc: "أساعد العلامات التجارية والمشاريع على الظهور بهوية بصرية مميزة ومواقع إلكترونية سريعة ومتجاوبة تترك انطباعاً احترافياً من اللحظة الأولى.",
+        btnExplore: "استعراض الأعمال",
+        btnHire: "طلب عرض سعر",
+        statWeb: "موقع وواجهة رقمية",
+        statGraphic: "هوية وتصميم جرافيكي",
+        lblWebTools: "أدوات تطوير الويب:",
+        lblGraphicTools: "أدوات التصميم الجرافيكي:",
+        toolBrand: "الهويات البصرية",
+        toolLogo: "تصميم الشعارات",
+        toolExpo: "تصاميم المعارض",
+        tool3d: "الرسوم التوضيحية 3D",
+        portTitle: "معرض الأعمال",
+        portSub: "تصفّح أعمالي في تصميم الجرافيك وتطوير المواقع، واضغط على أي عمل لمعاينة التفاصيل أو تكبير التصميم.",
+        fAll: "الكل",
+        fGraphic: "تصميم جرافيك وهويات",
+        fWeb: "تطوير مواقع",
+        fVisual: "رسوم ومحتوى بصري",
+        hintDetails: "معاينة التفاصيل",
+        hintZoom: "تكبير التصميم 🔍",
+        btnCase: "دراسة الحالة ←",
+        btnVisit: "زيارة الموقع ↗",
+        btnSimilar: "اطلب تصميماً مماثلاً",
+        btnDemo: "طلب عرض توضيحي",
+        w1Thumb: "واجهة بوابة القبول والتسجيل",
+        w1Title: "موقع وبوابة تسجيل مدرسة الريان",
+        w1Desc: "تصميم وتطوير موقع تعريفي ونموذج تسجيل طلابي متجاوب بالكامل باللغة العربية.",
+        g1Thumb: "هوية وشعار Code Saad",
+        g1Title: "تصميم شعار وهوية Code Saad",
+        g1Desc: "بناء هوية بصرية عصرية تجمع بين الطابع التقني والوضوح البصري للاستخدام الرقمي والمطبوع.",
+        g2Thumb: "الهوية البصرية للمعارض",
+        g2Title: "شعارات وهويات المعارض التجارية",
+        g2Desc: "تصميم حزمة بصرية متكاملة للأجنحة واللافتات والمنشورات التعريفية للفعاليات.",
+        w2Thumb: "واجهة تطبيق توصيل وتنقل",
+        w2Title: "واجهات تطبيق توصيل وتنقل ذكي",
+        w2Desc: "تصميم وتطوير واجهات مستخدم تفاعلية لتتبع الرحلات والطلبات بسلاسة على الجوال.",
+        v1Thumb: "رسوم توضيحية تعليمية 3D",
+        v1Title: "سلسلة رسوم توضيحية لشرح الخوارزميات",
+        v1Desc: "تصميم شخصيات ومخططات بصرية ثلاثية الأبعاد لتبسيط المفاهيم البرمجية للمحتوى المرئي.",
+        srvTitle: "الخدمات التي أقدمها",
+        srvSub: "حلول متكاملة تجمع بين الجاذبية البصرية والأداء التقني.",
+        sGraphicHead: "🎨 خدمات التصميم الجرافيكي",
+        sGraphicSub: "بناء صورة بصرية احترافية تعبّر عن هوية مشروعك.",
+        sg1: "تصميم الشعارات والهويات البصرية المتكاملة.",
+        sg2: "تصميم شعارات المعارض والمطبوعات الترويجية.",
+        sg3: "إنتاج الرسوم التوضيحية والمحتوى البصري للمنصات الرقمية.",
+        sWebHead: "💻 خدمات تصميم وتطوير المواقع",
+        sWebSub: "تحويل الأفكار والتصاميم إلى مواقع سريعة وعملية.",
+        sw1: "تصميم وتكويد المواقع الشخصية ومواقع الشركات (HTML/CSS/JS).",
+        sw2: "ضمان التجاوب الكامل مع الهواتف ودعم اللغتين العربية والإنجليزية.",
+        sw3: "فحص جودة البرمجيات وتحسين تجربة المستخدم وسرعة التحميل.",
+        cntTitle: "لنبدأ العمل على مشروعك القادم",
+        cntDesc: "سواء كنت تحتاج إلى هوية بصرية جديدة أو موقع إلكتروني متكامل، أرسل تفاصيل طلبك وسأتواصل معك قريباً.",
+        cntCity: "📍 جدة، المملكة العربية السعودية",
+        lblName: "الاسم",
+        lblEmail: "البريد الإلكتروني",
+        lblService: "نوع الخدمة المطلوبة",
+        opt1: "تصميم وتطوير موقع إلكتروني",
+        opt2: "تصميم شعار وهوية بصرية",
+        opt3: "باقة متكاملة (هوية + موقع)",
+        opt4: "رسوم توضيحية ومحتوى بصري",
+        lblMsg: "تفاصيل المشروع",
+        btnSend: "إرسال الطلب",
+        footer: "© 2026 جميع الحقوق محفوظة — إيهاب محمد",
+        mGoalHead: "الهدف من العمل:",
+        mExecHead: "التنفيذ والأدوات:",
+        mOutHead: "النتيجة:",
+        sentOk: "تم استلام رسالتك بنجاح! سأتواصل معك قريباً."
+      },
+      en: {
+        pageTitle: "Portfolio | Graphic Design & Web Development",
+        brand: "Ehab",
+        navWork: "Portfolio",
+        navServices: "Services",
+        navContact: "Contact",
+        navCta: "Start a Project",
+        pillWeb: "💻 Web Development",
+        pillGraphic: "🎨 Graphic & Brand Design",
+        heroTitle: "Blending <span>Web Development</span> & <span>Graphic Design</span> to build complete digital brands.",
+        heroDesc: "I help businesses and creators stand out with distinctive visual identities and fast, responsive websites that make a lasting impression.",
+        btnExplore: "View Portfolio",
+        btnHire: "Request a Quote",
+        statWeb: "Websites & UI Projects",
+        statGraphic: "Brand & Graphic Designs",
+        lblWebTools: "Web Development Stack:",
+        lblGraphicTools: "Graphic Design Specialties:",
+        toolBrand: "Brand Identity",
+        toolLogo: "Logo Design",
+        toolExpo: "Exhibition Branding",
+        tool3d: "3D Illustrations",
+        portTitle: "Selected Portfolio",
+        portSub: "Browse my graphic design and web development projects. Click any card for details or full preview.",
+        fAll: "All",
+        fGraphic: "Graphic & Branding",
+        fWeb: "Web Development",
+        fVisual: "Visuals & 3D",
+        hintDetails: "View Details",
+        hintZoom: "Zoom Design 🔍",
+        btnCase: "Case Study →",
+        btnVisit: "Live Site ↗",
+        btnSimilar: "Request Similar",
+        btnDemo: "Request Demo",
+        w1Thumb: "Admission Portal UI",
+        w1Title: "Al-Rayan School Website & Registration Portal",
+        w1Desc: "Full responsive Arabic RTL website and student admission portal built with clean front-end architecture.",
+        g1Thumb: "Code Saad Brand Identity",
+        g1Title: "Code Saad Logo & Visual Identity",
+        g1Desc: "Modern brand identity combining technical precision with visual clarity across digital and print assets.",
+        g2Thumb: "Exhibition Visual Identity",
+        g2Title: "Trade Exhibition Logos & Branding",
+        g2Desc: "Complete visual packages for event booths, banners, and promotional print materials.",
+        w2Thumb: "Ride-Hailing App UI",
+        w2Title: "Smart Delivery & Ride-Hailing UI",
+        w2Desc: "Interactive mobile-first front-end interfaces for seamless trip and order tracking.",
+        v1Thumb: "3D Educational Illustrations",
+        v1Title: "Algorithms Visual Illustration Series",
+        v1Desc: "Custom 3D characters and visual diagrams simplifying programming concepts for video content.",
+        srvTitle: "Services I Offer",
+        srvSub: "Integrated solutions combining visual appeal with technical performance.",
+        sGraphicHead: "🎨 Graphic Design Services",
+        sGraphicSub: "Crafting a cohesive visual image that represents your brand.",
+        sg1: "Logo design and complete brand identity guidelines.",
+        sg2: "Exhibition branding, signage, and promotional print design.",
+        sg3: "Custom illustrations and visual assets for digital platforms.",
+        sWebHead: "💻 Web Design & Development",
+        sWebSub: "Turning ideas and designs into fast, functional websites.",
+        sw1: "Custom portfolio and business websites using clean HTML, CSS, and JavaScript.",
+        sw2: "Full mobile responsiveness with bilingual Arabic (RTL) and English (LTR) support.",
+        sw3: "Software quality assurance (QA), UX optimization, and performance tuning.",
+        cntTitle: "Let's Build Your Next Project",
+        cntDesc: "Whether you need a fresh visual identity or a full website, send your details and I will get back to you soon.",
+        cntCity: "📍 Jeddah, Saudi Arabia",
+        lblName: "Full Name",
+        lblEmail: "Email Address",
+        lblService: "Service Needed",
+        opt1: "Website Design & Development",
+        opt2: "Logo & Brand Identity",
+        opt3: "Full Package (Branding + Website)",
+        opt4: "Illustrations & Visual Content",
+        lblMsg: "Project Details",
+        btnSend: "Send Inquiry",
+        footer: "© 2026 All Rights Reserved — Ehab Mohamed",
+        mGoalHead: "Project Goal:",
+        mExecHead: "Execution & Tools:",
+        mOutHead: "Outcome:",
+        sentOk: "Inquiry received! I will reach out to you shortly."
+      }
+    };
+
+    // بيانات المشاريع (أضف مسار الصورة في حقل img عند توفرها، مثل: "images/code-saad.png")
+    const worksData = {
+      w1: {
+        img: "",
+        ar: {
+          meta: "تطوير مواقع • 2026",
+          title: "موقع وبوابة تسجيل مدرسة الريان",
+          goal: "توفير واجهة عصرية وسهلة الاستخدام لأولياء الأمور لإتمام تسجيل الطلاب إلكترونياً.",
+          exec: "بناء الموقع باستخدام HTML5 و CSS3 و JavaScript مع خط Cairo ودعم كامل لاتجاه RTL والتجاوب مع الجوال.",
+          out: "تسريع عملية التقديم وتوفير تجربة تصفح سلسة ومستقرة."
+        },
+        en: {
+          meta: "Web Development • 2026",
+          title: "Al-Rayan School Website & Registration Portal",
+          goal: "Provide an intuitive online portal for parents to complete student admissions smoothly.",
+          exec: "Built with semantic HTML5, modern CSS3, modular JavaScript, Cairo font, and full RTL mobile responsiveness.",
+          out: "Streamlined admission workflow with fast load times across devices."
+        }
+      },
+      g1: {
+        img: "", // ضع هنا "images/code-saad.png" لعرض صورتك داخل النافذة المنبثقة
+        ar: {
+          meta: "تصميم جرافيك وهويات • 2026",
+          title: "تصميم شعار وهوية Code Saad",
+          goal: "ابتكار شعار تقني يعبر عن البرمجة والاحترافية ويسهل استخدامه على الشاشات والمطبوعات.",
+          exec: "تطوير الفكرة من السكتش الأولي إلى النسخة الرقمية النهائية بنظام ألوان متوازن.",
+          out: "هوية بصرية مرنة قابلة للتطبيق على الموقع الإلكتروني وحسابات التواصل."
+        },
+        en: {
+          meta: "Graphic & Branding • 2026",
+          title: "Code Saad Logo & Visual Identity",
+          goal: "Create a clean tech-oriented logo representing coding excellence across digital and print media.",
+          exec: "Developed from initial geometric concepts into a balanced vector identity system.",
+          out: "Versatile brand identity ready for web and social media presence."
+        }
+      },
+      g2: {
+        img: "",
+        ar: {
+          meta: "تصميم جرافيك وهويات • 2025",
+          title: "شعارات وهويات المعارض التجارية",
+          goal: "تصميم حضور بصري لافت يميز الجهة المشاركة وسط ازدحام المعارض.",
+          exec: "إعداد الشعار والخلفيات الدعائية والملفات التعريفية بدقة طباعية عالية.",
+          out: "تناسق بصري كامل في جميع المواد المعروضة للزوار."
+        },
+        en: {
+          meta: "Graphic & Branding • 2025",
+          title: "Trade Exhibition Logos & Branding",
+          goal: "Design a standout visual presence for exhibitors in competitive trade shows.",
+          exec: "Produced high-resolution logos, booth backdrops, and print collateral.",
+          out: "Cohesive visual identity across all visitor touchpoints."
+        }
+      },
+      w2: {
+        img: "",
+        ar: {
+          meta: "تطوير مواقع وواجهات • 2025",
+          title: "واجهات تطبيق توصيل وتنقل ذكي",
+          goal: "تبسيط خطوات طلب الرحلة أو التوصيل في شاشة واحدة واضحة.",
+          exec: "تصميم وتكويد واجهة أمامية سريعة الاستجابة مع التركيز على سهولة الوصول.",
+          out: "تجربة مستخدم مريحة تقلل عدد النقرات المطلوبة لإتمام الطلب."
+        },
+        en: {
+          meta: "Web & UI Development • 2025",
+          title: "Smart Delivery & Ride-Hailing UI",
+          goal: "Simplify ride and delivery booking into a clean, single-screen flow.",
+          exec: "Designed and coded a responsive front-end prioritizing clarity and ease of use.",
+          out: "Intuitive user flow reducing the steps needed to place an order."
+        }
+      },
+      v1: {
+        img: "",
+        ar: {
+          meta: "رسوم ومحتوى بصري • 2026",
+          title: "سلسلة رسوم توضيحية لشرح الخوارزميات",
+          goal: "تحويل المفاهيم البرمجية المجردة إلى قصص بصرية سهلة الفهم.",
+          exec: "إنتاج شخصيات ثلاثية الأبعاد ومخططات توضيحية متسلسلة تدعم المحتوى التعليمي.",
+          out: "رفع جودة الشرح البصري وتفاعل المشاهدين مع المادة التعليمية."
+        },
+        en: {
+          meta: "Visuals & 3D • 2026",
+          title: "Algorithms Visual Illustration Series",
+          goal: "Turn abstract programming concepts into engaging, easy-to-follow visual stories.",
+          exec: "Created custom 3D characters and step-by-step diagrams for educational videos.",
+          out: "Enhanced visual clarity and viewer engagement."
+        }
+      }
+    };
+
+    // تبديل اللغة
+    const langBtn = document.getElementById('langToggle');
+    langBtn.addEventListener('click', () => {
+      lang = lang === 'ar' ? 'en' : 'ar';
+      const html = document.documentElement;
+      html.setAttribute('lang', lang);
+      html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      langBtn.textContent = lang === 'ar' ? 'EN' : 'عربي';
+      document.title = dict[lang].pageTitle;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[lang][key]) el.innerHTML = dict[lang][key];
+      });
+
+      document.querySelectorAll('[data-ph-ar]').forEach(el => {
+        el.placeholder = el.getAttribute(`data-ph-${lang}`);
+      });
+    });
+
+    // تبديل الوضع الليلي/النهاري
     const themeBtn = document.getElementById('themeToggle');
     themeBtn.addEventListener('click', () => {
       const html = document.documentElement;
@@ -703,7 +1096,7 @@
       themeBtn.textContent = isLight ? '☀️' : '🌙';
     });
 
-    // 2. تصفية المشاريع حسب الفئة
+    // تصفية الأعمال
     const filterBtns = document.querySelectorAll('.filter-btn');
     const cards = document.querySelectorAll('.project-card');
 
@@ -712,57 +1105,33 @@
         filterBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
-
         cards.forEach(card => {
-          if (filter === 'all' || card.dataset.category === filter) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
+          card.classList.toggle('hidden', filter !== 'all' && card.dataset.category !== filter);
         });
       });
     });
 
-    // 3. بيانات دراسة الحالة لكل مشروع (عدّلها بمشاريعك الحقيقية)
-    const projectsData = {
-      p1: {
-        category: 'تطوير مواقع • 2026',
-        title: 'بوابة القبول والتسجيل الرقمية',
-        problem: 'صعوبة إكمال استمارة التسجيل عبر الهواتف الذكية وكثرة الأخطاء أثناء إدخال البيانات.',
-        solution: 'إعادة بناء الواجهة بتصميم متجاوب يدعم اللغة العربية (RTL) مع تقسيم النموذج إلى خطوات واضحة وتحقق فوري.',
-        result: 'تسريع عملية التسجيل وتقليل أخطاء الإدخال. الأدوات: HTML5, CSS3, JavaScript.'
-      },
-      p2: {
-        category: 'هويات وتصميم • 2026',
-        title: 'الهوية البصرية لمعرض تقني',
-        problem: 'الحاجة لهوية بصرية حديثة تجمع بين الطابع التقني وسهولة التطبيق على اللافتات والمطبوعات.',
-        solution: 'تصميم شعار هندسي مرن مع لوحة ألوان عالية التباين ونماذج تطبيقية جاهزة للطباعة والعرض الرقمي.',
-        result: 'توحيد المظهر البصري لجميع منصات المعرض. الأدوات: برامج التصميم الجرافيكي والذكاء الاصطناعي.'
-      },
-      p3: {
-        category: 'تطوير مواقع • 2025',
-        title: 'واجهة تطبيق توصيل وتنقل',
-        problem: 'تشتت المستخدم في شاشة طلب الرحلة وصعوبة تتبع حالة السائق.',
-        solution: 'تصميم واجهة أمامية نظيفة تركز على الخريطة وبطاقة تفاصيل الرحلة السفلية بأقل عدد من النقرات.',
-        result: 'تجربة مستخدم سلسة وسريعة الاستجابة على مختلف الشاشات.'
-      },
-      p4: {
-        category: 'رسوم ومحتوى • 2026',
-        title: 'سلسلة رسوم تعليمية للخوارزميات',
-        problem: 'صعوبة استيعاب المفاهيم البرمجية المجردة من خلال الشرح النصي فقط.',
-        solution: 'إنتاج رسوم توضيحية وشخصيات بصرية تشرح خطوات عمل الخوارزميات خطوة بخطوة.',
-        result: 'زيادة وضوح المحتوى التعليمي وجاذبيته للمشاهدين.'
-      }
-    };
+    // النافذة المنبثقة
+    const modal = document.getElementById('workModal');
+    const mImg = document.getElementById('mImg');
 
-    const modal = document.getElementById('projectModal');
     function openModal(id) {
-      const data = projectsData[id];
-      document.getElementById('mCategory').textContent = data.category;
-      document.getElementById('mTitle').textContent = data.title;
-      document.getElementById('mProblem').textContent = data.problem;
-      document.getElementById('mSolution').textContent = data.solution;
-      document.getElementById('mResult').textContent = data.result;
+      const item = worksData[id];
+      const info = item[lang];
+
+      if (item.img) {
+        mImg.src = item.img;
+        mImg.alt = info.title;
+        mImg.style.display = 'block';
+      } else {
+        mImg.style.display = 'none';
+      }
+
+      document.getElementById('mMeta').textContent = info.meta;
+      document.getElementById('mTitle').textContent = info.title;
+      document.getElementById('mGoal').textContent = info.goal;
+      document.getElementById('mExec').textContent = info.exec;
+      document.getElementById('mOut').textContent = info.out;
       modal.classList.add('open');
     }
 
@@ -774,10 +1143,10 @@
       if (e.target === modal) closeModal();
     });
 
-    // 4. محاكاة إرسال نموذج التواصل
+    // نموذج التواصل
     document.getElementById('contactForm').addEventListener('submit', function(e) {
       e.preventDefault();
-      document.getElementById('formFeedback').textContent = 'تم استلام رسالتك بنجاح! سأتواصل معك قريباً.';
+      document.getElementById('formMsg').textContent = dict[lang].sentOk;
       this.reset();
     });
   </script>
