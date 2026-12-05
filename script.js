@@ -178,9 +178,9 @@ const dict = {
     kContact: "تواصل",
     contactTitle: "لنتحدث عن مشروعك القادم",
     contactDesc: "أرسل تفاصيل فكرتك أو الموقع أو التصميم المطلوب وسأرد عليك في أقرب وقت.",
-    locText: "📍 جدة، المملكة العربية السعودية",
+    locText: "جدة، المملكة العربية السعودية",
     socialLabel: "حسابات التواصل ومعارض الأعمال:",
-    emailChip: "البريد المباشر ✉",
+    emailChip: "البريد المباشر",
     lblName: "الاسم",
     lblEmail: "البريد الإلكتروني",
     lblType: "نوع المشروع",
@@ -242,9 +242,9 @@ const dict = {
     kContact: "Contact",
     contactTitle: "Let's Talk About Your Project",
     contactDesc: "Share your idea, website scope, or design request and I will reply promptly.",
-    locText: "📍 Jeddah, Saudi Arabia",
+    locText: "Jeddah, Saudi Arabia",
     socialLabel: "Social & Portfolio Links:",
-    emailChip: "Direct Email ✉",
+    emailChip: "Direct Email",
     lblName: "Name",
     lblEmail: "Email Address",
     lblType: "Project Type",
@@ -353,33 +353,37 @@ function renderProjects() {
 }
 
 const langBtn = document.getElementById("langToggle");
-langBtn.addEventListener("click", () => {
-  lang = lang === "ar" ? "en" : "ar";
-  const html = document.documentElement;
-  html.setAttribute("lang", lang);
-  html.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
-  langBtn.textContent = lang === "ar" ? "EN" : "عربي";
-  document.title = dict[lang].pageTitle;
+if (langBtn) {
+  langBtn.addEventListener("click", () => {
+    lang = lang === "ar" ? "en" : "ar";
+    const html = document.documentElement;
+    html.setAttribute("lang", lang);
+    html.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
+    langBtn.textContent = lang === "ar" ? "EN" : "عربي";
+    document.title = dict[lang].pageTitle;
 
-  document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.getAttribute("data-i18n");
-    if (dict[lang][key]) el.innerHTML = dict[lang][key];
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[lang][key]) el.innerHTML = dict[lang][key];
+    });
+
+    document.querySelectorAll("[data-ph-ar]").forEach((el) => {
+      el.placeholder = el.getAttribute(`data-ph-${lang}`);
+    });
+
+    renderProjects();
   });
-
-  document.querySelectorAll("[data-ph-ar]").forEach((el) => {
-    el.placeholder = el.getAttribute(`data-ph-${lang}`);
-  });
-
-  renderProjects();
-});
+}
 
 const themeBtn = document.getElementById("themeToggle");
-themeBtn.addEventListener("click", () => {
-  const html = document.documentElement;
-  const isLight = html.getAttribute("data-theme") === "light";
-  html.setAttribute("data-theme", isLight ? "dark" : "light");
-  themeBtn.textContent = isLight ? "☀️" : "🌙";
-});
+if (themeBtn) {
+  themeBtn.addEventListener("click", () => {
+    const html = document.documentElement;
+    const isLight = html.getAttribute("data-theme") === "light";
+    html.setAttribute("data-theme", isLight ? "dark" : "light");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
 
 document.querySelectorAll(".filter-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -395,7 +399,7 @@ const mImg = document.getElementById("mImg");
 
 function openModal(id) {
   const item = PORTFOLIO_ITEMS.find((entry) => entry.id === id);
-  if (!item) return;
+  if (!item || !modal) return;
   const info = item[lang];
   mImg.alt = info.title;
   attachSmartImageLoader(mImg, item.file, () => {
@@ -410,17 +414,22 @@ function openModal(id) {
 }
 
 function closeModal() {
-  modal.classList.remove("open");
+  if (modal) modal.classList.remove("open");
 }
 
-modal.addEventListener("click", (e) => {
-  if (e.target === modal) closeModal();
-});
+if (modal) {
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+}
 
-document.getElementById("contactForm").addEventListener("submit", function (e) {
-  e.preventDefault();
-  document.getElementById("formFeedback").textContent = dict[lang].sentOk;
-  this.reset();
-});
+const contactForm = document.getElementById("contactForm");
+if (contactForm) {
+  contactForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    document.getElementById("formFeedback").textContent = dict[lang].sentOk;
+    this.reset();
+  });
+}
 
 renderProjects();
