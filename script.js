@@ -448,7 +448,7 @@ function buildImageCandidates(fileName) {
   const baseName = fileName.replace(/\.(png|jpg|jpeg|webp|svg|avif|jfif|bmp)$/i, "");
   const folders = ["images/", "img/", ""];
   // أضف الصيغة الجديدة إلى مصفوفة الامتدادات مع الاحتفاظ بالقديمة
-  const exts = [".png", ".jpg", ".jpeg", ".webp", ".svg", ".avif", ".jfif", ".bmp"];
+  const exts = ["Alrayn School.png", ".jpg", ".jpeg", ".webp", ".svg", ".avif", ".jfif", ".bmp"];
   const candidates = [];
 
   folders.forEach((folder) => {
