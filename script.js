@@ -7,31 +7,31 @@ const PORTFOLIO_ITEMS = [
     category: "web",
     file: "website-preview.png",
     icon: "🌐",
-    gradClass: "grad-web",
+    toneClass: "tone-web",
     liveUrl: "https://ehab-mohammed98.github.io/Ryan/index.html",
     ar: {
       badge: "مواقع",
-      thumbLabel: "بوابة تسجيل وموقع متجاوب",
+      fallbackText: "موقع وبوابة تسجيل إلكترونية",
       title: "موقع وبوابة تسجيل إلكترونية",
-      desc: "واجهة ويب متجاوبة باللغة العربية مع تجربة استخدام واضحة وسريعة على جميع الشاشات.",
-      cta: "دراسة الحالة ←",
+      desc: "واجهة ويب متجاوبة باللغة العربية تدعم التصفح السلس على الهواتف والحواسيب.",
+      cta: "عرض التفاصيل ←",
       linkText: "زيارة الموقع ↗",
       meta: "مواقع إلكترونية",
-      aim: "تقديم واجهة رقمية واضحة وسريعة تتيح للمستخدمين استعراض المعلومات وإتمام التسجيل بسهولة.",
-      specs: "تصميم متجاوب (HTML5, CSS3, JavaScript) مع دعم الاتجاهين واختبار التصفح على مختلف الأجهزة.",
-      result: "تجربة استخدام سلسة ووضوح عالٍ في عرض المحتوى."
+      aim: "تقديم واجهة رقمية واضحة وسريعة تتيح استعراض المعلومات والتسجيل بسهولة.",
+      specs: "تطوير متجاوب باستخدام HTML5 و CSS3 و JavaScript مع دعم RTL/LTR.",
+      result: "تجربة استخدام واضحة وسريعة عبر مختلف الأجهزة."
     },
     en: {
       badge: "Websites",
-      thumbLabel: "Responsive Website & Portal",
+      fallbackText: "Responsive Website & Portal",
       title: "Website & Online Registration Portal",
-      desc: "Responsive Arabic/English web interface with clear navigation and fast performance.",
-      cta: "Case Study ←",
+      desc: "Responsive web interface built for clear navigation across mobile and desktop.",
+      cta: "View Details ←",
       linkText: "Live Site ↗",
       meta: "Websites",
-      aim: "Deliver a fast, clear web interface enabling visitors to explore information and register smoothly.",
-      specs: "Responsive HTML5, CSS3, and JavaScript with RTL/LTR support and cross-device testing.",
-      result: "Smooth user flow and clear information hierarchy."
+      aim: "Deliver a clean, responsive web interface for exploring info and registering smoothly.",
+      specs: "Built with HTML5, CSS3, and JavaScript with RTL/LTR support and responsive layout.",
+      result: "Smooth user flow and clear content hierarchy across screens."
     }
   },
   {
@@ -39,31 +39,31 @@ const PORTFOLIO_ITEMS = [
     category: "brand",
     file: "brand-identity.png",
     icon: "🎨",
-    gradClass: "grad-brand",
+    toneClass: "tone-brand",
     liveUrl: "#contact",
     ar: {
       badge: "هوية بصرية",
-      thumbLabel: "شعار ونظام هوية بصرية",
+      fallbackText: "هوية بصرية وشعار علامة تجارية",
       title: "هوية بصرية وشعار علامة تجارية",
-      desc: "تصميم شعار مرن مع لوحة ألوان وخطوط وقواعد تطبيق متماسكة للرقمي والمطبوع.",
-      cta: "تفاصيل التصميم ←",
+      desc: "نظام بصري متكامل يشمل الشعار والألوان والخطوط وتطبيقات الهوية.",
+      cta: "عرض التفاصيل ←",
       linkText: "اطلب هوية",
       meta: "هوية بصرية",
-      aim: "بناء شخصية بصرية مميزة تعكس هوية المشروع وتسهل تمييزه.",
-      specs: "تحديد الشعار الأساسي والنسخ البديلة، الألوان، الخطوط، ونماذج التطبيق الرقمية والمطبوعة.",
-      result: "حضور بصري متسق يعزز موثوقية العلامة."
+      aim: "بناء شخصية بصرية مميزة تسهل تمييز المشروع وتعزز حضوره.",
+      specs: "صياغة الشعار الأساسي والنسخ الفرعية مع لوحة ألوان وخطوط ونماذج تطبيق.",
+      result: "حضور بصري متسق عبر المنصات الرقمية والمطبوعات."
     },
     en: {
       badge: "Branding",
-      thumbLabel: "Logo & Visual Identity System",
+      fallbackText: "Brand Identity & Logo System",
       title: "Brand Identity & Logo Design",
-      desc: "Flexible logo, color palette, typography, and application rules for digital and print.",
-      cta: "Case Study ←",
-      linkText: "Order Now",
+      desc: "Cohesive visual system covering logo marks, palette, typography, and mockups.",
+      cta: "View Details ←",
+      linkText: "Order Identity",
       meta: "Brand Identity",
-      aim: "Create a distinctive visual identity that reflects the brand's character.",
-      specs: "Primary and secondary logo marks, color system, typography, and digital/print mockups.",
-      result: "Consistent brand presence across touchpoints."
+      aim: "Create a distinctive visual identity that strengthens recognition and trust.",
+      specs: "Primary and secondary marks, color palette, typography, and real-world mockups.",
+      result: "Consistent brand presentation across digital and print touchpoints."
     }
   },
   {
@@ -71,31 +71,31 @@ const PORTFOLIO_ITEMS = [
     category: "trophy",
     file: "trophy-design.png",
     icon: "🏆",
-    gradClass: "grad-trophy",
+    toneClass: "tone-trophy",
     liveUrl: "#contact",
     ar: {
       badge: "دروع",
-      thumbLabel: "درع تكريم أكريليك وخشب",
+      fallbackText: "تصميم دروع تكريمية ورعاية",
       title: "تصميم دروع تكريمية ورعاية",
-      desc: "توزيع متوازن للنصوص والشعارات والرموز يراعي خامة التنفيذ ودقة الحفر أو الطباعة.",
-      cta: "تفاصيل الدرع ←",
-      linkText: "اطلب تصميماً",
+      desc: "تصاميم دروع أنيقة تراعي الخامة وتوازن النصوص والشعارات للتكريم والفعاليات.",
+      cta: "عرض التفاصيل ←",
+      linkText: "اطلب درعاً",
       meta: "دروع تكريمية",
-      aim: "إخراج درع تكريم أنيق يليق بالمناسبة والمكرَّمين أو الجهات الراعية.",
-      specs: "مراعاة خامة الدرع (أكريليك، خشب، أو معدن)، توازن المساحات، ووضوح النصوص والشعارات.",
-      result: "تصميم جاهز للتنفيذ بدقة عالية دون ازدحام بصري."
+      aim: "إخراج درع تكريم أنيق ومتوازن يليق بالمناسبة والمكرَّمين.",
+      specs: "مراعاة خامة الدرع، وضوح الألقاب والشعارات، وتناسق المساحات.",
+      result: "تصميم واضح وجاهز للتنفيذ دون ازدحام بصري."
     },
     en: {
       badge: "Trophies",
-      thumbLabel: "Acrylic & Wood Trophy Design",
+      fallbackText: "Commemorative & Sponsor Trophies",
       title: "Commemorative & Sponsor Trophies",
-      desc: "Balanced typography, emblems, and layout tailored for laser engraving or print production.",
-      cta: "Case Study ←",
-      linkText: "Order Now",
+      desc: "Balanced trophy layouts tailored to material fit, emblems, and ceremonial clarity.",
+      cta: "View Details ←",
+      linkText: "Order Trophy",
       meta: "Trophies & Awards",
-      aim: "Produce an elegant award design fitting the ceremony and recipients.",
-      specs: "Tailored to acrylic, wood, or metal execution with balanced spacing and legible text.",
-      result: "Production-ready layout with clean visual balance."
+      aim: "Craft an elegant award design fitting the ceremony and recipients.",
+      specs: "Material fit, crisp emblem/title hierarchy, and balanced layout spacing.",
+      result: "Clean, production-ready trophy artwork."
     }
   },
   {
@@ -103,68 +103,82 @@ const PORTFOLIO_ITEMS = [
     category: "rollup",
     file: "rollup-banner.png",
     icon: "📐",
-    gradClass: "grad-rollup",
+    toneClass: "tone-rollup",
     liveUrl: "#contact",
     ar: {
       badge: "رول أب",
-      thumbLabel: "تصميم Roll-Up للمعارض",
+      fallbackText: "تصاميم رول أب (Roll-Up) للفعاليات",
       title: "تصاميم رول أب (Roll-Up) للفعاليات",
-      desc: "تخطيط رأسي جذاب يبرز العنوان والرسالة الأساسية مع هامش أمان مناسب للتنفيذ الطباعي.",
-      cta: "تفاصيل الرول أب ←",
+      desc: "تخطيط رأسي واضح للمعارض والمؤتمرات يبرز العنوان وبيانات التواصل عن بُعد.",
+      cta: "عرض التفاصيل ←",
       linkText: "اطلب رول أب",
       meta: "رول أب (Roll-Up)",
-      aim: "لفت انتباه زوار المعرض أو الفعالية وإيصال الفكرة الأساسية بسرعة من مسافة.",
-      specs: "تدرج هرمي رأسي واضح، عناوين بارزة، بيانات تواصل أو QR، وهامش أمان سفلي لآلية السحب.",
-      result: "مظهر بارز وسهل القراءة في المعارض والممرات."
+      aim: "جذب زوار المعارض وإيصال الرسالة الأساسية بسرعة ووضوح.",
+      specs: "تسلسل رأسي مدروس، عناوين بارزة، بيانات تواصل أو QR، وهامش أمان سفلي.",
+      result: "ستاند رول أب مقروء بوضوح في الفعاليات والممرات."
     },
     en: {
       badge: "Roll-Up",
-      thumbLabel: "Exhibition Roll-Up Banner",
+      fallbackText: "Exhibition Roll-Up Banner",
       title: "Roll-Up Banners for Events & Booths",
-      desc: "Vertical hierarchy highlighting core headlines and QR/contact info with safe base margins.",
-      cta: "Case Study ←",
-      linkText: "Order Now",
+      desc: "Vertical exhibition banner highlighting headlines and contact details at a glance.",
+      cta: "View Details ←",
+      linkText: "Order Roll-Up",
       meta: "Roll-Up Banners",
-      aim: "Attract event visitors and communicate the core message at a glance from a distance.",
-      specs: "Clear vertical hierarchy, bold headlines, contact/QR details, and safe bottom reel margin.",
-      result: "High-visibility stand design suited for exhibitions and events."
+      aim: "Capture visitor attention and communicate the core message from a distance.",
+      specs: "Clear vertical hierarchy, bold headlines, contact/QR info, and safe bottom margin.",
+      result: "High-visibility roll-up stand suited for events and booths."
     }
   }
 ];
 
 const dict = {
   ar: {
-    pageTitle: "استوديو إيهاب | مواقع، هوية بصرية، دروع، رول أب",
+    pageTitle: "إيهاب محمد | بورتفوليو مطور ومصمم واجهات",
     brand: "إيهاب",
-    navCta: "تواصل للعمل",
-    avail: "متاح لمشاريع جديدة",
-    heroTitle: "تصميم <span>مواقع، هوية بصرية، دروع، ورول أب</span> بمعايير احترافية.",
-    heroDesc: "أحوّل الأفكار إلى واجهات ويب سريعة، وهويات بصرية متماسكة، ودروع تكريمية وتصاميم رول أب تبرز حضورك في الفعاليات.",
-    stat1: "عمل مكتمل",
-    stat2: "تخصصات",
-    navWork: "01. معرض الأعمال",
-    navServices: "02. مجالات العمل",
-    navContact: "03. طلب مشروع",
-    city: "جدة، المملكة العربية السعودية",
-    kickerWork: "01 / المعرض",
-    portTitle: "أعمال مختارة في المسارات الأربعة",
+    navAbout: "نبذة",
+    navSkills: "المهارات",
+    navProjects: "المشاريع",
+    navContact: "تواصل",
+    navCta: "تواصل معي",
+    heroBadge: "تصميم واجهات • تطوير ويب • هوية بصرية",
+    heroTitle: "أبني <span>مواقع وتجارب رقمية</span> تجمع بين الوضوح والأداء والهوية البصرية.",
+    heroDesc: "مصمم ومطور واجهات أعمل على تحويل الأفكار والمشاريع إلى مواقع سريعة ومتجاوبة وهويات بصرية وتصاميم عملية واضحة.",
+    btnWork: "استعراض المشاريع",
+    btnHire: "ابدأ مشروعاً",
+    mProjects: "مشروع وعمل",
+    mLang: "دعم اللغتين",
+    mResp: "تصميم متجاوب",
+    cardTag: "نظرة سريعة على المسارات",
+    st1: "تطوير الواجهات (HTML5 / CSS3 / JS)",
+    st1d: "واجهات سريعة، منظمة، ومتجاوبة مع الجوال والكمبيوتر",
+    st2: "تصميم الهويات والشعارات",
+    st2d: "ألوان وخطوط وهوية متناسقة للشاشات والمطبوعات",
+    st3: "الدروع والرول أب للفعاليات",
+    st3d: "إخراج واضح يراعي الخامة والمقاس وسهولة القراءة",
+    kAbout: "عنّي",
+    aboutTitle: "أجمع بين الحس التصميمي والدقة البرمجية",
+    aboutDesc: "أهتم بتفاصيل الواجهة وتجربة المستخدم والاتساق البصري؛ بحيث لا يكون الموقع مجرد صفحات ثابتة، بل تجربة واضحة وسهلة الوصول تعرض أعمالك وخدماتك بثقة.",
+    kSkills: "القدرات والخدمات",
+    skillsTitle: "ماذا أقدّم في كل مشروع؟",
+    sk1Title: "تطوير مواقع الويب",
+    sk1Desc: "بناء مواقع تعريفية وصفحات هبوط وبوابات تفاعلية متجاوبة مع دعم الاتجاهين العربي والإنجليزي.",
+    sk2Title: "تصميم UI / UX والهوية",
+    sk2Desc: "تنظيم التسلسل البصري، اختيار لوحات الألوان والخطوط، وبناء هويات بصرية متماسكة.",
+    sk3Title: "دروع تكريمية ورول أب",
+    sk3Desc: "تصميم دروع للفعاليات والتكريم وستاندات رول أب للمعارض بمقاسات ووضوح بصري مدروس.",
+    kProjects: "معرض الأعمال",
+    projectsTitle: "مشاريع مختارة",
+    projectsSub: "اختر التصنيف لاستعراض الأعمال، واضغط على أي بطاقة لفتح التفاصيل ومعاينة الصورة.",
     fAll: "الكل",
     fWeb: "مواقع",
     fBrand: "هوية بصرية",
     fTrophy: "دروع",
     fRollup: "رول أب",
-    kickerSrv: "02 / التخصصات",
-    srvTitle: "ماذا أقدّم لك؟",
-    s1Title: "تصميم وتطوير المواقع",
-    s1Desc: "بناء مواقع شخصية وتجارية وصفحات هبوط سريعة ومتجاوبة تدعم اللغتين العربية والإنجليزية.",
-    s2Title: "الهوية البصرية والشعارات",
-    s2Desc: "تصميم شعارات وأنظمة ألوان وخطوط تمنح مشروعك حضوراً موحداً وموثوقاً.",
-    s3Title: "تصميم الدروع التكريمية",
-    s3Desc: "إعداد تصاميم دروع أنيقة تراعي الخامة (أكريليك، خشب، معدن) وتوازن النصوص والرموز.",
-    s4Title: "تصاميم الرول أب (Roll-Up)",
-    s4Desc: "تخطيط رأسي واضح للمعارض والمؤتمرات يبرز الرسالة الأساسية وبيانات التواصل عن بُعد.",
-    kickerCnt: "03 / تواصل",
-    cntTitle: "ابدأ مشروعك القادم",
+    kContact: "تواصل",
+    contactTitle: "لنتحدث عن مشروعك القادم",
+    contactDesc: "أرسل تفاصيل فكرتك أو الموقع أو التصميم المطلوب وسأرد عليك في أقرب وقت.",
+    locText: "📍 جدة، المملكة العربية السعودية",
     lblName: "الاسم",
     lblEmail: "البريد الإلكتروني",
     lblType: "نوع المشروع",
@@ -172,47 +186,61 @@ const dict = {
     optBrand: "هوية بصرية",
     optTrophy: "دروع تكريمية",
     optRollup: "رول أب (Roll-Up)",
-    optBundle: "باقة متكاملة",
-    lblMsg: "تفاصيل المشروع",
-    btnSend: "إرسال الطلب",
+    optAll: "تصميم وتطوير متكامل",
+    lblMsg: "الرسالة",
+    btnSend: "إرسال الرسالة",
     footer: "© 2026 جميع الحقوق محفوظة — إيهاب محمد",
-    mAim: "الهدف من التصميم:",
-    mSpecs: "الاعتبارات الفنية:",
+    mAim: "الهدف من المشروع:",
+    mSpecs: "التنفيذ والمواصفات:",
     mResult: "النتيجة:",
-    sentOk: "تم إرسال طلبك بنجاح! سأتواصل معك قريباً."
+    sentOk: "تم إرسال رسالتك بنجاح! سأتواصل معك قريباً."
   },
   en: {
-    pageTitle: "Ehab Studio | Websites, Branding, Trophies & Roll-Up",
+    pageTitle: "Ehab Mohamed | Developer & UI/UX Portfolio",
     brand: "Ehab",
-    navCta: "Hire Me",
-    avail: "Available for new projects",
-    heroTitle: "Crafting <span>websites, brand identity, trophies & roll-ups</span> to studio standards.",
-    heroDesc: "Turning ideas into fast websites, cohesive visual identities, commemorative trophies, and exhibition roll-up stands.",
-    stat1: "Completed Works",
-    stat2: "Specialties",
-    navWork: "01. Portfolio",
-    navServices: "02. Expertise",
-    navContact: "03. Start a Project",
-    city: "Jeddah, Saudi Arabia",
-    kickerWork: "01 / PORTFOLIO",
-    portTitle: "Selected Works Across Four Tracks",
+    navAbout: "About",
+    navSkills: "Skills",
+    navProjects: "Projects",
+    navContact: "Contact",
+    navCta: "Get in Touch",
+    heroBadge: "UI/UX Design • Web Development • Brand Identity",
+    heroTitle: "Crafting <span>websites & digital experiences</span> with clarity, speed, and visual identity.",
+    heroDesc: "Designer and developer turning ideas into responsive websites, visual identities, trophies, and clear exhibition roll-up stands.",
+    btnWork: "View Projects",
+    btnHire: "Start a Project",
+    mProjects: "Completed Works",
+    mLang: "Bilingual UI",
+    mResp: "Fully Responsive",
+    cardTag: "Core Tracks Overview",
+    st1: "Frontend Development (HTML5 / CSS3 / JS)",
+    st1d: "Clean, fast interfaces responsive across mobile and desktop",
+    st2: "Brand Identity & Logo Systems",
+    st2d: "Cohesive colors, type, and visual identity for digital & print",
+    st3: "Trophies & Roll-Up Banners",
+    st3d: "Clear layouts tailored to material, dimensions, and legibility",
+    kAbout: "About",
+    aboutTitle: "Blending Design Craft With Clean Code",
+    aboutDesc: "Focused on interface clarity, user experience, and visual consistency so every project presents your work clearly and reliably.",
+    kSkills: "Skills & Services",
+    skillsTitle: "What I Deliver",
+    sk1Title: "Web Development",
+    sk1Desc: "Building responsive portfolios, landing pages, and portals with full Arabic and English support.",
+    sk2Title: "UI / UX & Brand Identity",
+    sk2Desc: "Structuring visual hierarchy, color systems, typography, and cohesive brand identities.",
+    sk3Title: "Trophies & Roll-Up Stands",
+    sk3Desc: "Designing ceremonial trophies and exhibition roll-up banners with clear proportions and readability.",
+    kProjects: "Portfolio",
+    projectsTitle: "Selected Projects",
+    projectsSub: "Filter by category to browse works, and click any card for details and full preview.",
     fAll: "All",
     fWeb: "Websites",
     fBrand: "Branding",
     fTrophy: "Trophies",
     fRollup: "Roll-Up",
-    kickerSrv: "02 / EXPERTISE",
-    srvTitle: "What I Offer",
-    s1Title: "Web Design & Development",
-    s1Desc: "Building fast, responsive personal and business websites with full Arabic & English support.",
-    s2Title: "Brand Identity & Logos",
-    s2Desc: "Designing logos, color palettes, and typography systems for a unified brand presence.",
-    s3Title: "Commemorative Trophy Design",
-    s3Desc: "Tailored trophy layouts suited for acrylic, wood, or metal production with balanced typography.",
-    s4Title: "Roll-Up Banner Design",
-    s4Desc: "High-visibility vertical layouts for exhibitions and events with clear distance legibility.",
-    kickerCnt: "03 / CONTACT",
-    cntTitle: "Start Your Next Project",
+    kContact: "Contact",
+    contactTitle: "Let's Talk About Your Project",
+    contactDesc: "Share your idea, website scope, or design request and I will reply promptly.",
+    locText: "📍 Jeddah, Saudi Arabia",
     lblName: "Name",
     lblEmail: "Email Address",
     lblType: "Project Type",
@@ -220,14 +248,14 @@ const dict = {
     optBrand: "Brand Identity",
     optTrophy: "Trophies & Awards",
     optRollup: "Roll-Up Banner",
-    optBundle: "Full Package",
-    lblMsg: "Project Details",
-    btnSend: "Send Inquiry",
+    optAll: "Design & Development",
+    lblMsg: "Message",
+    btnSend: "Send Message",
     footer: "© 2026 All Rights Reserved — Ehab Mohamed",
-    mAim: "Design Objective:",
-    mSpecs: "Technical Specs:",
+    mAim: "Project Objective:",
+    mSpecs: "Implementation & Specs:",
     mResult: "Outcome:",
-    sentOk: "Request sent successfully! I will reach out shortly."
+    sentOk: "Message sent successfully! I will get back to you soon."
   }
 };
 
@@ -237,7 +265,6 @@ function buildImageCandidates(fileName) {
   const folders = ["images/", "img/", ""];
   const exts = [".png", ".jpg", ".jpeg", ".webp", ".svg", ".avif"];
   const candidates = [];
-
   folders.forEach((folder) => {
     candidates.push(`${folder}${fileName}`);
     exts.forEach((ext) => {
@@ -245,19 +272,16 @@ function buildImageCandidates(fileName) {
       if (!candidates.includes(full)) candidates.push(full);
     });
   });
-
   return candidates;
 }
 
 function attachSmartImageLoader(imgEl, fileName, onAllFailed) {
   const candidates = buildImageCandidates(fileName);
   let idx = 0;
-
   if (!candidates.length) {
     if (onAllFailed) onAllFailed();
     return;
   }
-
   imgEl.style.display = "block";
   imgEl.onerror = () => {
     idx += 1;
@@ -268,66 +292,62 @@ function attachSmartImageLoader(imgEl, fileName, onAllFailed) {
       if (onAllFailed) onAllFailed();
     }
   };
-
   imgEl.src = candidates[0];
 }
 
 function renderProjects() {
   const grid = document.getElementById("projectsGrid");
   if (!grid) return;
-
   grid.innerHTML = "";
 
   PORTFOLIO_ITEMS.forEach((item) => {
     if (activeFilter !== "all" && item.category !== activeFilter) return;
-
     const info = item[lang];
     const isExternal = item.liveUrl.startsWith("http");
 
     const card = document.createElement("article");
-    card.className = "work-card";
+    card.className = "project-card";
 
-    const media = document.createElement("div");
-    media.className = "work-media";
-    media.addEventListener("click", () => openModal(item.id));
+    const thumb = document.createElement("div");
+    thumb.className = "project-thumb";
+    thumb.addEventListener("click", () => openModal(item.id));
 
     const tag = document.createElement("span");
-    tag.className = "work-tag";
+    tag.className = "cat-tag";
     tag.textContent = info.badge;
 
     const img = document.createElement("img");
     img.alt = info.title;
 
     const fallback = document.createElement("div");
-    fallback.className = `art-placeholder ${item.gradClass}`;
+    fallback.className = `thumb-fallback ${item.toneClass}`;
     fallback.style.display = "none";
-    fallback.innerHTML = `<span class="emoji">${item.icon}</span><span>${info.thumbLabel}</span>`;
+    fallback.innerHTML = `<span style="font-size:2rem;">${item.icon}</span><span>${info.fallbackText}</span>`;
 
-    media.append(tag, img, fallback);
+    thumb.append(tag, img, fallback);
     attachSmartImageLoader(img, item.file, () => {
       fallback.style.display = "flex";
     });
 
-    const content = document.createElement("div");
-    content.className = "work-content";
-    content.innerHTML = `
+    const body = document.createElement("div");
+    body.className = "project-body";
+    body.innerHTML = `
       <div>
         <h3>${info.title}</h3>
         <p>${info.desc}</p>
       </div>
-      <div class="work-actions">
-        <button type="button" class="link-btn">${info.cta}</button>
-        <a href="${item.liveUrl}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ""} class="ext-anchor">${info.linkText}</a>
+      <div class="project-foot">
+        <button type="button" class="detail-btn">${info.cta}</button>
+        <a href="${item.liveUrl}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ""} class="ext-link">${info.linkText}</a>
       </div>
     `;
 
-    content.querySelector(".link-btn").addEventListener("click", () => openModal(item.id));
-    card.append(media, content);
+    body.querySelector(".detail-btn").addEventListener("click", () => openModal(item.id));
+    card.append(thumb, body);
     grid.appendChild(card);
   });
 }
 
-// تبديل اللغة
 const langBtn = document.getElementById("langToggle");
 langBtn.addEventListener("click", () => {
   lang = lang === "ar" ? "en" : "ar";
@@ -349,39 +369,34 @@ langBtn.addEventListener("click", () => {
   renderProjects();
 });
 
-// تبديل المظهر (داكن افتراضياً / فاتح دافئ)
 const themeBtn = document.getElementById("themeToggle");
 themeBtn.addEventListener("click", () => {
   const html = document.documentElement;
-  const isDark = html.getAttribute("data-theme") === "dark";
-  html.setAttribute("data-theme", isDark ? "light" : "dark");
-  themeBtn.textContent = isDark ? "🌙" : "☀️";
+  const isLight = html.getAttribute("data-theme") === "light";
+  html.setAttribute("data-theme", isLight ? "dark" : "light");
+  themeBtn.textContent = isLight ? "☀️" : "🌙";
 });
 
-// التصفية
-document.querySelectorAll(".tab-pill").forEach((btn) => {
+document.querySelectorAll(".filter-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".tab-pill").forEach((b) => b.classList.remove("active"));
+    document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     activeFilter = btn.dataset.filter;
     renderProjects();
   });
 });
 
-// النافذة المنبثقة
 const modal = document.getElementById("workModal");
 const mImg = document.getElementById("mImg");
 
 function openModal(id) {
   const item = PORTFOLIO_ITEMS.find((entry) => entry.id === id);
   if (!item) return;
-
   const info = item[lang];
   mImg.alt = info.title;
   attachSmartImageLoader(mImg, item.file, () => {
     mImg.style.display = "none";
   });
-
   document.getElementById("mMeta").textContent = info.meta;
   document.getElementById("mTitle").textContent = info.title;
   document.getElementById("mAimText").textContent = info.aim;
