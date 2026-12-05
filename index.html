@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
@@ -72,7 +72,7 @@
     <section id="portfolio" class="container">
       <div class="sec-head">
         <h2 data-i18n="portTitle">معرض الأعمال</h2>
-        <p data-i18n="portSub">اختر التصنيف لاستعراض الأعمال، واضغط على أي بطاقة لفتح التفاصيل أو معاينة الصورة.</p>
+        <p data-i18n="portSub">اختر التصنيف لاستعراض الأعمال، واضغط على أي بطاقة لفتح التفاصيل أو تكبير الصورة.</p>
       </div>
 
       <div class="filter-bar">
@@ -83,96 +83,8 @@
         <button class="filter-btn" data-filter="rollup" data-i18n="fRollup">رول أب</button>
       </div>
 
-      <div class="projects-grid">
-        <!-- 1. مواقع -->
-        <article class="project-card" data-category="web">
-          <div class="media-box" onclick="openModal('pWeb')">
-            <span class="cat-badge" data-i18n="fWeb">مواقع</span>
-            <!-- لإضافة صورتك: احذف div.fallback-art وضع <img src="images/website.png" alt="موقع" /> -->
-            <div class="fallback-art bg-web">
-              <span class="art-icon">🌐</span>
-              <span data-i18n="tWeb">بوابة تسجيل وموقع متجاوب</span>
-            </div>
-            <span class="zoom-hint" data-i18n="hintDetails">تفاصيل المشروع</span>
-          </div>
-          <div class="project-body">
-            <div>
-              <h3 data-i18n="nWeb">موقع وبوابة تسجيل إلكترونية</h3>
-              <p data-i18n="dWeb">واجهة ويب متجاوبة باللغة العربية مع تجربة استخدام واضحة وسريعة على جميع الشاشات.</p>
-            </div>
-            <div class="project-footer">
-              <button class="details-btn" onclick="openModal('pWeb')" data-i18n="btnDetails">دراسة الحالة ←</button>
-              <a href="https://ehab-mohammed98.github.io/Ryan/index.html" target="_blank" class="ext-link" data-i18n="btnVisit">زيارة الموقع ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- 2. هوية بصرية -->
-        <article class="project-card" data-category="brand">
-          <div class="media-box" onclick="openModal('pBrand')">
-            <span class="cat-badge" data-i18n="fBrand">هوية بصرية</span>
-            <div class="fallback-art bg-brand">
-              <span class="art-icon">🎨</span>
-              <span data-i18n="tBrand">شعار ونظام هوية بصرية</span>
-            </div>
-            <span class="zoom-hint" data-i18n="hintZoom">تكبير التصميم 🔍</span>
-          </div>
-          <div class="project-body">
-            <div>
-              <h3 data-i18n="nBrand">هوية بصرية وشعار علامة تجارية</h3>
-              <p data-i18n="dBrand">تصميم شعار مرن مع لوحة ألوان وخطوط وقواعد تطبيق متماسكة للرقمي والمطبوع.</p>
-            </div>
-            <div class="project-footer">
-              <button class="details-btn" onclick="openModal('pBrand')" data-i18n="btnDetails">تفاصيل التصميم ←</button>
-              <a href="#contact" class="ext-link" data-i18n="btnOrder">اطلب هوية</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- 3. دروع -->
-        <article class="project-card" data-category="trophy">
-          <div class="media-box" onclick="openModal('pTrophy')">
-            <span class="cat-badge" data-i18n="fTrophy">دروع</span>
-            <div class="fallback-art bg-trophy">
-              <span class="art-icon">🏆</span>
-              <span data-i18n="tTrophy">درع تكريم أكريليك وخشب</span>
-            </div>
-            <span class="zoom-hint" data-i18n="hintZoom">تكبير التصميم 🔍</span>
-          </div>
-          <div class="project-body">
-            <div>
-              <h3 data-i18n="nTrophy">تصميم دروع تكريمية ورعاية</h3>
-              <p data-i18n="dTrophy">توزيع متوازن للنصوص والشعارات والرموز يراعي خامة التنفيذ ودقة الحفر أو الطباعة.</p>
-            </div>
-            <div class="project-footer">
-              <button class="details-btn" onclick="openModal('pTrophy')" data-i18n="btnDetails">تفاصيل الدرع ←</button>
-              <a href="#contact" class="ext-link" data-i18n="btnOrder">اطلب تصميماً</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- 4. رول أب -->
-        <article class="project-card" data-category="rollup">
-          <div class="media-box" onclick="openModal('pRollup')">
-            <span class="cat-badge" data-i18n="fRollup">رول أب</span>
-            <div class="fallback-art bg-rollup">
-              <span class="art-icon">📐</span>
-              <span data-i18n="tRollup">تصميم Roll-Up للمعارض</span>
-            </div>
-            <span class="zoom-hint" data-i18n="hintZoom">تكبير التصميم 🔍</span>
-          </div>
-          <div class="project-body">
-            <div>
-              <h3 data-i18n="nRollup">تصاميم رول أب (Roll-Up) للفعاليات</h3>
-              <p data-i18n="dRollup">تخطيط رأسي جذاب يبرز العنوان والرسالة الأساسية مع هامش أمان مناسب للتنفيذ الطباعي.</p>
-            </div>
-            <div class="project-footer">
-              <button class="details-btn" onclick="openModal('pRollup')" data-i18n="btnDetails">تفاصيل الرول أب ←</button>
-              <a href="#contact" class="ext-link" data-i18n="btnOrder">اطلب رول أب</a>
-            </div>
-          </div>
-        </article>
-      </div>
+      <!-- يتم تعبئة البطاقات تلقائياً من PORTFOLIO_ITEMS في script.js -->
+      <div class="projects-grid" id="projectsGrid"></div>
     </section>
 
     <!-- الخدمات الأربعة -->
