@@ -1,132 +1,64 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="light">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title id="pageTitle">إيهاب محمد | بورتفوليو مطور ومصمم واجهات</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-
-  <header class="topbar">
-    <div class="container nav-wrap">
-      <a href="#" class="brand"><span data-i18n="brand">إيهاب</span><span class="dot">.</span></a>
-      <nav class="nav-links">
-        <a href="#about" data-i18n="navAbout">نبذة</a>
-        <a href="#skills" data-i18n="navSkills">المهارات</a>
-        <a href="#projects" data-i18n="navProjects">المشاريع</a>
-        <a href="#contact" data-i18n="navContact">تواصل</a>
-      </nav>
-      <div class="nav-actions">
-        <button type="button" class="ctrl-btn" id="langToggle" aria-label="Switch Language">EN</button>
-        <button type="button" class="ctrl-btn" id="themeToggle" aria-label="Toggle Theme">🌙</button>
-        <a href="#contact" class="btn-accent nav-cta" data-i18n="navCta">تواصل معي</a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section class="container hero-grid">
-      <div class="hero-text">
-        <span class="badge-pill" data-i18n="heroBadge">تصميم واجهات • تطوير ويب • هوية بصرية</span>
-        <h1 data-i18n="heroTitle">أبني <span>مواقع وتجارب رقمية</span> تجمع بين الوضوح والأداء والهوية البصرية.</h1>
-        <p data-i18n="heroDesc">
-          مصمم ومطور واجهات أعمل على تحويل الأفكار والمشاريع إلى مواقع سريعة ومتجاوبة وهويات بصرية وتصاميم عملية واضحة.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn-accent" data-i18n="btnWork">استعراض المشاريع</a>
-          <a href="#contact" class="btn-outline" data-i18n="btnHire">ابدأ مشروعاً</a>
-        </div>
-        <div class="hero-metrics">
-          <div><strong>+40</strong><span data-i18n="mProjects">مشروع وعمل</span></div>
-          <div><strong>RTL/LTR</strong><span data-i18n="mLang">دعم اللغتين</span></div>
-          <div><strong>100%</strong><span data-i18n="mResp">تصميم متجاوب</span></div>
-        </div>
-      </div>
-
-      <div class="hero-visual-card">
-        <div class="card-top-tag" data-i18n="cardTag">نظرة سريعة على المسارات</div>
-        <ul class="stack-list">
-          <li><strong data-i18n="st1">تطوير الواجهات (HTML5 / CSS3 / JS)</strong><span data-i18n="st1d">واجهات سريعة، منظمة، ومتجاوبة مع الجوال والكمبيوتر</span></li>
-          <li><strong data-i18n="st2">تصميم الهويات والشعارات</strong><span data-i18n="st2d">ألوان وخطوط وهوية متناسقة للشاشات والمطبوعات</span></li>
-          <li><strong data-i18n="st3">الدروع والرول أب للفعاليات</strong><span data-i18n="st3d">إخراج واضح يراعي الخامة والمقاس وسهولة القراءة</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="about" class="container section-pad">
-      <div class="about-box">
-        <div>
-          <span class="sec-kicker" data-i18n="kAbout">عنّي</span>
-          <h2 data-i18n="aboutTitle">أجمع بين الحس التصميمي والدقة البرمجية</h2>
-        </div>
-        <p data-i18n="aboutDesc">
-          أهتم بتفاصيل الواجهة وتجربة المستخدم والاتساق البصري؛ بحيث لا يكون الموقع مجرد صفحات ثابتة، بل تجربة واضحة وسهلة الوصول تعرض أعمالك وخدماتك بثقة.
-        </p>
-      </div>
-    </section>
-
-    <section id="skills" class="container section-pad">
-      <div class="sec-head">
-        <span class="sec-kicker" data-i18n="kSkills">القدرات والخدمات</span>
-        <h2 data-i18n="skillsTitle">ماذا أقدّم في كل مشروع؟</h2>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card">
-          <h3 data-i18n="sk1Title">تطوير مواقع الويب</h3>
-          <p data-i18n="sk1Desc">بناء مواقع تعريفية وصفحات هبوط وبوابات تفاعلية متجاوبة مع دعم الاتجاهين العربي والإنجليزي.</p>
-        </article>
-        <article class="skill-card">
-          <h3 data-i18n="sk2Title">تصميم UI / UX والهوية</h3>
-          <p data-i18n="sk2Desc">تنظيم التسلسل البصري، اختيار لوحات الألوان والخطوط، وبناء هويات بصرية متماسكة.</p>
-        </article>
-        <article class="skill-card">
-          <h3 data-i18n="sk3Title">دروع تكريمية ورول أب</h3>
-          <p data-i18n="sk3Desc">تصميم دروع للفعاليات والتكريم وستاندات رول أب للمعارض بمقاسات ووضوح بصري مدروس.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="container section-pad">
-      <div class="sec-head">
-        <span class="sec-kicker" data-i18n="kProjects">معرض الأعمال</span>
-        <h2 data-i18n="projectsTitle">مشاريع مختارة</h2>
-        <p data-i18n="projectsSub">اختر التصنيف لاستعراض الأعمال، واضغط على أي بطاقة لفتح التفاصيل ومعاينة الصورة.</p>
-      </div>
-
-      <div class="filter-bar">
-        <button type="button" class="filter-btn active" data-filter="all" data-i18n="fAll">الكل</button>
-        <button type="button" class="filter-btn" data-filter="web" data-i18n="fWeb">مواقع</button>
-        <button type="button" class="filter-btn" data-filter="brand" data-i18n="fBrand">هوية بصرية</button>
-        <button type="button" class="filter-btn" data-filter="trophy" data-i18n="fTrophy">دروع</button>
-        <button type="button" class="filter-btn" data-filter="rollup" data-i18n="fRollup">رول أب</button>
-      </div>
-
-      <div class="projects-grid" id="projectsGrid"></div>
-    </section>
-
-    <section id="contact" class="container section-pad">
+<section id="contact" class="container section-pad">
       <div class="contact-card">
         <div class="contact-info">
           <span class="sec-kicker" data-i18n="kContact">تواصل</span>
           <h2 data-i18n="contactTitle">لنتحدث عن مشروعك القادم</h2>
           <p data-i18n="contactDesc">أرسل تفاصيل فكرتك أو الموقع أو التصميم المطلوب وسأرد عليك في أقرب وقت.</p>
           <div class="contact-meta">
-            <span>📧 eabuleyaman@gmail.com</span>
-            <span data-i18n="locText">📍 جدة، المملكة العربية السعودية</span>
+            <span class="meta-item">
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span>eabuleyaman@gmail.com</span>
+            </span>
+            <span class="meta-item">
+              <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span data-i18n="locText">جدة، المملكة العربية السعودية</span>
+            </span>
           </div>
 
           <div class="social-block">
             <span class="social-label" data-i18n="socialLabel">حسابات التواصل ومعارض الأعمال:</span>
             <div class="social-links">
-              <a href="https://github.com/ehab-mohammed98" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub ↗</a>
-              <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer" class="social-chip">Behance ↗</a>
-              <a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" class="social-chip">Pinterest ↗</a>
-              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn ↗</a>
-              <a href="mailto:eabuleyaman@gmail.com" class="social-chip" data-i18n="emailChip">البريد المباشر ✉</a>
+              <a href="https://github.com/ehab-mohammed98" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8.84 10.83c.82-.41 1.28-1.12 1.28-2.06 0-1.82-1.34-2.77-3.57-2.77H2v12h4.74c2.44 0 3.92-1.17 3.92-3.28 0-1.45-.68-2.42-1.82-2.88ZM4.46 8.12h1.85c.93 0 1.48.42 1.48 1.18 0 .79-.55 1.22-1.48 1.22H4.46V8.12Zm2.06 7.76H4.46v-2.72h2.14c1.12 0 1.73.5 1.73 1.36 0 .88-.61 1.36-1.81 1.36Zm8.5-7.45h4.52V6.88h-4.52v1.55Zm2.33 1.26c-2.42 0-4.12 1.76-4.12 4.3 0 2.62 1.65 4.21 4.22 4.21 1.98 0 3.35-.93 3.85-2.55h-2.18c-.24.56-.83.89-1.61.89-1.16 0-1.91-.68-2.02-1.85h5.82c.04-.27.06-.56.06-.86 0-2.31-1.58-4.03-4.22-4.03Zm-1.97 3.44c.14-.98.82-1.63 1.94-1.63 1.1 0 1.77.64 1.88 1.63h-3.82Z"/>
+                </svg>
+                <span>Behance</span>
+              </a>
+
+              <a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.176-4.068-2.845 0-4.516 2.135-4.516 4.34 0 .859.331 1.781.745 2.281a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2Z"/>
+                </svg>
+                <span>Pinterest</span>
+              </a>
+
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a href="mailto:eabuleyaman@gmail.com" class="social-chip">
+                <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span data-i18n="emailChip">البريد المباشر</span>
+              </a>
             </div>
           </div>
         </div>
@@ -167,35 +99,30 @@
     <div class="container footer-inner">
       <p data-i18n="footer">© 2026 جميع الحقوق محفوظة — إيهاب محمد</p>
       <div class="footer-socials">
-        <a href="https://github.com/ehab-mohammed98" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer">Behance</a>
-        <a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a>
-        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/ehab-mohammed98" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer" aria-label="Behance">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8.84 10.83c.82-.41 1.28-1.12 1.28-2.06 0-1.82-1.34-2.77-3.57-2.77H2v12h4.74c2.44 0 3.92-1.17 3.92-3.28 0-1.45-.68-2.42-1.82-2.88ZM4.46 8.12h1.85c.93 0 1.48.42 1.48 1.18 0 .79-.55 1.22-1.48 1.22H4.46V8.12Zm2.06 7.76H4.46v-2.72h2.14c1.12 0 1.73.5 1.73 1.36 0 .88-.61 1.36-1.81 1.36Zm8.5-7.45h4.52V6.88h-4.52v1.55Zm2.33 1.26c-2.42 0-4.12 1.76-4.12 4.3 0 2.62 1.65 4.21 4.22 4.21 1.98 0 3.35-.93 3.85-2.55h-2.18c-.24.56-.83.89-1.61.89-1.16 0-1.91-.68-2.02-1.85h5.82c.04-.27.06-.56.06-.86 0-2.31-1.58-4.03-4.22-4.03Zm-1.97 3.44c.14-.98.82-1.63 1.94-1.63 1.1 0 1.77.64 1.88 1.63h-3.82Z"/>
+          </svg>
+          <span>Behance</span>
+        </a>
+        <a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.176-4.068-2.845 0-4.516 2.135-4.516 4.34 0 .859.331 1.781.745 2.281a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2Z"/>
+          </svg>
+          <span>Pinterest</span>
+        </a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
       </div>
     </div>
   </footer>
-
-  <div class="modal-overlay" id="workModal">
-    <div class="modal-box">
-      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
-      <img id="mImg" class="modal-img" src="" alt="" />
-      <div class="modal-meta" id="mMeta"></div>
-      <h3 id="mTitle"></h3>
-      <div class="modal-sec">
-        <h4 data-i18n="mAim">الهدف من المشروع:</h4>
-        <p id="mAimText"></p>
-      </div>
-      <div class="modal-sec">
-        <h4 data-i18n="mSpecs">التنفيذ والمواصفات:</h4>
-        <p id="mSpecsText"></p>
-      </div>
-      <div class="modal-sec">
-        <h4 data-i18n="mResult">النتيجة:</h4>
-        <p id="mResultText"></p>
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
-</body>
-</html>
