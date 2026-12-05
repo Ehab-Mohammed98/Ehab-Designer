@@ -440,3 +440,24 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
 
 // التحميل الأولي للمشاريع
 renderProjects();
+
+// توليد مسارات مرشحة للصورة لدعم أكثر من مجلد أو امتداد تلقائياً
+function buildImageCandidates(fileName) {
+  if (!fileName) return [];
+  // أضف الصيغة الجديدة إلى قائمة الاستبعاد مع الاحتفاظ بالصيغ القديمة
+  const baseName = fileName.replace(/\.(png|jpg|jpeg|webp|svg|avif|jfif|bmp)$/i, "");
+  const folders = ["images/", "img/", ""];
+  // أضف الصيغة الجديدة إلى مصفوفة الامتدادات مع الاحتفاظ بالقديمة
+  const exts = [".png", ".jpg", ".jpeg", ".webp", ".svg", ".avif", ".jfif", ".bmp"];
+  const candidates = [];
+
+  folders.forEach((folder) => {
+    candidates.push(`${folder}${fileName}`);
+    exts.forEach((ext) => {
+      const full = `${folder}${baseName}${ext}`;
+      if (!candidates.includes(full)) candidates.push(full);
+    });
+  });
+
+  return candidates;
+}
