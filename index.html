@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="light">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title id="pageTitle">معرض الأعمال | مواقع، هوية بصرية، دروع، رول أب</title>
+  <title id="pageTitle">استوديو إيهاب | مواقع، هوية بصرية، دروع، رول أب</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
@@ -11,132 +11,141 @@
 </head>
 <body>
 
-  <!-- الشريط العلوي -->
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand"><span data-i18n="brand">إيهاب</span><span>.</span></a>
-      <ul class="nav-menu">
-        <li><a href="#portfolio" data-i18n="navWork">الأعمال</a></li>
-        <li><a href="#services" data-i18n="navServices">الخدمات</a></li>
-        <li><a href="#contact" data-i18n="navContact">تواصل معي</a></li>
-      </ul>
-      <div class="nav-controls">
-        <button class="icon-btn" id="langToggle" aria-label="Switch Language">EN</button>
-        <button class="icon-btn" id="themeToggle" aria-label="Toggle Theme">🌙</button>
-        <a href="#contact" class="btn btn-primary nav-cta-btn" data-i18n="navCta">اطلب الآن</a>
+  <!-- شريط علوي مختصر -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="logo"><span data-i18n="brand">إيهاب</span><span class="dot">.</span></a>
+      <div class="topbar-actions">
+        <button class="chip-btn" id="langToggle" aria-label="Switch Language">EN</button>
+        <button class="chip-btn" id="themeToggle" aria-label="Toggle Theme">☀️</button>
+        <a href="#contact" class="btn-gold" data-i18n="navCta">تواصل للعمل</a>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- الواجهة التعريفية -->
-    <section class="container hero">
-      <div>
-        <div class="role-pills">
-          <span class="pill" data-i18n="pillWeb">🌐 مواقع إلكترونية</span>
-          <span class="pill alt" data-i18n="pillBrand">🎨 هوية بصرية</span>
-          <span class="pill" data-i18n="pillTrophy">🏆 دروع تكريمية</span>
-          <span class="pill alt" data-i18n="pillRollup">📐 رول أب (Roll-Up)</span>
+  <!-- الهيكل المقسوم: عمود جانبي ثابت + مساحة العرض الرئيسية -->
+  <div class="container studio-layout">
+    
+    <!-- العمود الجانبي الثابت (Sticky Sidebar) -->
+    <aside class="studio-sidebar">
+      <div class="profile-box">
+        <div class="availability">
+          <span class="pulse"></span>
+          <span data-i18n="avail">متاح لمشاريع جديدة</span>
         </div>
-        <h1 data-i18n="heroTitle">تصميم <span>مواقع، هوية بصرية، دروع، ورول أب</span> بروح احترافية متكاملة.</h1>
-        <p data-i18n="heroDesc">
-          أقدّم حلولاً متكاملة تجمع بين برمجة المواقع السريعة وبناء الهويات البصرية وتصميم الدروع التكريمية والرول أب للمعارض والفعاليات.
+        <h1 data-i18n="heroTitle">تصميم <span>مواقع، هوية بصرية، دروع، ورول أب</span> بمعايير احترافية.</h1>
+        <p class="bio" data-i18n="heroDesc">
+          أحوّل الأفكار إلى واجهات ويب سريعة، وهويات بصرية متماسكة، ودروع تكريمية وتصاميم رول أب تبرز حضورك في الفعاليات.
         </p>
-        <div class="btn-group">
-          <a href="#portfolio" class="btn btn-primary" data-i18n="btnExplore">استعراض الأعمال</a>
-          <a href="#contact" class="btn btn-outline" data-i18n="btnQuote">طلب عرض سعر</a>
-        </div>
-      </div>
 
-      <div class="hero-card">
-        <div class="stats-grid">
-          <div class="stat-box">
+        <div class="sidebar-stats">
+          <div>
             <strong>+40</strong>
-            <span data-i18n="statProjects">عمل منجز</span>
+            <span data-i18n="stat1">عمل مكتمل</span>
           </div>
-          <div class="stat-box">
+          <div>
             <strong>4</strong>
-            <span data-i18n="statTracks">مسارات متخصصة</span>
-          </div>
-        </div>
-        <ul class="tracks-list">
-          <li data-i18n="tr1">• مواقع إلكترونية متجاوبة (RTL / LTR)</li>
-          <li data-i18n="tr2">• شعارات وأدلة هوية بصرية متماسكة</li>
-          <li data-i18n="tr3">• دروع تكريم تراعي الخامة والطباعة أو الحفر</li>
-          <li data-i18n="tr4">• تصاميم رول أب واضحة للمعارض والفعاليات</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- معرض الأعمال -->
-    <section id="portfolio" class="container">
-      <div class="sec-head">
-        <h2 data-i18n="portTitle">معرض الأعمال</h2>
-        <p data-i18n="portSub">اختر التصنيف لاستعراض الأعمال، واضغط على أي بطاقة لفتح التفاصيل أو تكبير الصورة.</p>
-      </div>
-
-      <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-i18n="fAll">الكل</button>
-        <button class="filter-btn" data-filter="web" data-i18n="fWeb">مواقع</button>
-        <button class="filter-btn" data-filter="brand" data-i18n="fBrand">هوية بصرية</button>
-        <button class="filter-btn" data-filter="trophy" data-i18n="fTrophy">دروع</button>
-        <button class="filter-btn" data-filter="rollup" data-i18n="fRollup">رول أب</button>
-      </div>
-
-      <!-- يتم تعبئة البطاقات تلقائياً من PORTFOLIO_ITEMS في script.js -->
-      <div class="projects-grid" id="projectsGrid"></div>
-    </section>
-
-    <!-- الخدمات الأربعة -->
-    <section id="services" class="container">
-      <div class="sec-head">
-        <h2 data-i18n="srvTitle">الخدمات الأربعة</h2>
-        <p data-i18n="srvSub">تكامل عملي يغطي المنصة الرقمية وهوية العلامة ومواد الفعاليات.</p>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card">
-          <h3 data-i18n="s1Title">🌐 تصميم وتطوير المواقع</h3>
-          <p data-i18n="s1Desc">بناء مواقع تعريفية وصفحات هبوط وبوابات تسجيل متجاوبة وسريعة بدعم كامل للغة العربية والإنجليزية.</p>
-        </div>
-        <div class="service-card">
-          <h3 data-i18n="s2Title">🎨 الهوية البصرية والشعارات</h3>
-          <p data-i18n="s2Desc">تصميم شعارات وهويات بصرية تمنح مشروعك مظهراً موحداً وموثوقاً عبر الشاشات والمطبوعات.</p>
-        </div>
-        <div class="service-card">
-          <h3 data-i18n="s3Title">🏆 تصميم الدروع التكريمية</h3>
-          <p data-i18n="s3Desc">إعداد تصاميم دروع أنيقة للتكريم والجهات الراعية والمناسبات مع مراعاة وضوح النصوص والخامات.</p>
-        </div>
-        <div class="service-card">
-          <h3 data-i18n="s4Title">📐 تصاميم الرول أب (Roll-Up)</h3>
-          <p data-i18n="s4Desc">تصميم ستاندات رول أب للمعارض والمؤتمرات والمكاتب بتسلسل بصري واضح يسهل قراءته عن بُعد.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- قسم التواصل -->
-    <section id="contact" class="container">
-      <div class="contact-box">
-        <div class="contact-details">
-          <h3 data-i18n="cntTitle">ابدأ طلبك الآن</h3>
-          <p data-i18n="cntDesc">حدّد نوع العمل المطلوب سواء كان موقعاً إلكترونياً أو هوية بصرية أو دروعاً أو رول أب وسأرد عليك قريباً.</p>
-          <div class="direct-links">
-            <span>📧 eabuleyaman@gmail.com</span>
-            <span data-i18n="cntCity">📍 جدة، المملكة العربية السعودية</span>
+            <span data-i18n="stat2">تخصصات</span>
           </div>
         </div>
 
-        <form class="contact-form" id="contactForm">
+        <nav class="side-nav">
+          <a href="#gallery" data-i18n="navWork">01. معرض الأعمال</a>
+          <a href="#expertise" data-i18n="navServices">02. مجالات العمل</a>
+          <a href="#contact" data-i18n="navContact">03. طلب مشروع</a>
+        </nav>
+
+        <div class="side-contact">
+          <span>eabuleyaman@gmail.com</span>
+          <span data-i18n="city">جدة، المملكة العربية السعودية</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="studio-main">
+      
+      <!-- 01. معرض الأعمال -->
+      <section id="gallery" class="block">
+        <div class="block-head">
+          <span class="kicker" data-i18n="kickerWork">01 / المعرض</span>
+          <h2 data-i18n="portTitle">أعمال مختارة في المسارات الأربعة</h2>
+        </div>
+
+        <div class="tabs-bar">
+          <button class="tab-pill active" data-filter="all" data-i18n="fAll">الكل</button>
+          <button class="tab-pill" data-filter="web" data-i18n="fWeb">مواقع</button>
+          <button class="tab-pill" data-filter="brand" data-i18n="fBrand">هوية بصرية</button>
+          <button class="tab-pill" data-filter="trophy" data-i18n="fTrophy">دروع</button>
+          <button class="tab-pill" data-filter="rollup" data-i18n="fRollup">رول أب</button>
+        </div>
+
+        <div class="showcase-grid" id="projectsGrid"></div>
+      </section>
+
+      <!-- 02. مجالات العمل -->
+      <section id="expertise" class="block">
+        <div class="block-head">
+          <span class="kicker" data-i18n="kickerSrv">02 / التخصصات</span>
+          <h2 data-i18n="srvTitle">ماذا أقدّم لك؟</h2>
+        </div>
+
+        <div class="expertise-list">
+          <div class="exp-row">
+            <span class="exp-num">01</span>
+            <div>
+              <h3 data-i18n="s1Title">تصميم وتطوير المواقع</h3>
+              <p data-i18n="s1Desc">بناء مواقع شخصية وتجارية وصفحات هبوط سريعة ومتجاوبة تدعم اللغتين العربية والإنجليزية.</p>
+            </div>
+          </div>
+
+          <div class="exp-row">
+            <span class="exp-num">02</span>
+            <div>
+              <h3 data-i18n="s2Title">الهوية البصرية والشعارات</h3>
+              <p data-i18n="s2Desc">تصميم شعارات وأنظمة ألوان وخطوط تمنح مشروعك حضوراً موحداً وموثوقاً.</p>
+            </div>
+          </div>
+
+          <div class="exp-row">
+            <span class="exp-num">03</span>
+            <div>
+              <h3 data-i18n="s3Title">تصميم الدروع التكريمية</h3>
+              <p data-i18n="s3Desc">إعداد تصاميم دروع أنيقة تراعي الخامة (أكريليك، خشب، معدن) وتوازن النصوص والرموز.</p>
+            </div>
+          </div>
+
+          <div class="exp-row">
+            <span class="exp-num">04</span>
+            <div>
+              <h3 data-i18n="s4Title">تصاميم الرول أب (Roll-Up)</h3>
+              <p data-i18n="s4Desc">تخطيط رأسي واضح للمعارض والمؤتمرات يبرز الرسالة الأساسية وبيانات التواصل عن بُعد.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. نموذج التواصل -->
+      <section id="contact" class="block">
+        <div class="block-head">
+          <span class="kicker" data-i18n="kickerCnt">03 / تواصل</span>
+          <h2 data-i18n="cntTitle">ابدأ مشروعك القادم</h2>
+        </div>
+
+        <form class="studio-form" id="contactForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="cName" data-i18n="lblName">الاسم</label>
+              <input type="text" id="cName" required data-ph-ar="اكتب اسمك" data-ph-en="Your name" placeholder="اكتب اسمك" />
+            </div>
+            <div class="field">
+              <label for="cEmail" data-i18n="lblEmail">البريد الإلكتروني</label>
+              <input type="email" id="cEmail" required placeholder="name@example.com" />
+            </div>
+          </div>
+
           <div class="field">
-            <label for="cName" data-i18n="lblName">الاسم</label>
-            <input type="text" id="cName" required data-ph-ar="اكتب اسمك" data-ph-en="Enter your name" placeholder="اكتب اسمك" />
-          </div>
-          <div class="field">
-            <label for="cEmail" data-i18n="lblEmail">البريد الإلكتروني</label>
-            <input type="email" id="cEmail" required placeholder="name@example.com" />
-          </div>
-          <div class="field">
-            <label for="cType" data-i18n="lblType">نوع الخدمة</label>
+            <label for="cType" data-i18n="lblType">نوع المشروع</label>
             <select id="cType">
               <option data-i18n="optWeb">موقع إلكتروني</option>
               <option data-i18n="optBrand">هوية بصرية</option>
@@ -145,39 +154,39 @@
               <option data-i18n="optBundle">باقة متكاملة</option>
             </select>
           </div>
+
           <div class="field">
-            <label for="cMsg" data-i18n="lblMsg">تفاصيل الطلب</label>
-            <textarea id="cMsg" rows="4" required data-ph-ar="اكتب تفاصيل المشروع أو المقاسات والموعد المطلوب..." data-ph-en="Describe your project, dimensions, or deadline..." placeholder="اكتب تفاصيل المشروع أو المقاسات والموعد المطلوب..."></textarea>
+            <label for="cMsg" data-i18n="lblMsg">تفاصيل المشروع</label>
+            <textarea id="cMsg" rows="4" required data-ph-ar="اكتب تفاصيل العمل المطلوب..." data-ph-en="Describe your project..." placeholder="اكتب تفاصيل العمل المطلوب..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" data-i18n="btnSend">إرسال الطلب</button>
+
+          <button type="submit" class="btn-gold full-btn" data-i18n="btnSend">إرسال الطلب</button>
           <p id="formFeedback" class="feedback-msg"></p>
         </form>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer>
-    <div class="container">
-      <p data-i18n="footer">© 2026 جميع الحقوق محفوظة — إيهاب محمد</p>
-    </div>
-  </footer>
+      <footer class="studio-footer">
+        <p data-i18n="footer">© 2026 جميع الحقوق محفوظة — إيهاب محمد</p>
+      </footer>
+    </main>
+  </div>
 
-  <!-- النافذة المنبثقة -->
+  <!-- النافذة المنبثقة للمعاينة -->
   <div class="modal-overlay" id="workModal">
-    <div class="modal-content">
+    <div class="modal-card">
       <button class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
-      <img id="mImg" class="modal-preview-img" src="" alt="" />
-      <div class="modal-meta" id="mMeta"></div>
+      <img id="mImg" class="modal-img" src="" alt="" />
+      <div class="modal-tag" id="mMeta"></div>
       <h3 id="mTitle"></h3>
-      <div class="modal-block">
+      <div class="modal-info">
         <h4 data-i18n="mAim">الهدف من التصميم:</h4>
         <p id="mAimText"></p>
       </div>
-      <div class="modal-block">
-        <h4 data-i18n="mSpecs">الاعتبارات الفنية والتنفيذ:</h4>
+      <div class="modal-info">
+        <h4 data-i18n="mSpecs">الاعتبارات الفنية:</h4>
         <p id="mSpecsText"></p>
       </div>
-      <div class="modal-block">
+      <div class="modal-info">
         <h4 data-i18n="mResult">النتيجة:</h4>
         <p id="mResultText"></p>
       </div>
