@@ -1,686 +1,435 @@
-:root {
-  --bg: #f6f0ee;
-  --surface: #ffffff;
-  --surface-alt: #ece4e1;
-  --ink: #31323c;
-  --muted: #6f6764;
-  --line: #e3dad6;
-  --accent: #fa3304;
-  --accent-warm: #c9572c;
-  --accent-soft: rgba(250, 51, 4, 0.09);
-  --radius: 16px;
-  --shadow: 0 12px 30px -14px rgba(49, 50, 60, 0.12);
-}
-
-[data-theme="dark"] {
-  --bg: #121318;
-  --surface: #1b1d24;
-  --surface-alt: #242731;
-  --ink: #f6f0ee;
-  --muted: #b3b7c6;
-  --line: #2c2f3b;
-  --accent: #fa3304;
-  --accent-warm: #e06436;
-  --accent-soft: rgba(250, 51, 4, 0.16);
-  --shadow: 0 14px 32px -14px rgba(0, 0, 0, 0.5);
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Cairo', sans-serif;
-  background: var(--bg);
-  color: var(--ink);
-  line-height: 1.7;
-  transition: background 0.25s ease, color 0.25s ease;
-}
-
-html[lang="en"] body {
-  font-family: 'Inter', sans-serif;
-  line-height: 1.6;
-}
-
-.container {
-  width: min(1160px, 92%);
-  margin-inline: auto;
-}
-
-.section-pad {
-  padding-block: 4rem;
-}
-
-/* الشريط العلوي */
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
-}
-
-.nav-wrap {
-  height: 72px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.brand {
-  font-size: 1.45rem;
-  font-weight: 900;
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.brand .dot {
-  color: var(--accent);
-}
-
-.nav-links {
-  display: flex;
-  gap: 1.6rem;
-}
-
-.nav-links a {
-  text-decoration: none;
-  color: var(--muted);
-  font-weight: 700;
-  font-size: 0.93rem;
-  transition: color 0.2s;
-}
-
-.nav-links a:hover {
-  color: var(--accent);
-}
-
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-
-.ctrl-btn {
-  height: 38px;
-  padding-inline: 0.85rem;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--ink);
-  font-family: inherit;
-  font-weight: 800;
-  font-size: 0.85rem;
-  cursor: pointer;
-  transition: 0.2s;
-}
-
-.ctrl-btn:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.nav-cta {
-  padding: 0.52rem 1.15rem;
-}
-
-/* القسم الرئيسي */
-.hero-grid {
-  padding-block: 4.2rem 2.6rem;
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 2.5rem;
-  align-items: center;
-}
-
-.badge-pill {
-  display: inline-block;
-  background: var(--accent-soft);
-  color: var(--accent);
-  padding: 0.34rem 0.9rem;
-  border-radius: 999px;
-  font-size: 0.82rem;
-  font-weight: 800;
-  margin-bottom: 1.1rem;
-}
-
-.hero-text h1 {
-  font-size: clamp(1.9rem, 3.7vw, 2.75rem);
-  font-weight: 900;
-  line-height: 1.28;
-  margin-bottom: 1.1rem;
-}
-
-.hero-text h1 span {
-  color: var(--accent);
-}
-
-.hero-text p {
-  color: var(--muted);
-  font-size: 1.04rem;
-  margin-bottom: 1.75rem;
-  max-width: 58ch;
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-  margin-bottom: 2rem;
-}
-
-.btn-accent,
-.btn-outline {
-  padding: 0.76rem 1.55rem;
-  border-radius: 11px;
-  font-family: inherit;
-  font-weight: 700;
-  font-size: 0.93rem;
-  text-decoration: none;
-  border: 1px solid transparent;
-  cursor: pointer;
-  transition: 0.2s;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.btn-accent {
-  background: var(--accent);
-  color: #fff;
-}
-
-.btn-accent:hover {
-  background: var(--accent-warm);
-}
-
-.btn-outline {
-  background: var(--surface);
-  color: var(--ink);
-  border-color: var(--line);
-}
-
-.btn-outline:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.hero-metrics {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
-}
-
-.hero-metrics strong {
-  display: block;
-  font-size: 1.35rem;
-  font-weight: 900;
-  color: var(--ink);
-}
-
-.hero-metrics span {
-  font-size: 0.82rem;
-  color: var(--muted);
-  font-weight: 600;
-}
-
-.hero-visual-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 1.75rem;
-  box-shadow: var(--shadow);
-}
-
-.card-top-tag {
-  font-size: 0.86rem;
-  font-weight: 800;
-  color: var(--accent);
-  padding-bottom: 0.85rem;
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 1rem;
-}
-
-.stack-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.95rem;
-}
-
-.stack-list li strong {
-  display: block;
-  font-size: 0.95rem;
-  margin-bottom: 0.15rem;
-}
-
-.stack-list li span {
-  font-size: 0.84rem;
-  color: var(--muted);
-}
-
-/* نبذة والمهارات */
-.about-box {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 2.2rem;
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 2rem;
-  align-items: center;
-  box-shadow: var(--shadow);
-}
-
-.sec-kicker {
-  display: block;
-  font-size: 0.82rem;
-  font-weight: 800;
-  color: var(--accent);
-  margin-bottom: 0.3rem;
-}
-
-.about-box h2,
-.sec-head h2 {
-  font-size: 1.85rem;
-  font-weight: 900;
-}
-
-.about-box p {
-  color: var(--muted);
-  font-size: 0.98rem;
-}
-
-.sec-head {
-  text-align: center;
-  max-width: 640px;
-  margin: 0 auto 2.3rem;
-}
-
-.sec-head p {
-  color: var(--muted);
-  margin-top: 0.4rem;
-}
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.4rem;
-}
-
-.skill-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 1.7rem;
-  box-shadow: var(--shadow);
-}
-
-.skill-card h3 {
-  font-size: 1.12rem;
-  margin-bottom: 0.45rem;
-}
-
-.skill-card p {
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-/* تصفية ومشاريع */
-.filter-bar {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  margin-bottom: 2.2rem;
-}
-
-.filter-btn {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  color: var(--muted);
-  padding: 0.48rem 1.2rem;
-  border-radius: 999px;
-  font-family: inherit;
-  font-weight: 700;
-  font-size: 0.88rem;
-  cursor: pointer;
-  transition: 0.2s;
-}
-
-.filter-btn.active,
-.filter-btn:hover {
-  background: var(--accent);
-  color: #fff;
-  border-color: var(--accent);
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 1.6rem;
-}
-
-.project-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.22s ease, border-color 0.22s ease;
-}
-
-.project-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--accent);
-}
-
-.project-thumb {
-  position: relative;
-  height: 215px;
-  background: var(--surface-alt);
-  overflow: hidden;
-  cursor: pointer;
-}
-
-.project-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.35s ease;
-}
-
-.project-card:hover .project-thumb img {
-  transform: scale(1.04);
-}
-
-.thumb-fallback {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-  color: #fff;
-  font-weight: 800;
-  padding: 1rem;
-  text-align: center;
-}
-
-.tone-web { background: linear-gradient(135deg, #31323c, #0f766e); }
-.tone-brand { background: linear-gradient(135deg, #31323c, #fa3304); }
-.tone-trophy { background: linear-gradient(135deg, #31323c, #c9572c); }
-.tone-rollup { background: linear-gradient(135deg, #31323c, #1d4ed8); }
-
-.cat-tag {
-  position: absolute;
-  top: 0.85rem;
-  inset-inline-start: 0.85rem;
-  background: rgba(49, 50, 60, 0.82);
-  backdrop-filter: blur(6px);
-  color: #fff;
-  font-size: 0.76rem;
-  padding: 0.24rem 0.72rem;
-  border-radius: 999px;
-  font-weight: 700;
-}
-
-.project-body {
-  padding: 1.4rem;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.project-body h3 {
-  font-size: 1.15rem;
-  margin-bottom: 0.4rem;
-}
-
-.project-body p {
-  color: var(--muted);
-  font-size: 0.9rem;
-  margin-bottom: 1.1rem;
-}
-
-.project-foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid var(--line);
-  padding-top: 0.85rem;
-}
-
-.detail-btn {
-  background: none;
-  border: none;
-  color: var(--accent);
-  font-family: inherit;
-  font-weight: 800;
-  font-size: 0.88rem;
-  cursor: pointer;
-}
-
-.detail-btn:hover {
-  text-decoration: underline;
-}
-
-.ext-link {
-  font-size: 0.84rem;
-  color: var(--muted);
-  text-decoration: none;
-  font-weight: 700;
-}
-
-.ext-link:hover {
-  color: var(--ink);
-}
-
-/* التواصل والأيقونات */
-.contact-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 2.5rem;
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 2.4rem;
-  box-shadow: var(--shadow);
-}
-
-.contact-info h2 {
-  font-size: 1.65rem;
-  font-weight: 900;
-  margin-bottom: 0.6rem;
-}
-
-.contact-info p {
-  color: var(--muted);
-  margin-bottom: 1.3rem;
-}
-
-.contact-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-  font-weight: 700;
-  font-size: 0.92rem;
-}
-
-.ui-icon {
-  width: 17px;
-  height: 17px;
-  flex-shrink: 0;
-  color: var(--accent);
-  transition: transform 0.2s ease, color 0.2s ease;
-}
-
-.meta-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-
-.social-block {
-  margin-top: 1.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
-}
-
-.social-label {
-  display: block;
-  font-size: 0.85rem;
-  font-weight: 800;
-  color: var(--muted);
-  margin-bottom: 0.75rem;
-}
-
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-}
-
-.social-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.48rem 0.92rem;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--bg);
-  color: var(--ink);
-  text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 700;
-  transition: 0.2s;
-}
-
-.social-chip:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  transform: translateY(-2px);
-}
-
-.social-chip:hover .ui-icon {
-  transform: scale(1.08);
-}
-
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.form-two {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-}
-
-.field label {
-  font-size: 0.86rem;
-  font-weight: 700;
-}
-
-.field input,
-.field select,
-.field textarea {
-  padding: 0.72rem 0.95rem;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--bg);
-  color: var(--ink);
-  font-family: inherit;
-  font-size: 0.93rem;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus {
-  outline: none;
-  border-color: var(--accent);
-}
-
-.submit-btn {
-  width: 100%;
-}
-
-.feedback-msg {
-  font-size: 0.9rem;
-  color: var(--accent);
-  font-weight: 700;
-}
-
-/* الفوتر */
-.site-footer {
-  border-top: 1px solid var(--line);
-  padding-block: 2rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.footer-socials {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.15rem;
-}
-
-.footer-socials a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  color: var(--muted);
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.88rem;
-  transition: color 0.2s;
-}
-
-.footer-socials a .ui-icon {
-  width: 15px;
-  height: 15px;
-  color: currentColor;
-}
-
-.footer-socials a:hover {
-  color: var(--accent);
-}
-
-/* النافذة المنبثقة */
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(18, 19, 24, 0.78);
-  backdrop-filter: blur(5px);
-  display: none;
-  place-items: center;
-  padding: 1rem;
-  z
+let lang = "ar";
+let activeFilter = "all";
+
+const PORTFOLIO_ITEMS = [
+  {
+    id: "pWeb",
+    category: "web",
+    file: "website-preview.png",
+    icon: "🌐",
+    toneClass: "tone-web",
+    liveUrl: "https://ehab-mohammed98.github.io/Ryan/index.html",
+    ar: {
+      badge: "مواقع",
+      fallbackText: "موقع وبوابة تسجيل إلكترونية",
+      title: "موقع وبوابة تسجيل إلكترونية",
+      desc: "واجهة ويب متجاوبة باللغة العربية تدعم التصفح السلس على الهواتف والحواسيب.",
+      cta: "عرض التفاصيل ←",
+      linkText: "زيارة الموقع ↗",
+      meta: "مواقع إلكترونية",
+      aim: "تقديم واجهة رقمية واضحة وسريعة تتيح استعراض المعلومات والتسجيل بسهولة.",
+      specs: "تطوير متجاوب باستخدام HTML5 و CSS3 و JavaScript مع دعم RTL/LTR.",
+      result: "تجربة استخدام واضحة وسريعة عبر مختلف الأجهزة."
+    },
+    en: {
+      badge: "Websites",
+      fallbackText: "Responsive Website & Portal",
+      title: "Website & Online Registration Portal",
+      desc: "Responsive web interface built for clear navigation across mobile and desktop.",
+      cta: "View Details ←",
+      linkText: "Live Site ↗",
+      meta: "Websites",
+      aim: "Deliver a clean, responsive web interface for exploring info and registering smoothly.",
+      specs: "Built with HTML5, CSS3, and JavaScript with RTL/LTR support and responsive layout.",
+      result: "Smooth user flow and clear content hierarchy across screens."
+    }
+  },
+  {
+    id: "pBrand",
+    category: "brand",
+    file: "brand-identity.png",
+    icon: "🎨",
+    toneClass: "tone-brand",
+    liveUrl: "#contact",
+    ar: {
+      badge: "هوية بصرية",
+      fallbackText: "هوية بصرية وشعار علامة تجارية",
+      title: "هوية بصرية وشعار علامة تجارية",
+      desc: "نظام بصري متكامل يشمل الشعار والألوان والخطوط وتطبيقات الهوية.",
+      cta: "عرض التفاصيل ←",
+      linkText: "اطلب هوية",
+      meta: "هوية بصرية",
+      aim: "بناء شخصية بصرية مميزة تسهل تمييز المشروع وتعزز حضوره.",
+      specs: "صياغة الشعار الأساسي والنسخ الفرعية مع لوحة ألوان وخطوط ونماذج تطبيق.",
+      result: "حضور بصري متسق عبر المنصات الرقمية والمطبوعات."
+    },
+    en: {
+      badge: "Branding",
+      fallbackText: "Brand Identity & Logo System",
+      title: "Brand Identity & Logo Design",
+      desc: "Cohesive visual system covering logo marks, palette, typography, and mockups.",
+      cta: "View Details ←",
+      linkText: "Order Identity",
+      meta: "Brand Identity",
+      aim: "Create a distinctive visual identity that strengthens recognition and trust.",
+      specs: "Primary and secondary marks, color palette, typography, and real-world mockups.",
+      result: "Consistent brand presentation across digital and print touchpoints."
+    }
+  },
+  {
+    id: "pTrophy",
+    category: "trophy",
+    file: "trophy-design.png",
+    icon: "🏆",
+    toneClass: "tone-trophy",
+    liveUrl: "#contact",
+    ar: {
+      badge: "دروع",
+      fallbackText: "تصميم دروع تكريمية ورعاية",
+      title: "تصميم دروع تكريمية ورعاية",
+      desc: "تصاميم دروع أنيقة تراعي الخامة وتوازن النصوص والشعارات للتكريم والفعاليات.",
+      cta: "عرض التفاصيل ←",
+      linkText: "اطلب درعاً",
+      meta: "دروع تكريمية",
+      aim: "إخراج درع تكريم أنيق ومتوازن يليق بالمناسبة والمكرَّمين.",
+      specs: "مراعاة خامة الدرع، وضوح الألقاب والشعارات، وتناسق المساحات.",
+      result: "تصميم واضح وجاهز للتنفيذ دون ازدحام بصري."
+    },
+    en: {
+      badge: "Trophies",
+      fallbackText: "Commemorative & Sponsor Trophies",
+      title: "Commemorative & Sponsor Trophies",
+      desc: "Balanced trophy layouts tailored to material fit, emblems, and ceremonial clarity.",
+      cta: "View Details ←",
+      linkText: "Order Trophy",
+      meta: "Trophies & Awards",
+      aim: "Craft an elegant award design fitting the ceremony and recipients.",
+      specs: "Material fit, crisp emblem/title hierarchy, and balanced layout spacing.",
+      result: "Clean, production-ready trophy artwork."
+    }
+  },
+  {
+    id: "pRollup",
+    category: "rollup",
+    file: "rollup-banner.png",
+    icon: "📐",
+    toneClass: "tone-rollup",
+    liveUrl: "#contact",
+    ar: {
+      badge: "رول أب",
+      fallbackText: "تصاميم رول أب (Roll-Up) للفعاليات",
+      title: "تصاميم رول أب (Roll-Up) للفعاليات",
+      desc: "تخطيط رأسي واضح للمعارض والمؤتمرات يبرز العنوان وبيانات التواصل عن بُعد.",
+      cta: "عرض التفاصيل ←",
+      linkText: "اطلب رول أب",
+      meta: "رول أب (Roll-Up)",
+      aim: "جذب زوار المعارض وإيصال الرسالة الأساسية بسرعة ووضوح.",
+      specs: "تسلسل رأسي مدروس، عناوين بارزة، بيانات تواصل أو QR، وهامش أمان سفلي.",
+      result: "ستاند رول أب مقروء بوضوح في الفعاليات والممرات."
+    },
+    en: {
+      badge: "Roll-Up",
+      fallbackText: "Exhibition Roll-Up Banner",
+      title: "Roll-Up Banners for Events & Booths",
+      desc: "Vertical exhibition banner highlighting headlines and contact details at a glance.",
+      cta: "View Details ←",
+      linkText: "Order Roll-Up",
+      meta: "Roll-Up Banners",
+      aim: "Capture visitor attention and communicate the core message from a distance.",
+      specs: "Clear vertical hierarchy, bold headlines, contact/QR info, and safe bottom margin.",
+      result: "High-visibility roll-up stand suited for events and booths."
+    }
+  }
+];
+
+const dict = {
+  ar: {
+    pageTitle: "إيهاب محمد | بورتفوليو مطور ومصمم واجهات",
+    brand: "إيهاب",
+    navAbout: "نبذة",
+    navSkills: "المهارات",
+    navProjects: "المشاريع",
+    navContact: "تواصل",
+    navCta: "تواصل معي",
+    heroBadge: "تصميم واجهات • تطوير ويب • هوية بصرية",
+    heroTitle: "أبني <span>مواقع وتجارب رقمية</span> تجمع بين الوضوح والأداء والهوية البصرية.",
+    heroDesc: "مصمم ومطور واجهات أعمل على تحويل الأفكار والمشاريع إلى مواقع سريعة ومتجاوبة وهويات بصرية وتصاميم عملية واضحة.",
+    btnWork: "استعراض المشاريع",
+    btnHire: "ابدأ مشروعاً",
+    mProjects: "مشروع وعمل",
+    mLang: "دعم اللغتين",
+    mResp: "تصميم متجاوب",
+    cardTag: "نظرة سريعة على المسارات",
+    st1: "تطوير الواجهات (HTML5 / CSS3 / JS)",
+    st1d: "واجهات سريعة، منظمة، ومتجاوبة مع الجوال والكمبيوتر",
+    st2: "تصميم الهويات والشعارات",
+    st2d: "ألوان وخطوط وهوية متناسقة للشاشات والمطبوعات",
+    st3: "الدروع والرول أب للفعاليات",
+    st3d: "إخراج واضح يراعي الخامة والمقاس وسهولة القراءة",
+    kAbout: "عنّي",
+    aboutTitle: "أجمع بين الحس التصميمي والدقة البرمجية",
+    aboutDesc: "أهتم بتفاصيل الواجهة وتجربة المستخدم والاتساق البصري؛ بحيث لا يكون الموقع مجرد صفحات ثابتة، بل تجربة واضحة وسهلة الوصول تعرض أعمالك وخدماتك بثقة.",
+    kSkills: "القدرات والخدمات",
+    skillsTitle: "ماذا أقدّم في كل مشروع؟",
+    sk1Title: "تطوير مواقع الويب",
+    sk1Desc: "بناء مواقع تعريفية وصفحات هبوط وبوابات تفاعلية متجاوبة مع دعم الاتجاهين العربي والإنجليزي.",
+    sk2Title: "تصميم UI / UX والهوية",
+    sk2Desc: "تنظيم التسلسل البصري، اختيار لوحات الألوان والخطوط، وبناء هويات بصرية متماسكة.",
+    sk3Title: "دروع تكريمية ورول أب",
+    sk3Desc: "تصميم دروع للفعاليات والتكريم وستاندات رول أب للمعارض بمقاسات ووضوح بصري مدروس.",
+    kProjects: "معرض الأعمال",
+    projectsTitle: "مشاريع مختارة",
+    projectsSub: "اختر التصنيف لاستعراض الأعمال، واضغط على أي بطاقة لفتح التفاصيل ومعاينة الصورة.",
+    fAll: "الكل",
+    fWeb: "مواقع",
+    fBrand: "هوية بصرية",
+    fTrophy: "دروع",
+    fRollup: "رول أب",
+    kContact: "تواصل",
+    contactTitle: "لنتحدث عن مشروعك القادم",
+    contactDesc: "أرسل تفاصيل فكرتك أو الموقع أو التصميم المطلوب وسأرد عليك في أقرب وقت.",
+    locText: "جدة، المملكة العربية السعودية",
+    socialLabel: "حسابات التواصل ومعارض الأعمال:",
+    emailChip: "البريد المباشر",
+    lblName: "الاسم",
+    lblEmail: "البريد الإلكتروني",
+    lblType: "نوع المشروع",
+    optWeb: "موقع إلكتروني",
+    optBrand: "هوية بصرية",
+    optTrophy: "دروع تكريمية",
+    optRollup: "رول أب (Roll-Up)",
+    optAll: "تصميم وتطوير متكامل",
+    lblMsg: "الرسالة",
+    btnSend: "إرسال الرسالة",
+    footer: "© 2026 جميع الحقوق محفوظة — إيهاب محمد",
+    mAim: "الهدف من المشروع:",
+    mSpecs: "التنفيذ والمواصفات:",
+    mResult: "النتيجة:",
+    sentOk: "تم إرسال رسالتك بنجاح! سأتواصل معك قريباً."
+  },
+  en: {
+    pageTitle: "Ehab Mohamed | Developer & UI/UX Portfolio",
+    brand: "Ehab",
+    navAbout: "About",
+    navSkills: "Skills",
+    navProjects: "Projects",
+    navContact: "Contact",
+    navCta: "Get in Touch",
+    heroBadge: "UI/UX Design • Web Development • Brand Identity",
+    heroTitle: "Crafting <span>websites & digital experiences</span> with clarity, speed, and visual identity.",
+    heroDesc: "Designer and developer turning ideas into responsive websites, visual identities, trophies, and clear exhibition roll-up stands.",
+    btnWork: "View Projects",
+    btnHire: "Start a Project",
+    mProjects: "Completed Works",
+    mLang: "Bilingual UI",
+    mResp: "Fully Responsive",
+    cardTag: "Core Tracks Overview",
+    st1: "Frontend Development (HTML5 / CSS3 / JS)",
+    st1d: "Clean, fast interfaces responsive across mobile and desktop",
+    st2: "Brand Identity & Logo Systems",
+    st2d: "Cohesive colors, type, and visual identity for digital & print",
+    st3: "Trophies & Roll-Up Banners",
+    st3d: "Clear layouts tailored to material, dimensions, and legibility",
+    kAbout: "About",
+    aboutTitle: "Blending Design Craft With Clean Code",
+    aboutDesc: "Focused on interface clarity, user experience, and visual consistency so every project presents your work clearly and reliably.",
+    kSkills: "Skills & Services",
+    skillsTitle: "What I Deliver",
+    sk1Title: "Web Development",
+    sk1Desc: "Building responsive portfolios, landing pages, and portals with full Arabic and English support.",
+    sk2Title: "UI / UX & Brand Identity",
+    sk2Desc: "Structuring visual hierarchy, color systems, typography, and cohesive brand identities.",
+    sk3Title: "Trophies & Roll-Up Stands",
+    sk3Desc: "Designing ceremonial trophies and exhibition roll-up banners with clear proportions and readability.",
+    kProjects: "Portfolio",
+    projectsTitle: "Selected Projects",
+    projectsSub: "Filter by category to browse works, and click any card for details and full preview.",
+    fAll: "All",
+    fWeb: "Websites",
+    fBrand: "Branding",
+    fTrophy: "Trophies",
+    fRollup: "Roll-Up",
+    kContact: "Contact",
+    contactTitle: "Let's Talk About Your Project",
+    contactDesc: "Share your idea, website scope, or design request and I will reply promptly.",
+    locText: "Jeddah, Saudi Arabia",
+    socialLabel: "Social & Portfolio Links:",
+    emailChip: "Direct Email",
+    lblName: "Name",
+    lblEmail: "Email Address",
+    lblType: "Project Type",
+    optWeb: "Website",
+    optBrand: "Brand Identity",
+    optTrophy: "Trophies & Awards",
+    optRollup: "Roll-Up Banner",
+    optAll: "Design & Development",
+    lblMsg: "Message",
+    btnSend: "Send Message",
+    footer: "© 2026 All Rights Reserved — Ehab Mohamed",
+    mAim: "Project Objective:",
+    mSpecs: "Implementation & Specs:",
+    mResult: "Outcome:",
+    sentOk: "Message sent successfully! I will get back to you soon."
+  }
+};
+
+function buildImageCandidates(fileName) {
+  if (!fileName) return [];
+  const baseName = fileName.replace(/\.(png|jpg|jpeg|webp|svg|avif)$/i, "");
+  const folders = ["images/", "img/", ""];
+  const exts = [".png", ".jpg", ".jpeg", ".webp", ".svg", ".avif"];
+  const candidates = [];
+  folders.forEach((folder) => {
+    candidates.push(`${folder}${fileName}`);
+    exts.forEach((ext) => {
+      const full = `${folder}${baseName}${ext}`;
+      if (!candidates.includes(full)) candidates.push(full);
+    });
+  });
+  return candidates;
+}
+
+function attachSmartImageLoader(imgEl, fileName, onAllFailed) {
+  const candidates = buildImageCandidates(fileName);
+  let idx = 0;
+  if (!candidates.length) {
+    if (onAllFailed) onAllFailed();
+    return;
+  }
+  imgEl.style.display = "block";
+  imgEl.onerror = () => {
+    idx += 1;
+    if (idx < candidates.length) {
+      imgEl.src = candidates[idx];
+    } else {
+      imgEl.style.display = "none";
+      if (onAllFailed) onAllFailed();
+    }
+  };
+  imgEl.src = candidates[0];
+}
+
+function renderProjects() {
+  const grid = document.getElementById("projectsGrid");
+  if (!grid) return;
+  grid.innerHTML = "";
+
+  PORTFOLIO_ITEMS.forEach((item) => {
+    if (activeFilter !== "all" && item.category !== activeFilter) return;
+    const info = item[lang];
+    const isExternal = item.liveUrl.startsWith("http");
+
+    const card = document.createElement("article");
+    card.className = "project-card";
+
+    const thumb = document.createElement("div");
+    thumb.className = "project-thumb";
+    thumb.addEventListener("click", () => openModal(item.id));
+
+    const tag = document.createElement("span");
+    tag.className = "cat-tag";
+    tag.textContent = info.badge;
+
+    const img = document.createElement("img");
+    img.alt = info.title;
+
+    const fallback = document.createElement("div");
+    fallback.className = `thumb-fallback ${item.toneClass}`;
+    fallback.style.display = "none";
+    fallback.innerHTML = `<span style="font-size:2rem;">${item.icon}</span><span>${info.fallbackText}</span>`;
+
+    thumb.append(tag, img, fallback);
+    attachSmartImageLoader(img, item.file, () => {
+      fallback.style.display = "flex";
+    });
+
+    const body = document.createElement("div");
+    body.className = "project-body";
+    body.innerHTML = `
+      <div>
+        <h3>${info.title}</h3>
+        <p>${info.desc}</p>
+      </div>
+      <div class="project-foot">
+        <button type="button" class="detail-btn">${info.cta}</button>
+        <a href="${item.liveUrl}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : ""} class="ext-link">${info.linkText}</a>
+      </div>
+    `;
+
+    body.querySelector(".detail-btn").addEventListener("click", () => openModal(item.id));
+    card.append(thumb, body);
+    grid.appendChild(card);
+  });
+}
+
+const langBtn = document.getElementById("langToggle");
+if (langBtn) {
+  langBtn.addEventListener("click", () => {
+    lang = lang === "ar" ? "en" : "ar";
+    const html = document.documentElement;
+    html.setAttribute("lang", lang);
+    html.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
+    langBtn.textContent = lang === "ar" ? "EN" : "عربي";
+    document.title = dict[lang].pageTitle;
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[lang][key]) el.innerHTML = dict[lang][key];
+    });
+
+    document.querySelectorAll("[data-ph-ar]").forEach((el) => {
+      el.placeholder = el.getAttribute(`data-ph-${lang}`);
+    });
+
+    renderProjects();
+  });
+}
+
+const themeBtn = document.getElementById("themeToggle");
+if (themeBtn) {
+  themeBtn.addEventListener("click", () => {
+    const html = document.documentElement;
+    const isLight = html.getAttribute("data-theme") === "light";
+    html.setAttribute("data-theme", isLight ? "dark" : "light");
+    themeBtn.textContent = isLight ? "☀️" : "🌙";
+  });
+}
+
+document.querySelectorAll(".filter-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeFilter = btn.dataset.filter;
+    renderProjects();
+  });
+});
+
+const modal = document.getElementById("workModal");
+const mImg = document.getElementById("mImg");
+
+function openModal(id) {
+  const item = PORTFOLIO_ITEMS.find((entry) => entry.id === id);
+  if (!item || !modal) return;
+  const info = item[lang];
+  mImg.alt = info.title;
+  attachSmartImageLoader(mImg, item.file, () => {
+    mImg.style.display = "none";
+  });
+  document.getElementById("mMeta").textContent = info.meta;
+  document.getElementById("mTitle").textContent = info.title;
+  document.getElementById("mAimText").textContent = info.aim;
+  document.getElementById("mSpecsText").textContent = info.specs;
+  document.getElementById("mResultText").textContent = info.result;
+  modal.classList.add("open");
+}
+
+function closeModal() {
+  if (modal) modal.classList.remove("open");
+}
+
+if (modal) {
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+}
+
+const contactForm = document.getElementById("contactForm");
+if (contactForm) {
+  contactForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    document.getElementById("formFeedback").textContent = dict[lang].sentOk;
+    this.reset();
+  });
+}
+
+renderProjects();
