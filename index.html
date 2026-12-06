@@ -506,4 +506,426 @@
       <ul class="nav-menu">
         <li><a href="#services" data-i18n="nav_services">الخدمات</a></li>
         <li><a href="#projects" data-i18n="nav_projects">الأعمال</a></li>
-        <li><a href="#contact" data-i18n
+        <li><a href="#contact" data-i18n="nav_contact">تواصل معي</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button type="button" id="langToggle" class="icon-btn" aria-label="Switch Language">EN</button>
+        <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle Theme">🌙</button>
+        <button type="button" class="btn btn-primary open-request" data-i18n="btn_request">اطلب خدمتك</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <span class="badge" data-i18n="hero_badge">تصميم مواقع • هويات بصرية • جرافيك</span>
+        <h1 data-i18n="hero_title">نصمّم حضورك الرقمي وهويتك البصرية باحترافية</h1>
+        <p data-i18n="hero_desc">
+          أقدّم حلول تصميم وتطوير مواقع متجاوبة لجميع الأجهزة، إلى جانب تصميم الشعارات والهويات البصرية والمطبوعات التي تمنح مشروعك حضوراً مميزاً.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero_cta1">استعرض الأعمال</a>
+          <button type="button" class="btn btn-outline open-request" data-i18n="hero_cta2">ابدأ مشروعك الآن</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="services_title">الخدمات الاحترافية</h2>
+          <p data-i18n="services_sub">حلول متكاملة تجمع بين جمالية التصميم وجودة التنفيذ التقني</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon"></></div>
+            <h3 data-i18n="srv1_title">تصميم وتطوير المواقع</h3>
+            <p data-i18n="srv1_desc">
+              تصميم مواقع إلكترونية سريعة ومتجاوبة مع الجوال والتابلت وسطح المكتب، مع واجهات مستخدم سلسة وكود نظيف.
+            </p>
+            <a href="#projects" class="btn btn-outline" data-filter-jump="web" data-i18n="srv_btn">شاهد نماذج المواقع</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">✦</div>
+            <h3 data-i18n="srv2_title">التصميم الجرافيكي والهوية البصرية</h3>
+            <p data-i18n="srv2_desc">
+              تصميم الشعارات، بطاقات الأعمال، تصاميم السوشيال ميديا، البنرات والدروع التذكارية بما يعكس هوية مشروعك.
+            </p>
+            <a href="#projects" class="btn btn-outline" data-filter-jump="graphic" data-i18n="srv2_btn">شاهد التصاميم</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="proj_title">معرض الأعمال المختارة</h2>
+          <p data-i18n="proj_sub">نماذج من مشاريع تصميم المواقع والهويات البصرية</p>
+        </div>
+
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="flt_all">الكل</button>
+          <button type="button" class="filter-btn" data-filter="web" data-i18n="flt_web">تصميم المواقع</button>
+          <button type="button" class="filter-btn" data-filter="graphic" data-i18n="flt_graphic">التصميم الجرافيكي</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="graphic">
+            <img class="project-thumb" src="https://placehold.co/640x400/1e293b/ffffff?text=Business+Card" alt="تصميم بطاقة عمل - إعلان الاختبارات" loading="lazy" />
+            <div class="project-body">
+              <span class="project-tag" data-i18n="tag_print">مطبوعات</span>
+              <h3 data-i18n="p1_title">تصميم بطاقة عمل احترافية</h3>
+              <p data-i18n="p1_desc">بطاقة تعريفية وتصميم إعلان الاختبارات بتنسيق طباعي متكامل.</p>
+              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="graphic">
+            <img class="project-thumb" src="https://placehold.co/640x400/2563eb/ffffff?text=Cultural+Day" alt="تصاميم سوشيال ميديا - اليوم الثقافي" loading="lazy" />
+            <div class="project-body">
+              <span class="project-tag" data-i18n="tag_social">سوشيال ميديا</span>
+              <h3 data-i18n="p2_title">حملة اليوم الثقافي</h3>
+              <p data-i18n="p2_desc">سلسلة تصاميم بصرية مخصصة لمنصات التواصل الاجتماعي.</p>
+              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="graphic">
+            <img class="project-thumb" src="https://placehold.co/640x400/0f172a/ffffff?text=Brand+Identity" alt="تصميم شعار وهوية بصرية" loading="lazy" />
+            <div class="project-body">
+              <span class="project-tag" data-i18n="tag_brand">هوية بصرية</span>
+              <h3 data-i18n="p3_title">تصميم شعار وهوية شركة</h3>
+              <p data-i18n="p3_desc">بناء هوية بصرية متكاملة تعكس احترافية العلامة التجارية.</p>
+              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <img class="project-thumb" src="https://placehold.co/640x400/1d4ed8/ffffff?text=Dev+Books" alt="منصة Dev Books لإعلان النتائج" loading="lazy" />
+            <div class="project-body">
+              <span class="project-tag" data-i18n="tag_web">واجهة ويب</span>
+              <h3 data-i18n="p4_title">منصة Dev Books</h3>
+              <p data-i18n="p4_desc">صفحة ويب لعرض الكتب التقنية وبوابة إعلان النتائج.</p>
+              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <img class="project-thumb" src="https://placehold.co/640x400/0369a1/ffffff?text=Sports+Day+Web" alt="موقع اليوم الرياضي" loading="lazy" />
+            <div class="project-body">
+              <span class="project-tag" data-i18n="tag_web">تصميم موقع</span>
+              <h3 data-i18n="p5_title">موقع اليوم الرياضي</h3>
+              <p data-i18n="p5_desc">موقع تعريفي تفاعلي لاستعراض الفعاليات وجدول المسابقات.</p>
+              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <img class="project-thumb" src="https://placehold.co/640x400/334155/ffffff?text=Code+Saad" alt="منصة Code Saad" loading="lazy" />
+            <div class="project-body">
+              <span class="project-tag" data-i18n="tag_web">تطوير ويب</span>
+              <h3 data-i18n="p6_title">منصة Code Saad</h3>
+              <p data-i18n="p6_desc">منصة تعليمية متكاملة للمحتوى البرمجي والموارد الرقمية.</p>
+              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="contact_title">لنعمل معاً على مشروعك القادم</h2>
+          <p data-i18n="contact_sub">تواصل مباشرة عبر الهاتف أو واتساب أو البريد الإلكتروني</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-box">
+            <h3 data-i18n="contact_phone">الهاتف وواتساب</h3>
+            <a href="https://wa.me/966569060751" target="_blank" rel="noopener">+966 56 906 0751</a>
+          </div>
+          <div class="contact-box">
+            <h3 data-i18n="contact_email">البريد الإلكتروني</h3>
+            <a href="mailto:eabuleyaman@gmail.com">eabuleyaman@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer_copy">© 2026 Ehab Abuelyaman. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- Project Lightbox Modal -->
+  <dialog id="projectModal" class="modal">
+    <div class="modal-inner">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <img id="modalImg" class="modal-img" src="" alt="" />
+      <div class="modal-pad">
+        <span id="modalTag" class="project-tag"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc" style="color: var(--text-muted);"></p>
+        <button type="button" class="btn btn-primary open-request" data-i18n="modal_order">اطلب تصميماً مشابهاً</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Service Request Modal -->
+  <dialog id="requestModal" class="modal">
+    <form id="requestForm" class="modal-inner modal-pad">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <h3 data-i18n="form_title">ابدأ مشروعك الجديد</h3>
+      <p style="color: var(--text-muted); font-size: 0.92rem;" data-i18n="form_sub">
+        أدخل بياناتك وسيتم تجهيز رسالتك لإرسالها مباشرة عبر واتساب.
+      </p>
+
+      <label class="form-group">
+        <span data-i18n="form_name">الاسم الكريم</span>
+        <input type="text" id="clientName" required />
+      </label>
+
+      <label class="form-group">
+        <span data-i18n="form_service">نوع الخدمة</span>
+        <select id="serviceType">
+          <option value="Website Design & Development">تصميم وتطوير موقع إلكتروني</option>
+          <option value="Brand Identity & Logo">تصميم شعار وهوية بصرية</option>
+          <option value="Social Media & Print">تصاميم سوشيال ميديا ومطبوعات</option>
+        </select>
+      </label>
+
+      <label class="form-group">
+        <span data-i18n="form_notes">تفاصيل المشروع</span>
+        <textarea id="projectNotes" rows="3" required></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-primary" data-i18n="form_submit">إرسال عبر واتساب</button>
+    </form>
+  </dialog>
+
+  <script>
+    const translations = {
+      ar: {
+        nav_services: "الخدمات",
+        nav_projects: "الأعمال",
+        nav_contact: "تواصل معي",
+        btn_request: "اطلب خدمتك",
+        hero_badge: "تصميم مواقع • هويات بصرية • جرافيك",
+        hero_title: "نصمّم حضورك الرقمي وهويتك البصرية باحترافية",
+        hero_desc: "أقدّم حلول تصميم وتطوير مواقع متجاوبة لجميع الأجهزة، إلى جانب تصميم الشعارات والهويات البصرية والمطبوعات التي تمنح مشروعك حضوراً مميزاً.",
+        hero_cta1: "استعرض الأعمال",
+        hero_cta2: "ابدأ مشروعك الآن",
+        services_title: "الخدمات الاحترافية",
+        services_sub: "حلول متكاملة تجمع بين جمالية التصميم وجودة التنفيذ التقني",
+        srv1_title: "تصميم وتطوير المواقع",
+        srv1_desc: "تصميم مواقع إلكترونية سريعة ومتجاوبة مع الجوال والتابلت وسطح المكتب، مع واجهات مستخدم سلسة وكود نظيف.",
+        srv_btn: "شاهد نماذج المواقع",
+        srv2_title: "التصميم الجرافيكي والهوية البصرية",
+        srv2_desc: "تصميم الشعارات، بطاقات الأعمال، تصاميم السوشيال ميديا، البنرات والدروع التذكارية بما يعكس هوية مشروعك.",
+        srv2_btn: "شاهد التصاميم",
+        proj_title: "معرض الأعمال المختارة",
+        proj_sub: "نماذج من مشاريع تصميم المواقع والهويات البصرية",
+        flt_all: "الكل",
+        flt_web: "تصميم المواقع",
+        flt_graphic: "التصميم الجرافيكي",
+        tag_print: "مطبوعات",
+        tag_social: "سوشيال ميديا",
+        tag_brand: "هوية بصرية",
+        tag_web: "تصميم ويب",
+        p1_title: "تصميم بطاقة عمل احترافية",
+        p1_desc: "بطاقة تعريفية وتصميم إعلان الاختبارات بتنسيق طباعي متكامل.",
+        p2_title: "حملة اليوم الثقافي",
+        p2_desc: "سلسلة تصاميم بصرية مخصصة لمنصات التواصل الاجتماعي.",
+        p3_title: "تصميم شعار وهوية شركة",
+        p3_desc: "بناء هوية بصرية متكاملة تعكس احترافية العلامة التجارية.",
+        p4_title: "منصة Dev Books",
+        p4_desc: "صفحة ويب لعرض الكتب التقنية وبوابة إعلان النتائج.",
+        p5_title: "موقع اليوم الرياضي",
+        p5_desc: "موقع تعريفي تفاعلي لاستعراض الفعاليات وجدول المسابقات.",
+        p6_title: "منصة Code Saad",
+        p6_desc: "منصة تعليمية متكاملة للمحتوى البرمجي والموارد الرقمية.",
+        view_details: "معاينة المشروع ←",
+        contact_title: "لنعمل معاً على مشروعك القادم",
+        contact_sub: "تواصل مباشرة عبر الهاتف أو واتساب أو البريد الإلكتروني",
+        contact_phone: "الهاتف وواتساب",
+        contact_email: "البريد الإلكتروني",
+        footer_copy: "© 2026 Ehab Abuelyaman. جميع الحقوق محفوظة.",
+        modal_order: "اطلب تصميماً مشابهاً",
+        form_title: "ابدأ مشروعك الجديد",
+        form_sub: "أدخل بياناتك وسيتم تجهيز رسالتك لإرسالها مباشرة عبر واتساب.",
+        form_name: "الاسم الكريم",
+        form_service: "نوع الخدمة",
+        form_notes: "تفاصيل المشروع",
+        form_submit: "إرسال عبر واتساب"
+      },
+      en: {
+        nav_services: "Services",
+        nav_projects: "Projects",
+        nav_contact: "Contact",
+        btn_request: "Request Now",
+        hero_badge: "Web Design • Brand Identity • Graphic Design",
+        hero_title: "Crafting Digital Experiences & Memorable Brand Identities",
+        hero_desc: "Specialized in responsive web design for all devices, alongside professional logos, social media visuals, and print identity systems.",
+        hero_cta1: "Explore Projects",
+        hero_cta2: "Start a Project",
+        services_title: "Professional Services",
+        services_sub: "End-to-end solutions blending visual aesthetics with clean technical execution",
+        srv1_title: "Website Design & Development",
+        srv1_desc: "Fast, responsive websites tailored for mobile, tablet, and desktop with intuitive UX and clean code.",
+        srv_btn: "View Web Projects",
+        srv2_title: "Graphic Design & Branding",
+        srv2_desc: "Logos, business cards, social media campaigns, roll-up banners, and commemorative shields aligned with your brand.",
+        srv2_btn: "View Graphic Work",
+        proj_title: "Selected Projects",
+        proj_sub: "Highlights from recent web development and visual identity work",
+        flt_all: "All",
+        flt_web: "Web Design",
+        flt_graphic: "Graphic Design",
+        tag_print: "Print Design",
+        tag_social: "Social Media",
+        tag_brand: "Brand Identity",
+        tag_web: "Web Design",
+        p1_title: "Business Card & Exam Announcement",
+        p1_desc: "Print-ready corporate card and examination announcement layout.",
+        p2_title: "Cultural Day Campaign",
+        p2_desc: "Cohesive visual content series crafted for social media channels.",
+        p3_title: "Corporate Logo & Identity",
+        p3_desc: "Professional visual identity system designed to elevate brand presence.",
+        p4_title: "Dev Books Platform",
+        p4_desc: "Web interface for technical books and student results announcements.",
+        p5_title: "Sports Day Website",
+        p5_desc: "Interactive event showcase featuring schedules and highlights.",
+        p6_title: "Code Saad Platform",
+        p6_desc: "Educational web platform for programming tutorials and resources.",
+        view_details: "Preview Project →",
+        contact_title: "Let's Work Together",
+        contact_sub: "Reach out directly via phone, WhatsApp, or email",
+        contact_phone: "Phone & WhatsApp",
+        contact_email: "Email",
+        footer_copy: "© 2026 Ehab Abuelyaman. All rights reserved.",
+        modal_order: "Request Similar Design",
+        form_title: "Start a New Project",
+        form_sub: "Fill in your details to send a formatted inquiry directly via WhatsApp.",
+        form_name: "Your Name",
+        form_service: "Service Type",
+        form_notes: "Project Brief",
+        form_submit: "Send via WhatsApp"
+      }
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      let currentLang = "ar";
+      const htmlEl = document.documentElement;
+      const langToggle = document.getElementById("langToggle");
+      const themeToggle = document.getElementById("themeToggle");
+
+      /* 1. Language Switcher (AR / EN) */
+      function setLanguage(lang) {
+        currentLang = lang;
+        htmlEl.lang = lang;
+        htmlEl.dir = lang === "ar" ? "rtl" : "ltr";
+        langToggle.textContent = lang === "ar" ? "EN" : "عربي";
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.dataset.i18n;
+          if (translations[lang][key]) {
+            el.textContent = translations[lang][key];
+          }
+        });
+      }
+
+      langToggle.addEventListener("click", () => {
+        setLanguage(currentLang === "ar" ? "en" : "ar");
+      });
+
+      /* 2. Dark / Light Theme Switcher */
+      themeToggle.addEventListener("click", () => {
+        const isDark = htmlEl.getAttribute("data-theme") === "dark";
+        htmlEl.setAttribute("data-theme", isDark ? "light" : "dark");
+        themeToggle.textContent = isDark ? "🌙" : "☀️";
+      });
+
+      /* 3. Project Category Filter */
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const projectCards = document.querySelectorAll(".project-card");
+
+      function filterProjects(category) {
+        filterBtns.forEach((b) => b.classList.toggle("active", b.dataset.filter === category));
+        projectCards.forEach((card) => {
+          const show = category === "all" || card.dataset.category === category;
+          card.classList.toggle("is-hidden", !show);
+        });
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => filterProjects(btn.dataset.filter));
+      });
+
+      document.querySelectorAll("[data-filter-jump]").forEach((link) => {
+        link.addEventListener("click", () => filterProjects(link.dataset.filterJump));
+      });
+
+      /* 4. Project Preview Modal */
+      const projectModal = document.getElementById("projectModal");
+      document.querySelectorAll(".preview-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const card = btn.closest(".project-card");
+          const img = card.querySelector(".project-thumb");
+          document.getElementById("modalImg").src = img.src;
+          document.getElementById("modalImg").alt = img.alt;
+          document.getElementById("modalTag").textContent = card.querySelector(".project-tag").textContent;
+          document.getElementById("modalTitle").textContent = card.querySelector("h3").textContent;
+          document.getElementById("modalDesc").textContent = card.querySelector("p").textContent;
+          projectModal.showModal();
+        });
+      });
+
+      /* 5. Request Service Modal & WhatsApp Redirect */
+      const requestModal = document.getElementById("requestModal");
+      const requestForm = document.getElementById("requestForm");
+
+      document.querySelectorAll(".open-request").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (projectModal.open) projectModal.close();
+          requestModal.showModal();
+        });
+      });
+
+      requestForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("clientName").value.trim();
+        const service = document.getElementById("serviceType").value;
+        const notes = document.getElementById("projectNotes").value.trim();
+
+        const msg = `مرحباً إيهاب،%0A*الاسم:* ${encodeURIComponent(name)}%0A*الخدمة:* ${encodeURIComponent(service)}%0A*التفاصيل:* ${encodeURIComponent(notes)}`;
+        window.open(`https://wa.me/966569060751?text=${msg}`, "_blank", "noopener");
+        requestForm.reset();
+        requestModal.close();
+      });
+
+      /* 6. Close Modals */
+      [projectModal, requestModal].forEach((modal) => {
+        modal.querySelector(".modal-close").addEventListener("click", () => modal.close());
+        modal.addEventListener("click", (e) => {
+          const rect = modal.getBoundingClientRect();
+          if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+            modal.close();
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
