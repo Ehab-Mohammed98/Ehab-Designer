@@ -56,7 +56,7 @@
 
         <div class="services-grid">
           <article class="service-card">
-            <div class="service-icon"></></div>
+            <div class="service-icon">&lt;/&gt;</div>
             <h3 data-i18n="srv1_title">تصميم وتطوير المواقع</h3>
             <p data-i18n="srv1_desc">
               تصميم مواقع إلكترونية سريعة ومتجاوبة مع الجوال والتابلت وسطح المكتب، مع واجهات مستخدم سلسة وكود نظيف.
@@ -195,4 +195,72 @@
           </a>
 
           <a href="https://www.youtube.com/@YOUR_USERNAME" target="_blank" rel="noopener noreferrer" class="social-pill">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.19 28.8 28.8 0 0 0 1.96 12a28.8 28.8 0 0 0 .46 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22.04 12a28.8 28.8 0 0 0-.46-4.81zM10 15.02V8.98L15.2 12 10 15.02z"/></svg>
+            <span>YouTube</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer_copy">&copy; 2026 Ehab Abuelyaman. جميع الحقوق محفوظة.</p>
+      <div class="footer-links">
+        <a href="#services" data-i18n="nav_services">الخدمات</a>
+        <a href="#projects" data-i18n="nav_projects">الأعمال</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل معي</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Lightbox Modal -->
+  <dialog id="projectModal" class="modal">
+    <div class="modal-inner">
+      <button type="button" class="modal-close" aria-label="Close">&times;</button>
+      <img id="modalImg" class="modal-img" src="" alt="" />
+      <div class="modal-pad">
+        <span id="modalTag" class="project-tag"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc" style="color: var(--text-muted);"></p>
+        <button type="button" class="btn btn-primary open-request" data-i18n="modal_order">اطلب تصميماً مشابهاً</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Service Request Modal -->
+  <dialog id="requestModal" class="modal">
+    <form id="requestForm" class="modal-inner modal-pad">
+      <button type="button" class="modal-close" aria-label="Close">&times;</button>
+      <h3 data-i18n="form_title">ابدأ مشروعك الجديد</h3>
+      <p style="color: var(--text-muted); font-size: 0.92rem;" data-i18n="form_sub">
+        أدخل بياناتك وسيتم تجهيز رسالتك لإرسالها مباشرة عبر واتساب.
+      </p>
+
+      <label class="form-group">
+        <span data-i18n="form_name">الاسم الكريم</span>
+        <input type="text" id="clientName" required />
+      </label>
+
+      <label class="form-group">
+        <span data-i18n="form_service">نوع الخدمة</span>
+        <select id="serviceType">
+          <option value="Website Design & Development">تصميم وتطوير موقع إلكتروني</option>
+          <option value="Brand Identity & Logo">تصميم شعار وهوية بصرية</option>
+          <option value="Social Media & Print">تصاميم سوشيال ميديا ومطبوعات</option>
+        </select>
+      </label>
+
+      <label class="form-group">
+        <span data-i18n="form_notes">تفاصيل المشروع</span>
+        <textarea id="projectNotes" rows="3" required></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-primary" data-i18n="form_submit">إرسال عبر واتساب</button>
+    </form>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
