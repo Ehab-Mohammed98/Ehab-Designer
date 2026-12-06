@@ -113,7 +113,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const langToggle = document.getElementById("langToggle");
   const themeToggle = document.getElementById("themeToggle");
 
-  /* 1. Language Switcher (AR / EN) */
   function setLanguage(lang) {
     currentLang = lang;
     htmlEl.lang = lang;
@@ -132,14 +131,12 @@ document.addEventListener("DOMContentLoaded", () => {
     setLanguage(currentLang === "ar" ? "en" : "ar");
   });
 
-  /* 2. Dark / Light Theme Switcher */
   themeToggle.addEventListener("click", () => {
     const isDark = htmlEl.getAttribute("data-theme") === "dark";
     htmlEl.setAttribute("data-theme", isDark ? "light" : "dark");
     themeToggle.textContent = isDark ? "🌙" : "☀️";
   });
 
-  /* 3. Project Category Filter */
   const filterBtns = document.querySelectorAll(".filter-btn");
   const projectCards = document.querySelectorAll(".project-card");
 
@@ -159,7 +156,6 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", () => filterProjects(link.dataset.filterJump));
   });
 
-  /* 4. Project Preview Modal */
   const projectModal = document.getElementById("projectModal");
   document.querySelectorAll(".preview-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -174,7 +170,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  /* 5. Request Service Modal & WhatsApp Redirect */
   const requestModal = document.getElementById("requestModal");
   const requestForm = document.getElementById("requestForm");
 
@@ -197,7 +192,6 @@ document.addEventListener("DOMContentLoaded", () => {
     requestModal.close();
   });
 
-  /* 6. Close Modals */
   [projectModal, requestModal].forEach((modal) => {
     modal.querySelector(".modal-close").addEventListener("click", () => modal.close());
     modal.addEventListener("click", (e) => {
