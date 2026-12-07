@@ -218,3 +218,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+/* Fallback for broken project images */
+  document.querySelectorAll(".project-thumb").forEach((img) => {
+    img.addEventListener("error", () => {
+      if (img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = "true";
+      const label = encodeURIComponent(img.alt || "Project Preview");
+      img.src = `https://placehold.co/640x400/1e293b/ffffff?text=${label}`;
+    });
+  });
