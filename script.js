@@ -1,230 +1,336 @@
 const translations = {
   ar: {
-    nav_services: "الخدمات",
-    nav_projects: "الأعمال",
-    nav_contact: "تواصل معي",
-    btn_request: "اطلب خدمتك",
-    hero_badge: "تصميم مواقع • هويات بصرية • جرافيك",
-    hero_title: "نصمّم حضورك الرقمي وهويتك البصرية باحترافية",
-    hero_desc: "أقدّم حلول تصميم وتطوير مواقع متجاوبة لجميع الأجهزة، إلى جانب تصميم الشعارات والهويات البصرية والمطبوعات التي تمنح مشروعك حضوراً مميزاً.",
-    hero_cta1: "استعرض الأعمال",
-    hero_cta2: "ابدأ مشروعك الآن",
-    services_title: "الخدمات الاحترافية",
-    services_sub: "حلول متكاملة تجمع بين جمالية التصميم وجودة التنفيذ التقني",
-    srv1_title: "تصميم وتطوير المواقع",
-    srv1_desc: "تصميم مواقع إلكترونية سريعة ومتجاوبة مع الجوال والتابلت وسطح المكتب، مع واجهات مستخدم سلسة وكود نظيف.",
-    srv_btn: "شاهد نماذج المواقع",
-    srv2_title: "التصميم الجرافيكي والهوية البصرية",
-    srv2_desc: "تصميم الشعارات، بطاقات الأعمال، تصاميم السوشيال ميديا، البنرات والدروع التذكارية بما يعكس هوية مشروعك.",
-    srv2_btn: "شاهد التصاميم",
-    proj_title: "معرض الأعمال المختارة",
-    proj_sub: "نماذج من مشاريع تصميم المواقع والهويات البصرية",
-    flt_all: "الكل",
-    flt_web: "تصميم المواقع",
-    flt_graphic: "التصميم الجرافيكي",
-    tag_logo: "تصميم شعار",
-    tag_card: "بطاقة عمل",
-    tag_brand: "رول أب وهوية",
-    tag_social: "محتوى يوتيوب",
-    tag_web: "تصميم موقع",
-    tag_award: "درع تكريمي",
-    p1_title: "تصميم شعار وهوية بصرية",
-    p1_desc: "تصميم شعار مميز يبرز شخصية المشروع ويسهل تذكره لدى الجمهور.",
-    p2_title: "تصميم بطاقة عمل احترافية",
-    p2_desc: "بطاقة تعريفية بتوزيع بصري متوازن وتفاصيل طباعية واضحة.",
-    p3_title: "تصميم رول أب وهوية بصرية",
-    p3_desc: "تصميم عرض رأسي متكامل للفعاليات والمعارض يعكس هوية العلامة التجارية.",
-    p4_title: "تصميم قناة وغلاف يوتيوب",
-    p4_desc: "تصاميم بصرية مخصصة لقنوات يوتيوب لجذب المشاهدين وتوحيد الهوية.",
-    p5_title: "موقع لمدرسة الريان",
-    p5_desc: "موقع إلكتروني تعريفي لمدرسة الريان، يهدف إلى إبراز الهوية التعليمية للمدرسة وتوفير تجربة رقمية سهلة وتفاعلية للطلاب وأولياء الأمور، من خلال استعراض أخبار المدرسة وفعالياتها، وعرض جدول المسابقات والأنشطة المدرسية بطريقة منظمة وجذابة.",
-    p6_title: "منصة Code Saad",
-    p6_desc: "منصة تعليمية متكاملة للمحتوى البرمجي والموارد الرقمية.",
-    p7_title: "درع المتوسطة الثانية والثمانون",
-    p7_desc: "تصميم درع تذكاري رسمي بتنسيق أنيق يليق بالمناسبات والفعاليات المدرسية.",
-    p8_title: "تصميم درع تكريمي - Takid",
-    p8_desc: "تصميم درع احترافي بإخراج بصري متوازن للتكريم والتميّز.",
-    p9_title: "تصميم درع شكر لمعلمتي",
-    p9_desc: "تصميم درع إهداء وتقدير بلمسات بصرية دافئة ومنسقة للطباعة.",
-    view_details: "معاينة المشروع ←",
-    contact_title: "لنعمل معاً على مشروعك القادم",
-    contact_sub: "تواصل مباشرة عبر الهاتف أو واتساب أو البريد الإلكتروني أو منصات التواصل",
-    contact_phone: "الهاتف وواتساب",
-    contact_email: "البريد الإلكتروني",
-    footer_copy: "© 2026 Ehab Abuelyaman. جميع الحقوق محفوظة.",
-    modal_order: "اطلب تصميماً مشابهاً",
-    form_title: "ابدأ مشروعك الجديد",
-    form_sub: "أدخل بياناتك وسيتم تجهيز رسالتك لإرسالها مباشرة عبر واتساب.",
-    form_name: "الاسم الكريم",
-    form_service: "نوع الخدمة",
-    form_notes: "تفاصيل المشروع",
-    form_submit: "إرسال عبر واتساب"
+    brandName: "إيهاب للتصميم",
+    brandSub: "الهوية البصرية وتطوير الويب",
+    navServices: "الخدمات",
+    navPortfolio: "معرض الأعمال",
+    navOrder: "اطلب تصميماً",
+    ctaOrder: "ابدأ مشروعك",
+    heroBadge: "تصميم احترافي • هويات بصرية • واجهات ويب",
+    heroTitle: "نصمّم هويتك البصرية ودروعك ومنصاتك بدقة وفخامة",
+    heroDesc:
+      "نحوّل أفكارك ومناسباتك الرسمية إلى تصاميم متكاملة تشمل الدروع التذكارية، لافتات الرول أب، البوسترات الاحترافية، وتطوير مواقع الويب الحديثة.",
+    heroBtnPortfolio: "استعرض الأعمال",
+    heroBtnCustom: "طلب مخصص ومعاينة",
+    statProjects: "مشروعاً وتصميماً منفذاً",
+    statBilingual: "دعم كامل للعربية والإنجليزية",
+    statQuality: "جاهزية للطباعة الفاخرة والويب",
+    servicesTitle: "خدماتنا",
+    servicesSubtitle: "حلول بصرية ورقمية مصممة بعناية لتبرز حضورك",
+    srvShieldsTitle: "الدروع التذكارية والرول أب",
+    srvShieldsDesc:
+      "تصميم دروع التكريم والتقاعد ولوحات الرول أب للمناسبات والفعاليات الرسمية بأسلوب متناسق وفخم.",
+    srvIdentityTitle: "الهوية البصرية والبوسترات",
+    srvIdentityDesc:
+      "بناء هويات بصرية متكاملة، بوسترات الإصدارات الخاصة، وأغلفة السجلات والتقارير بألوان متناغمة.",
+    srvWebTitle: "تطوير مواقع الويب",
+    srvWebDesc:
+      "تصميم وبناء صفحات ويب عصرية متجاوبة تدعم الاتجاهين RTL وLTR وتجربة مستخدم سلسة.",
+    portfolioTitle: "معرض الأعمال",
+    portfolioSubtitle: "اختر تصنيفاً لاستعراض النماذج والمواصفات",
+    filterAll: "الكل",
+    filterShields: "الدروع والرول أب",
+    filterPosters: "البوسترات والأغلفة",
+    filterWeb: "تطوير الويب",
+    detailsBtn: "عرض المواصفات",
+    orderTitle: "نموذج طلب تصميم مع معاينة حية",
+    orderSubtitle: "أدخل بيانات مشروعك لمشاهدة المعاينة الفورية وتجهيز ملخص الطلب",
+    lblName: "الاسم / الجهة",
+    lblType: "نوع التصميم",
+    optShieldRollup: "درع تذكاري + رول أب",
+    optPosterCover: "بوستر إصدار / غلاف سجل",
+    optWebUi: "واجهة موقع إلكتروني",
+    lblHeadline: "العنوان الرئيسي أو نص التكريم",
+    lblDetails: "تفاصيل إضافية",
+    btnCopy: "نسخ ملخص الطلب",
+    btnEmail: "إرسال عبر البريد",
+    copiedMsg: "تم نسخ ملخص الطلب إلى الحافظة.",
+    previewBadge: "معاينة حية",
+    previewClientPrefix: "الجهة: ",
+    footerCopy: "© 2026 إيهاب للتصميم والهوية البصرية — جميع الحقوق محفوظة"
   },
   en: {
-    nav_services: "Services",
-    nav_projects: "Projects",
-    nav_contact: "Contact",
-    btn_request: "Request Now",
-    hero_badge: "Web Design • Brand Identity • Graphic Design",
-    hero_title: "Crafting Digital Experiences & Memorable Brand Identities",
-    hero_desc: "Specialized in responsive web design for all devices, alongside professional logos, social media visuals, and print identity systems.",
-    hero_cta1: "Explore Projects",
-    hero_cta2: "Start a Project",
-    services_title: "Professional Services",
-    services_sub: "End-to-end solutions blending visual aesthetics with clean technical execution",
-    srv1_title: "Website Design & Development",
-    srv1_desc: "Fast, responsive websites tailored for mobile, tablet, and desktop with intuitive UX and clean code.",
-    srv_btn: "View Web Projects",
-    srv2_title: "Graphic Design & Branding",
-    srv2_desc: "Logos, business cards, social media campaigns, roll-up banners, and commemorative shields aligned with your brand.",
-    srv2_btn: "View Graphic Work",
-    proj_title: "Selected Projects",
-    proj_sub: "Highlights from recent web development and visual identity work",
-    flt_all: "All",
-    flt_web: "Web Design",
-    flt_graphic: "Graphic Design",
-    tag_logo: "Logo Design",
-    tag_card: "Business Card",
-    tag_brand: "Roll-Up & Identity",
-    tag_social: "YouTube Visuals",
-    tag_web: "Web Design",
-    tag_award: "Award Plaque",
-    p1_title: "Logo & Brand Identity Design",
-    p1_desc: "Distinctive logo design crafted to express brand character and stay memorable.",
-    p2_title: "Professional Business Card",
-    p2_desc: "Print-ready business card with clean visual hierarchy and clear contact details.",
-    p3_title: "Roll-Up Banner & Visual Identity",
-    p3_desc: "Vertical exhibition roll-up banner aligned with corporate brand identity.",
-    p4_title: "YouTube Channel & Cover Design",
-    p4_desc: "Tailored YouTube channel visuals designed to attract viewers and unify branding.",
-    p5_title: "Alryan School Website",
-    p5_desc: "Informative website for Alryan School highlighting its educational identity with an interactive experience for students and parents to browse news, events, and school competition schedules.",
-    p6_title: "Code Saad Platform",
-    p6_desc: "Educational web platform for programming tutorials and resources.",
-    p7_title: "82nd Intermediate School Plaque",
-    p7_desc: "Formal commemorative plaque design tailored for school events and ceremonies.",
-    p8_title: "Takid Commemorative Plaque",
-    p8_desc: "Balanced visual design for an official recognition and excellence plaque.",
-    p9_title: "Thank You Teacher Plaque",
-    p9_desc: "Print-ready appreciation plaque design crafted with warm, harmonious details.",
-    view_details: "Preview Project →",
-    contact_title: "Let's Work Together",
-    contact_sub: "Reach out directly via phone, WhatsApp, email, or social channels",
-    contact_phone: "Phone & WhatsApp",
-    contact_email: "Email",
-    footer_copy: "© 2026 Ehab Abuelyaman. All rights reserved.",
-    modal_order: "Request Similar Design",
-    form_title: "Start a New Project",
-    form_sub: "Fill in your details to send a formatted inquiry directly via WhatsApp.",
-    form_name: "Your Name",
-    form_service: "Service Type",
-    form_notes: "Project Brief",
-    form_submit: "Send via WhatsApp"
+    brandName: "Ehab Design",
+    brandSub: "Visual Identity & Web Dev",
+    navServices: "Services",
+    navPortfolio: "Portfolio",
+    navOrder: "Order Design",
+    ctaOrder: "Start Project",
+    heroBadge: "Pro Design • Visual Identities • Web UI",
+    heroTitle: "Crafting Visual Identities, Awards & Platforms with Precision",
+    heroDesc:
+      "We turn your ideas and official occasions into cohesive designs covering commemorative shields, roll-up banners, posters, and modern web interfaces.",
+    heroBtnPortfolio: "Explore Work",
+    heroBtnCustom: "Custom Order & Preview",
+    statProjects: "Completed Design & Web Works",
+    statBilingual: "Full Arabic & English Support",
+    statQuality: "Print-Ready & Web-Optimized",
+    servicesTitle: "Our Services",
+    servicesSubtitle: "Visual and digital solutions crafted to elevate your presence",
+    srvShieldsTitle: "Shields & Roll-Up Banners",
+    srvShieldsDesc:
+      "Cohesive tribute shields, retirement awards, and roll-up banners tailored for formal events and ceremonies.",
+    srvIdentityTitle: "Visual Identity & Posters",
+    srvIdentityDesc:
+      "Brand identities, special edition posters, and record covers designed with refined color harmony.",
+    srvWebTitle: "Web Development",
+    srvWebDesc:
+      "Responsive modern web interfaces supporting both RTL and LTR layouts with smooth interactions.",
+    portfolioTitle: "Portfolio",
+    portfolioSubtitle: "Filter works to inspect details and specifications",
+    filterAll: "All",
+    filterShields: "Shields & Roll-Up",
+    filterPosters: "Posters & Covers",
+    filterWeb: "Web Dev",
+    detailsBtn: "View Specs",
+    orderTitle: "Custom Design Order & Live Preview",
+    orderSubtitle: "Enter project details to inspect live preview and copy your brief",
+    lblName: "Name / Organization",
+    lblType: "Design Type",
+    optShieldRollup: "Commemorative Shield + Roll-Up",
+    optPosterCover: "Edition Poster / Record Cover",
+    optWebUi: "Website Interface",
+    lblHeadline: "Main Headline / Tribute Title",
+    lblDetails: "Additional Details",
+    btnCopy: "Copy Order Summary",
+    btnEmail: "Send via Email",
+    copiedMsg: "Order summary copied to clipboard.",
+    previewBadge: "Live Preview",
+    previewClientPrefix: "Client: ",
+    footerCopy: "© 2026 Ehab Design — All rights reserved"
   }
 };
 
-document.addEventListener("DOMContentLoaded", () => {
-  let currentLang = "ar";
-  const htmlEl = document.documentElement;
-  const langToggle = document.getElementById("langToggle");
-  const themeToggle = document.getElementById("themeToggle");
-
-  function setLanguage(lang) {
-    currentLang = lang;
-    htmlEl.lang = lang;
-    htmlEl.dir = lang === "ar" ? "rtl" : "ltr";
-    langToggle.textContent = lang === "ar" ? "EN" : "عربي";
-
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.dataset.i18n;
-      if (translations[lang][key]) {
-        el.textContent = translations[lang][key];
-      }
-    });
+const projects = [
+  {
+    id: "shield-salmi",
+    category: "shields",
+    tagAr: "الدروع والرول أب",
+    tagEn: "Shields & Roll-Up",
+    titleAr: "درع ورول أب لمسة وفاء وتقدير — ١٤٤٨هـ",
+    titleEn: "Lamsat Wafa Tribute Shield & Roll-Up — 1448H",
+    descAr:
+      "تصميم متكامل يجمع بين الدرع التذكاري الذهبي ولوحة الرول أب لتكريم الرقيب أول سعيدان السلمي بمناسبة التقاعد.",
+    descEn:
+      "Coordinated gold tribute shield and roll-up banner celebrating Sergeant First Class Saidan Al-Sulami's retirement.",
+    specsAr: [
+      "تنسيق موحد بين الدرع ولوحة الرول أب",
+      "خطوط عربية واضحة وتباين عالٍ للقراءة",
+      "جاهز للطباعة عالية الدقة"
+    ],
+    specsEn: [
+      "Unified visual language across shield and roll-up",
+      "Clear Arabic typography with high legibility",
+      "High-resolution print-ready layout"
+    ]
+  },
+  {
+    id: "purple-gold-poster",
+    category: "posters",
+    tagAr: "البوسترات والأغلفة",
+    tagEn: "Posters & Covers",
+    titleAr: "بوستر إصدار الجنيه العربي السعودي من الذهب البنفسجي",
+    titleEn: "Purple Gold Saudi Pound Edition Poster",
+    descAr:
+      "تصميم بوستر تعريفي فاخر بدرجات البنفسجي والخزامي يبرز تفاصيل الإصدار والخط العربي والهوية البصرية.",
+    descEn:
+      "Editorial poster in deep purple and lavender tones highlighting edition details, calligraphy, and visual hierarchy.",
+    specsAr: [
+      "لوحة لونية بنفسجية متدرجة وأنيقة",
+      "تنظيم هرمي واضح للعناوين والبيانات",
+      "مناسب للعرض الرقمي والطباعة"
+    ],
+    specsEn: [
+      "Refined purple and lavender gradient palette",
+      "Clear typographic hierarchy for key facts",
+      "Suitable for both digital display and print"
+    ]
+  },
+  {
+    id: "floral-record-cover",
+    category: "posters",
+    tagAr: "البوسترات والأغلفة",
+    tagEn: "Posters & Covers",
+    titleAr: "غلاف سجل خدمات وبرامج التوجيه الطلابي",
+    titleEn: "Student Guidance Services Record Cover",
+    descAr:
+      "غلاف أمامي وخلفي مع كعب وسطي وزخارف ناعمة بأسلوب الألوان المائية ومساحات بيضاء مريحة للعين.",
+    descEn:
+      "Front, spine, and back cover layout featuring soft watercolor florals and generous white space.",
+    specsAr: [
+      "تصميم متكامل (واجهة + كعب + خلفية)",
+      "إمكانية التخصيص كقالب فارغ أو مطبوع",
+      "توازن بصري هادئ ومناسب للمؤسسات التعليمية"
+    ],
+    specsEn: [
+      "Full wrap layout (front, spine, back)",
+      "Reusable blank template or print-ready cover",
+      "Calm visual balance suited for education"
+    ]
+  },
+  {
+    id: "bilingual-portfolio-ui",
+    category: "web",
+    tagAr: "تطوير الويب",
+    tagEn: "Web Dev",
+    titleAr: "واجهة موقع شخصي ومعرض أعمال ثنائي اللغة",
+    titleEn: "Bilingual Portfolio & Showcase Web UI",
+    descAr:
+      "واجهة ويب متجاوبة تدعم التحويل الفوري بين العربية (RTL) والإنجليزية (LTR) مع تصفية للأعمال ونموذج طلب مباشر.",
+    descEn:
+      "Responsive web UI with instant Arabic (RTL) and English (LTR) switching, filterable portfolio, and order builder.",
+    specsAr: [
+      "HTML5 + CSS3 + JavaScript معياري",
+      "تبديل فوري لاتجاه الصفحة والنصوص",
+      "متجاوب مع الجوال والأجهزة اللوحية وسطح المكتب"
+    ],
+    specsEn: [
+      "Modular HTML5, CSS3, and JavaScript",
+      "Instant RTL/LTR direction and copy toggle",
+      "Responsive across mobile, tablet, and desktop"
+    ]
   }
+];
 
-  langToggle.addEventListener("click", () => {
-    setLanguage(currentLang === "ar" ? "en" : "ar");
+let currentLang = "ar";
+let currentFilter = "all";
+
+const langToggle = document.getElementById("langToggle");
+const portfolioGrid = document.getElementById("portfolioGrid");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const modal = document.getElementById("projectModal");
+const modalBackdrop = document.getElementById("modalBackdrop");
+const closeModalBtn = document.getElementById("closeModalBtn");
+
+function applyLanguage(lang) {
+  currentLang = lang;
+  const isArabic = lang === "ar";
+  document.documentElement.lang = lang;
+  document.documentElement.dir = isArabic ? "rtl" : "ltr";
+  document.body.dir = isArabic ? "rtl" : "ltr";
+  langToggle.textContent = isArabic ? "English" : "العربية";
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (translations[lang][key]) {
+      el.textContent = translations[lang][key];
+    }
   });
 
-  themeToggle.addEventListener("click", () => {
-    const isDark = htmlEl.getAttribute("data-theme") === "dark";
-    htmlEl.setAttribute("data-theme", isDark ? "light" : "dark");
-    themeToggle.textContent = isDark ? "🌙" : "☀️";
-  });
+  renderPortfolio();
+  updateLivePreview();
+}
 
-  const filterBtns = document.querySelectorAll(".filter-btn");
-  const projectCards = document.querySelectorAll(".project-card");
+function renderPortfolio() {
+  const filtered =
+    currentFilter === "all"
+      ? projects
+      : projects.filter((item) => item.category === currentFilter);
 
-  function filterProjects(category) {
-    filterBtns.forEach((b) => b.classList.toggle("active", b.dataset.filter === category));
-    projectCards.forEach((card) => {
-      const show = category === "all" || card.dataset.category === category;
-      card.classList.toggle("is-hidden", !show);
-    });
-  }
+  portfolioGrid.innerHTML = filtered
+    .map((item) => {
+      const title = currentLang === "ar" ? item.titleAr : item.titleEn;
+      const desc = currentLang === "ar" ? item.descAr : item.descEn;
+      const tag = currentLang === "ar" ? item.tagAr : item.tagEn;
+      const btnText = translations[currentLang].detailsBtn;
 
-  filterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => filterProjects(btn.dataset.filter));
-  });
+      return `
+        <article class="project-card">
+          <div>
+            <span class="project-tag">${tag}</span>
+            <h3>${title}</h3>
+            <p>${desc}</p>
+          </div>
+          <button type="button" class="details-btn" data-id="${item.id}">${btnText}</button>
+        </article>
+      `;
+    })
+    .join("");
+}
 
-  document.querySelectorAll("[data-filter-jump]").forEach((link) => {
-    link.addEventListener("click", () => filterProjects(link.dataset.filterJump));
-  });
+function openModal(projectId) {
+  const project = projects.find((p) => p.id === projectId);
+  if (!project) return;
 
-  const projectModal = document.getElementById("projectModal");
-  document.querySelectorAll(".preview-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const card = btn.closest(".project-card");
-      const img = card.querySelector(".project-thumb");
-      document.getElementById("modalImg").src = img.src;
-      document.getElementById("modalImg").alt = img.alt;
-      document.getElementById("modalTag").textContent = card.querySelector(".project-tag").textContent;
-      document.getElementById("modalTitle").textContent = card.querySelector("h3").textContent;
-      document.getElementById("modalDesc").textContent = card.querySelector("p").textContent;
-      projectModal.showModal();
-    });
-  });
+  const isArabic = currentLang === "ar";
+  document.getElementById("modalCategory").textContent = isArabic ? project.tagAr : project.tagEn;
+  document.getElementById("modalTitle").textContent = isArabic ? project.titleAr : project.titleEn;
+  document.getElementById("modalDesc").textContent = isArabic ? project.descAr : project.descEn;
 
-  const requestModal = document.getElementById("requestModal");
-  const requestForm = document.getElementById("requestForm");
+  const specs = isArabic ? project.specsAr : project.specsEn;
+  document.getElementById("modalSpecs").innerHTML = specs.map((s) => `<li>${s}</li>`).join("");
 
-  document.querySelectorAll(".open-request").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      if (projectModal.open) projectModal.close();
-      requestModal.showModal();
-    });
-  });
+  modal.classList.add("open");
+  modal.setAttribute("aria-hidden", "false");
+}
 
-  requestForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = document.getElementById("clientName").value.trim();
-    const service = document.getElementById("serviceType").value;
-    const notes = document.getElementById("projectNotes").value.trim();
+function closeModal() {
+  modal.classList.remove("open");
+  modal.setAttribute("aria-hidden", "true");
+}
 
-    const msg = `مرحباً إيهاب،%0A*الاسم:* ${encodeURIComponent(name)}%0A*الخدمة:* ${encodeURIComponent(service)}%0A*التفاصيل:* ${encodeURIComponent(notes)}`;
-    window.open(`https://wa.me/966569060751?text=${msg}`, "_blank", "noopener");
-    requestForm.reset();
-    requestModal.close();
-  });
+function updateLivePreview() {
+  const clientName = document.getElementById("clientName").value.trim() || "—";
+  const typeSelect = document.getElementById("projectType");
+  const typeLabel = typeSelect.options[typeSelect.selectedIndex].textContent;
+  const headline = document.getElementById("headlineText").value.trim() || "—";
+  const details = document.getElementById("detailsText").value.trim() || "—";
 
-  [projectModal, requestModal].forEach((modal) => {
-    modal.querySelector(".modal-close").addEventListener("click", () => modal.close());
-    modal.addEventListener("click", (e) => {
-      const rect = modal.getBoundingClientRect();
-      if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
-        modal.close();
-      }
-    });
+  document.getElementById("previewType").textContent = typeLabel;
+  document.getElementById("previewHeadline").textContent = headline;
+  document.getElementById("previewDetails").textContent = details;
+  document.getElementById("previewClient").textContent =
+    `${translations[currentLang].previewClientPrefix}${clientName}`;
+
+  const subject = encodeURIComponent(`Design Request: ${headline}`);
+  const body = encodeURIComponent(
+    `Client: ${clientName}\nType: ${typeLabel}\nHeadline: ${headline}\nDetails: ${details}`
+  );
+  document.getElementById("mailtoLink").href =
+    `mailto:eabuleyaman@gmail.com?subject=${subject}&body=${body}`;
+}
+
+langToggle.addEventListener("click", () => {
+  applyLanguage(currentLang === "ar" ? "en" : "ar");
+});
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentFilter = btn.getAttribute("data-filter");
+    renderPortfolio();
   });
 });
 
-/* Fallback for broken project images */
-  document.querySelectorAll(".project-thumb").forEach((img) => {
-    img.addEventListener("error", () => {
-      if (img.dataset.fallbackApplied) return;
-      img.dataset.fallbackApplied = "true";
-      const label = encodeURIComponent(img.alt || "Project Preview");
-      img.src = `https://placehold.co/640x400/1e293b/ffffff?text=${label}`;
-    });
-  });
+portfolioGrid.addEventListener("click", (e) => {
+  const button = e.target.closest(".details-btn");
+  if (button) {
+    openModal(button.getAttribute("data-id"));
+  }
+});
+
+closeModalBtn.addEventListener("click", closeModal);
+modalBackdrop.addEventListener("click", closeModal);
+
+["clientName", "projectType", "headlineText", "detailsText"].forEach((id) => {
+  document.getElementById(id).addEventListener("input", updateLivePreview);
+});
+
+document.getElementById("copySummaryBtn").addEventListener("click", async () => {
+  const clientName = document.getElementById("clientName").value.trim() || "—";
+  const typeSelect = document.getElementById("projectType");
+  const typeLabel = typeSelect.options[typeSelect.selectedIndex].textContent;
+  const headline = document.getElementById("headlineText").value.trim() || "—";
+  const details = document.getElementById("detailsText").value.trim() || "—";
+
+  const summary = `${typeLabel}\n${headline}\n${details}\n(${clientName})`;
+  try {
+    await navigator.clipboard.writeText(summary);
+    document.getElementById("copyFeedback").textContent = translations[currentLang].copiedMsg;
+  } catch {
+    document.getElementById("copyFeedback").textContent = summary;
+  }
+});
+
+applyLanguage("ar");
