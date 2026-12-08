@@ -87,7 +87,30 @@ const translations = {
     projectsSub: 'أعمالي المختارة',
     projectsTitle: 'أبرز المشاريع المنفذة',
     projectsDesc: 'نماذج متنوعة تجمع بين برمجة الواجهات، تصميم الهويات البصرية، والمطبوعات التجارية.',
-    filters: ['الكل', 'تطوير الويب', 'الهويات البصرية', 'المطبوعات والفعاليات']
+    filters: ['الكل', 'تطوير الويب', 'الهويات البصرية', 'المطبوعات والفعاليات'],
+    servicesSub: 'ماذا أقدم؟',
+    servicesTitle: 'الخدمات والحلول المتكاملة',
+    servicesDesc: 'أساعد الأفراد والشركات على بناء حضور رقمي وبصري قوي من الفكرة وحتى الإطلاق.',
+    serviceTitles: [
+      'تصميم وتطوير مواقع الويب',
+      'تصميم الهويات البصرية',
+      'المطبوعات والدروع التذكارية',
+      'اختبار الجودة وتجربة المستخدم'
+    ],
+    serviceDescs: [
+      'بناء مواقع تعريفية، صفحات هبوط، ومنصات تفاعلية سريعة ومتجاوبة مع جميع الشاشات بأحدث التقنيات.',
+      'ابتكار الشعارات، اختيار الألوان والخطوط، وإعداد دليل الهوية البصرية الكامل لترسيخ علامتك التجارية.',
+      'تصميم وتجهيز المطبوعات الرسمية، بنرات المعارض (Roll-up)، والدروع التكريمية بدقة جاهزة للطباعة.',
+      'فحص المواقع والتطبيقات للتأكد من خلوها من الأخطاء البرمجية وسلاسة التصفح وفق معايير الجودة.'
+    ],
+    workflowHeading: 'منهجية العمل في 4 خطوات',
+    stepTitles: ['الفهم والتخطيط', 'التصميم والهيكلة', 'التنفيذ والتطوير', 'الاختبار والتسليم'],
+    stepDescs: [
+      'دراسة أهداف المشروع وتحديد المتطلبات بدقة.',
+      'رسم التصور البصري وتجربة المستخدم المناسبة.',
+      'تحويل التصاميم إلى واقع رقمي أو مطبوع بجودة عالية.',
+      'مراجعة شاملة لضمان الجودة وتسليم كافة الملفات.'
+    ]
   },
   en: {
     dir: 'ltr',
@@ -104,7 +127,30 @@ const translations = {
     projectsSub: 'Selected Works',
     projectsTitle: 'Featured Projects',
     projectsDesc: 'A curated showcase combining front-end development, brand identity design, and commercial print media.',
-    filters: ['All', 'Web Development', 'Brand Identity', 'Print & Events']
+    filters: ['All', 'Web Development', 'Brand Identity', 'Print & Events'],
+    servicesSub: 'What I Offer',
+    servicesTitle: 'Comprehensive Services & Solutions',
+    servicesDesc: 'Helping individuals and businesses build a strong digital and visual presence from concept to launch.',
+    serviceTitles: [
+      'Web Design & Development',
+      'Brand Identity Design',
+      'Print Media & Commemorative Shields',
+      'QA Testing & User Experience'
+    ],
+    serviceDescs: [
+      'Building responsive websites, landing pages, and interactive web platforms using modern technologies.',
+      'Creating memorable logos, color palettes, typography, and complete brand guidelines.',
+      'Designing print-ready corporate stationery, exhibition roll-ups, and commemorative shields.',
+      'Testing websites and web apps to ensure bug-free performance and smooth usability.'
+    ],
+    workflowHeading: '4-Step Work Process',
+    stepTitles: ['Discovery & Planning', 'Design & Architecture', 'Execution & Development', 'Testing & Delivery'],
+    stepDescs: [
+      'Analyzing project goals and defining exact requirements.',
+      'Crafting the visual concept and intuitive user flow.',
+      'Turning designs into high-quality web or print outputs.',
+      'Thorough quality assurance review and final handover.'
+    ]
   }
 };
 
@@ -138,5 +184,24 @@ langToggle.addEventListener('click', () => {
 
   filterButtons.forEach((btn, index) => {
     if (t.filters[index]) btn.textContent = t.filters[index];
+  });
+
+  document.querySelector('.services .section-subtitle').textContent = t.servicesSub;
+  document.querySelector('.services .section-title').textContent = t.servicesTitle;
+  document.querySelector('.services .section-desc').textContent = t.servicesDesc;
+
+  document.querySelectorAll('.service-title').forEach((el, index) => {
+    if (t.serviceTitles[index]) el.textContent = t.serviceTitles[index];
+  });
+  document.querySelectorAll('.service-desc').forEach((el, index) => {
+    if (t.serviceDescs[index]) el.textContent = t.serviceDescs[index];
+  });
+
+  document.querySelector('.workflow-heading').textContent = t.workflowHeading;
+  document.querySelectorAll('.step-title').forEach((el, index) => {
+    if (t.stepTitles[index]) el.textContent = t.stepTitles[index];
+  });
+  document.querySelectorAll('.step-desc').forEach((el, index) => {
+    if (t.stepDescs[index]) el.textContent = t.stepDescs[index];
   });
 });
