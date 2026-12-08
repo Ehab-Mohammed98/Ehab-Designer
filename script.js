@@ -101,10 +101,12 @@ const translations = {
   }
 };
 
+// ضع صورك داخل مجلد images/ بصيغ .jpg أو .png أو .webp
 const projects = [
   {
     id: "shield-salmi",
     category: "shields",
+    image: "images/shield-rollup-salmi.jpg",
     tagAr: "الدروع والرول أب",
     tagEn: "Shields & Roll-Up",
     titleAr: "درع ورول أب لمسة وفاء وتقدير — ١٤٤٨هـ",
@@ -116,17 +118,18 @@ const projects = [
     specsAr: [
       "تنسيق موحد بين الدرع ولوحة الرول أب",
       "خطوط عربية واضحة وتباين عالٍ للقراءة",
-      "جاهز للطباعة عالية الدقة"
+      "جاهز للطباعة عالية الدقة (.jpg / .png / .webp)"
     ],
     specsEn: [
       "Unified visual language across shield and roll-up",
       "Clear Arabic typography with high legibility",
-      "High-resolution print-ready layout"
+      "High-resolution print-ready layout (.jpg / .png / .webp)"
     ]
   },
   {
     id: "purple-gold-poster",
     category: "posters",
+    image: "images/purple-gold-poster.png",
     tagAr: "البوسترات والأغلفة",
     tagEn: "Posters & Covers",
     titleAr: "بوستر إصدار الجنيه العربي السعودي من الذهب البنفسجي",
@@ -138,17 +141,18 @@ const projects = [
     specsAr: [
       "لوحة لونية بنفسجية متدرجة وأنيقة",
       "تنظيم هرمي واضح للعناوين والبيانات",
-      "مناسب للعرض الرقمي والطباعة"
+      "مناسب للعرض الرقمي والطباعة (.png / .jpg / .webp)"
     ],
     specsEn: [
       "Refined purple and lavender gradient palette",
       "Clear typographic hierarchy for key facts",
-      "Suitable for both digital display and print"
+      "Suitable for both digital display and print (.png / .jpg / .webp)"
     ]
   },
   {
     id: "floral-record-cover",
     category: "posters",
+    image: "images/floral-record-cover.webp",
     tagAr: "البوسترات والأغلفة",
     tagEn: "Posters & Covers",
     titleAr: "غلاف سجل خدمات وبرامج التوجيه الطلابي",
@@ -160,17 +164,18 @@ const projects = [
     specsAr: [
       "تصميم متكامل (واجهة + كعب + خلفية)",
       "إمكانية التخصيص كقالب فارغ أو مطبوع",
-      "توازن بصري هادئ ومناسب للمؤسسات التعليمية"
+      "توازن بصري هادئ ومناسب للمؤسسات التعليمية (.webp / .jpg / .png)"
     ],
     specsEn: [
       "Full wrap layout (front, spine, back)",
       "Reusable blank template or print-ready cover",
-      "Calm visual balance suited for education"
+      "Calm visual balance suited for education (.webp / .jpg / .png)"
     ]
   },
   {
     id: "bilingual-portfolio-ui",
     category: "web",
+    image: "images/bilingual-portfolio-ui.jpg",
     tagAr: "تطوير الويب",
     tagEn: "Web Dev",
     titleAr: "واجهة موقع شخصي ومعرض أعمال ثنائي اللغة",
@@ -234,9 +239,14 @@ function renderPortfolio() {
       const tag = currentLang === "ar" ? item.tagAr : item.tagEn;
       const btnText = translations[currentLang].detailsBtn;
 
+      const imgHtml = item.image
+        ? `<img src="${item.image}" alt="${title}" class="project-thumb" loading="lazy" onerror="this.style.display='none'" />`
+        : "";
+
       return `
         <article class="project-card">
           <div>
+            ${imgHtml}
             <span class="project-tag">${tag}</span>
             <h3>${title}</h3>
             <p>${desc}</p>
@@ -253,8 +263,22 @@ function openModal(projectId) {
   if (!project) return;
 
   const isArabic = currentLang === "ar";
+  const title = isArabic ? project.titleAr : project.titleEn;
+  const modalImg = document.getElementById("modalImage");
+
+  if (project.image) {
+    modalImg.src = project.image;
+    modalImg.alt = title;
+    modalImg.style.display = "block";
+    modalImg.onerror = () => {
+      modalImg.style.display = "none";
+    };
+  } else {
+    modalImg.style.display = "none";
+  }
+
   document.getElementById("modalCategory").textContent = isArabic ? project.tagAr : project.tagEn;
-  document.getElementById("modalTitle").textContent = isArabic ? project.titleAr : project.titleEn;
+  document.getElementById("modalTitle").textContent = title;
   document.getElementById("modalDesc").textContent = isArabic ? project.descAr : project.descEn;
 
   const specs = isArabic ? project.specsAr : project.specsEn;
