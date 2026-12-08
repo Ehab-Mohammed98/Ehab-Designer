@@ -1,205 +1,47 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>إيهاب للتصميم والهوية البصرية | Ehab Design</title>
-
-  <!-- Google Fonts: Cairo (AR) + Poppins & Inter (EN) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <!-- External Stylesheet -->
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض الأعمال الشخصي</title>
+  
+  <!-- خط Cairo من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- ربط ملف التنسيق الخارجي -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#hero" class="brand-logo">
-        <span class="brand-mark">ED</span>
-        <div class="brand-text">
-          <strong data-i18n="brandName">إيهاب للتصميم</strong>
-          <small data-i18n="brandSub">الهوية البصرية وتطوير الويب</small>
-        </div>
+
+  <header class="header">
+    <div class="nav-container">
+      <!-- الشعار -->
+      <a href="#home" class="logo">
+        <span class="logo-badge"></></span>
+        <span>اسمك هنا</span>
       </a>
 
-      <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="#services" data-i18n="navServices">الخدمات</a>
-        <a href="#portfolio" data-i18n="navPortfolio">معرض الأعمال</a>
-        <a href="#order" data-i18n="navOrder">اطلب تصميماً</a>
-      </nav>
+      <!-- روابط التنقل -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">الرئيسية</a></li>
+        <li><a href="#projects">المشاريع</a></li>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#about">عني</a></li>
+        <li><a href="#contact">تواصل معي</a></li>
+      </ul>
 
-      <div class="header-actions">
-        <button type="button" id="langToggle" class="lang-btn" aria-label="Switch Language">
-          English
-        </button>
-        <a href="#order" class="btn btn-gold" data-i18n="ctaOrder">ابدأ مشروعك</a>
+      <!-- الأزرار -->
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" title="تغيير اللغة">EN</button>
+        <a href="#contact" class="cta-btn">اطلب مشروعك</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="hero" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <span class="badge" data-i18n="heroBadge">تصميم احترافي • هويات بصرية • واجهات ويب</span>
-        <h1 data-i18n="heroTitle">نصمّم هويتك البصرية ودروعك ومنصاتك بدقة وفخامة</h1>
-        <p data-i18n="heroDesc">
-          نحوّل أفكارك ومناسباتك الرسمية إلى تصاميم متكاملة تشمل الدروع التذكارية، لافتات الرول أب، البوسترات الاحترافية، وتطوير مواقع الويب الحديثة.
-        </p>
-        <div class="hero-actions">
-          <a href="#portfolio" class="btn btn-gold" data-i18n="heroBtnPortfolio">استعرض الأعمال</a>
-          <a href="#order" class="btn btn-outline" data-i18n="heroBtnCustom">طلب مخصص ومعاينة</a>
-        </div>
-      </div>
-
-      <div class="hero-card">
-        <div class="stat-item">
-          <strong>+120</strong>
-          <span data-i18n="statProjects">مشروعاً وتصميماً منفذاً</span>
-        </div>
-        <div class="stat-item">
-          <strong>AR / EN</strong>
-          <span data-i18n="statBilingual">دعم كامل للعربية والإنجليزية</span>
-        </div>
-        <div class="stat-item">
-          <strong>Print & Web</strong>
-          <span data-i18n="statQuality">جاهزية للطباعة الفاخرة والويب</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2 data-i18n="servicesTitle">خدماتنا</h2>
-        <p data-i18n="servicesSubtitle">حلول بصرية ورقمية مصممة بعناية لتبرز حضورك</p>
-      </div>
-
-      <div class="cards-grid">
-        <article class="card">
-          <h3 data-i18n="srvShieldsTitle">الدروع التذكارية والرول أب</h3>
-          <p data-i18n="srvShieldsDesc">تصميم دروع التكريم والتقاعد ولوحات الرول أب للمناسبات والفعاليات الرسمية بأسلوب متناسق وفخم.</p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="srvIdentityTitle">الهوية البصرية والبوسترات</h3>
-          <p data-i18n="srvIdentityDesc">بناء هويات بصرية متكاملة، بوسترات الإصدارات الخاصة، وأغلفة السجلات والتقارير بألوان متناغمة.</p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="srvWebTitle">تطوير مواقع الويب</h3>
-          <p data-i18n="srvWebDesc">تصميم وبناء صفحات ويب عصرية متجاوبة تدعم الاتجاهين RTL وLTR وتجربة مستخدم سلسة.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Portfolio Section -->
-  <section id="portfolio" class="section section-alt">
-    <div class="container">
-      <div class="section-head">
-        <h2 data-i18n="portfolioTitle">معرض الأعمال</h2>
-        <p data-i18n="portfolioSubtitle">اختر تصنيفاً لاستعراض النماذج والمواصفات</p>
-      </div>
-
-      <div class="filter-bar" role="tablist" aria-label="Portfolio Filters">
-        <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">الكل</button>
-        <button type="button" class="filter-btn" data-filter="shields" data-i18n="filterShields">الدروع والرول أب</button>
-        <button type="button" class="filter-btn" data-filter="posters" data-i18n="filterPosters">البوسترات والأغلفة</button>
-        <button type="button" class="filter-btn" data-filter="web" data-i18n="filterWeb">تطوير الويب</button>
-      </div>
-
-      <div id="portfolioGrid" class="portfolio-grid"></div>
-    </div>
-  </section>
-
-  <!-- Custom Order + Live Preview Section -->
-  <section id="order" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2 data-i18n="orderTitle">نموذج طلب تصميم مع معاينة حية</h2>
-        <p data-i18n="orderSubtitle">أدخل بيانات مشروعك لمشاهدة المعاينة الفورية وتجهيز ملخص الطلب</p>
-      </div>
-
-      <div class="order-layout">
-        <form id="orderForm" class="order-form">
-          <div class="form-group">
-            <label for="clientName" data-i18n="lblName">الاسم / الجهة</label>
-            <input type="text" id="clientName" placeholder="مثال: إيهاب أبواليمن" required />
-          </div>
-
-          <div class="form-group">
-            <label for="projectType" data-i18n="lblType">نوع التصميم</label>
-            <select id="projectType">
-              <option value="rollup" data-i18n="optShieldRollup">رول أب</option>
-              <option value="shield" data-i18n="optShieldRollup">درع تذكاري </option>
-              <option value="poster-cover" data-i18n="optPosterCover">بوستر إصدارل</option>
-              <option value="School Files" data-i18n="optShieldRollup">غلاف مدرسية</option>
-              <option value="web-ui" data-i18n="optWebUi">تصميم موقع إلكتروني</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="headlineText" data-i18n="lblHeadline">العنوان الرئيسي أو نص التكريم</label>
-            <input type="text" id="headlineText" value="لمسة وفاء وتقدير" />
-          </div>
-
-          <div class="form-group">
-            <label for="detailsText" data-i18n="lblDetails">تفاصيل إضافية</label>
-            <textarea id="detailsText" rows="3">تكريم الرقيب أول / سعيدان السلمي — ١٤٤٨هـ</textarea>
-          </div>
-
-          <div class="form-actions">
-            <button type="button" id="copySummaryBtn" class="btn btn-gold" data-i18n="btnCopy">نسخ ملخص الطلب</button>
-            <a id="mailtoLink" href="mailto:eabuleyaman@gmail.com" class="btn btn-outline" data-i18n="btnEmail">إرسال عبر البريد</a>
-          </div>
-          <p id="copyFeedback" class="feedback-msg" aria-live="polite"></p>
-        </form>
-
-        <aside class="live-preview-box">
-          <span class="preview-tag" data-i18n="previewBadge">معاينة حية</span>
-          <div class="preview-card">
-            <div id="previewType" class="preview-kicker">درع تذكاري + رول أب</div>
-            <h3 id="previewHeadline">لمسة وفاء وتقدير</h3>
-            <p id="previewDetails">تكريم الرقيب أول / سعيدان السلمي — ١٤٤٨هـ</p>
-            <div class="preview-footer">
-              <span id="previewClient">الجهة: إيهاب للتصميم</span>
-              <span>eabuleyaman@gmail.com</span>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- Project Modal -->
-  <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal-backdrop" id="modalBackdrop"></div>
-    <div class="modal-content">
-      <button type="button" id="closeModalBtn" class="modal-close" aria-label="Close">✕</button>
-      <img id="modalImage" class="modal-image" src="" alt="" />
-      <span id="modalCategory" class="badge"></span>
-      <h3 id="modalTitle"></h3>
-      <p id="modalDesc"></p>
-      <ul id="modalSpecs" class="specs-list"></ul>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p data-i18n="footerCopy">© 2026 إيهاب للتصميم والهوية البصرية — جميع الحقوق محفوظة</p>
-      <a href="mailto:eabuleyaman@gmail.com">eabuleyaman@gmail.com</a>
-    </div>
-  </footer>
-
-  <!-- External Script -->
+  <!-- ربط ملف الجافاسكريبت الخارجي -->
   <script src="script.js"></script>
 </body>
 </html>
