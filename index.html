@@ -3,294 +3,200 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ehab Designer | إيهاب أبواليمن لتصميم المواقع والهويات البصرية</title>
+  <title>إيهاب للتصميم والهوية البصرية | Ehab Design</title>
+
+  <!-- Google Fonts: Cairo (AR) + Poppins & Inter (EN) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
   <!-- Header -->
-  <header class="header">
-    <div class="container nav">
-      <a href="#home" class="brand">Ehab <span>Designer</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo">
+        <span class="brand-mark">ED</span>
+        <div class="brand-text">
+          <strong data-i18n="brandName">إيهاب للتصميم</strong>
+          <small data-i18n="brandSub">الهوية البصرية وتطوير الويب</small>
+        </div>
+      </a>
 
-      <ul class="nav-menu">
-        <li><a href="#services" data-i18n="nav_services">الخدمات</a></li>
-        <li><a href="#projects" data-i18n="nav_projects">الأعمال</a></li>
-        <li><a href="#contact" data-i18n="nav_contact">تواصل معي</a></li>
-      </ul>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#services" data-i18n="navServices">الخدمات</a>
+        <a href="#portfolio" data-i18n="navPortfolio">معرض الأعمال</a>
+        <a href="#order" data-i18n="navOrder">اطلب تصميماً</a>
+      </nav>
 
-      <div class="nav-controls">
-        <button type="button" id="langToggle" class="icon-btn" aria-label="Switch Language">EN</button>
-        <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle Theme">🌙</button>
-        <button type="button" class="btn btn-primary open-request" data-i18n="btn_request">اطلب خدمتك</button>
+      <div class="header-actions">
+        <button type="button" id="langToggle" class="lang-btn" aria-label="Switch Language">
+          English
+        </button>
+        <a href="#order" class="btn btn-gold" data-i18n="ctaOrder">ابدأ مشروعك</a>
       </div>
     </div>
   </header>
 
-  <main id="home">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container">
-        <span class="badge" data-i18n="hero_badge">تصميم مواقع • هويات بصرية • جرافيك</span>
-        <h1 data-i18n="hero_title">نصمّم حضورك الرقمي وهويتك البصرية باحترافية</h1>
-        <p data-i18n="hero_desc">
-          أقدّم حلول تصميم وتطوير مواقع متجاوبة لجميع الأجهزة، إلى جانب تصميم الشعارات والهويات البصرية والمطبوعات التي تمنح مشروعك حضوراً مميزاً.
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge" data-i18n="heroBadge">تصميم احترافي • هويات بصرية • واجهات ويب</span>
+        <h1 data-i18n="heroTitle">نصمّم هويتك البصرية ودروعك ومنصاتك بدقة وفخامة</h1>
+        <p data-i18n="heroDesc">
+          نحوّل أفكارك ومناسباتك الرسمية إلى تصاميم متكاملة تشمل الدروع التذكارية، لافتات الرول أب، البوسترات الاحترافية، وتطوير مواقع الويب الحديثة.
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary" data-i18n="hero_cta1">استعرض الأعمال</a>
-          <button type="button" class="btn btn-outline open-request" data-i18n="hero_cta2">ابدأ مشروعك الآن</button>
+          <a href="#portfolio" class="btn btn-gold" data-i18n="heroBtnPortfolio">استعرض الأعمال</a>
+          <a href="#order" class="btn btn-outline" data-i18n="heroBtnCustom">طلب مخصص ومعاينة</a>
         </div>
       </div>
-    </section>
 
-    <!-- Services -->
-    <section id="services" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="services_title">الخدمات الاحترافية</h2>
-          <p data-i18n="services_sub">حلول متكاملة تجمع بين جمالية التصميم وجودة التنفيذ التقني</p>
+      <div class="hero-card">
+        <div class="stat-item">
+          <strong>+120</strong>
+          <span data-i18n="statProjects">مشروعاً وتصميماً منفذاً</span>
         </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon">&lt;/&gt;</div>
-            <h3 data-i18n="srv1_title">تصميم وتطوير المواقع</h3>
-            <p data-i18n="srv1_desc">
-              تصميم مواقع إلكترونية سريعة ومتجاوبة مع الجوال والتابلت وسطح المكتب، مع واجهات مستخدم سلسة وكود نظيف.
-            </p>
-            <a href="#projects" class="btn btn-outline" data-filter-jump="web" data-i18n="srv_btn">شاهد نماذج المواقع</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">✦</div>
-            <h3 data-i18n="srv2_title">التصميم الجرافيكي والهوية البصرية</h3>
-            <p data-i18n="srv2_desc">
-              تصميم الشعارات، بطاقات الأعمال، تصاميم السوشيال ميديا، البنرات والدروع التذكارية بما يعكس هوية مشروعك.
-            </p>
-            <a href="#projects" class="btn btn-outline" data-filter-jump="graphic" data-i18n="srv2_btn">شاهد التصاميم</a>
-          </article>
+        <div class="stat-item">
+          <strong>AR / EN</strong>
+          <span data-i18n="statBilingual">دعم كامل للعربية والإنجليزية</span>
+        </div>
+        <div class="stat-item">
+          <strong>Print & Web</strong>
+          <span data-i18n="statQuality">جاهزية للطباعة الفاخرة والويب</span>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="proj_title">معرض الأعمال المختارة</h2>
-          <p data-i18n="proj_sub">نماذج من مشاريع تصميم المواقع والهويات البصرية</p>
-        </div>
-
-        <div class="filter-bar">
-          <button type="button" class="filter-btn active" data-filter="all" data-i18n="flt_all">الكل</button>
-          <button type="button" class="filter-btn" data-filter="web" data-i18n="flt_web">تصميم المواقع</button>
-          <button type="button" class="filter-btn" data-filter="graphic" data-i18n="flt_graphic">التصميم الجرافيكي</button>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card" data-category="graphic">
-            <img class="project-thumb" src="images/logoDesign.png" alt="تصميم شعار وهوية بصرية" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_logo">تصميم شعار</span>
-              <h3 data-i18n="p1_title">تصميم شعار وهوية بصرية</h3>
-              <p data-i18n="p1_desc">تصميم شعار مميز يبرز شخصية المشروع ويسهل تذكره لدى الجمهور.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="graphic">
-            <img class="project-thumb" src="images/BUSSINES CARD/الثاني.jpg" alt="تصميم بطاقة عمل احترافية" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_card">بطاقة عمل</span>
-              <h3 data-i18n="p2_title">تصميم بطاقة عمل احترافية</h3>
-              <p data-i18n="p2_desc">بطاقة تعريفية بتوزيع بصري متوازن وتفاصيل طباعية واضحة.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="graphic">
-            <img class="project-thumb" src="images/RollUp6.png" alt="تصميم بنر رول أب وهوية بصرية" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_brand">رول أب وهوية</span>
-              <h3 data-i18n="p3_title">تصميم رول أب وهوية بصرية</h3>
-              <p data-i18n="p3_desc">تصميم عرض رأسي متكامل للفعاليات والمعارض يعكس هوية العلامة التجارية.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="graphic">
-            <img class="project-thumb" src="images/YouTube.png" alt="تصميم قناة وغلاف يوتيوب" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_social">محتوى يوتيوب</span>
-              <h3 data-i18n="p4_title">تصميم قناة وغلاف يوتيوب</h3>
-              <p data-i18n="p4_desc">تصاميم بصرية مخصصة لقنوات يوتيوب لجذب المشاهدين وتوحيد الهوية.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="web">
-            <img class="project-thumb" src="images/Alryan School.jpg" alt="موقع مدرسة الريان" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_web">تصميم موقع</span>
-              <h3 data-i18n="p5_title">موقع لمدرسة الريان</h3>
-              <p data-i18n="p5_desc">موقع إلكتروني تعريفي لمدرسة الريان، يهدف إلى إبراز الهوية التعليمية للمدرسة وتوفير تجربة رقمية سهلة وتفاعلية للطلاب وأولياء الأمور، من خلال استعراض أخبار المدرسة وفعالياتها، وعرض جدول المسابقات والأنشطة المدرسية بطريقة منظمة وجذابة.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="web">
-            <img class="project-thumb" src="images/Code Saad .png" alt="منصة Code Saad" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_web">تصميم ويب</span>
-              <h3 data-i18n="p6_title">منصة Code Saad</h3>
-              <p data-i18n="p6_desc">منصة تعليمية متكاملة للمحتوى البرمجي والموارد الرقمية.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="graphic">
-            <img class="project-thumb" src="images/Award Plaque Design/المتوسطة الثانية والثمانون.png" alt="تصميم درع المتوسطة الثانية والثمانون" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_award">درع تكريمي</span>
-              <h3 data-i18n="p7_title">درع المتوسطة الثانية والثمانون</h3>
-              <p data-i18n="p7_desc">تصميم درع تذكاري رسمي بتنسيق أنيق يليق بالمناسبات والفعاليات المدرسية.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="graphic">
-            <img class="project-thumb" src="images/Award Plaque Design/Takid.png" alt="تصميم درع تكريمي Takid" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_award">درع تكريمي</span>
-              <h3 data-i18n="p8_title">تصميم درع تكريمي - Takid</h3>
-              <p data-i18n="p8_desc">تصميم درع احترافي بإخراج بصري متوازن للتكريم والتميّز.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="graphic">
-            <img class="project-thumb" src="images/Award Plaque Design/درع شكر معلمتي .png" alt="تصميم درع شكر لمعلمتي" loading="lazy" />
-            <div class="project-body">
-              <span class="project-tag" data-i18n="tag_award">درع تكريمي</span>
-              <h3 data-i18n="p9_title">تصميم درع شكر لمعلمتي</h3>
-              <p data-i18n="p9_desc">تصميم درع إهداء وتقدير بلمسات بصرية دافئة ومنسقة للطباعة.</p>
-              <button type="button" class="project-action preview-btn" data-i18n="view_details">معاينة المشروع ←</button>
-            </div>
-          </article>
-        </div>
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="servicesTitle">خدماتنا</h2>
+        <p data-i18n="servicesSubtitle">حلول بصرية ورقمية مصممة بعناية لتبرز حضورك</p>
       </div>
-    </section>
 
-    <!-- Contact & Social Media -->
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="contact_title">لنعمل معاً على مشروعك القادم</h2>
-          <p data-i18n="contact_sub">تواصل مباشرة عبر الهاتف أو واتساب أو البريد الإلكتروني أو منصات التواصل</p>
-        </div>
+      <div class="cards-grid">
+        <article class="card">
+          <h3 data-i18n="srvShieldsTitle">الدروع التذكارية والرول أب</h3>
+          <p data-i18n="srvShieldsDesc">تصميم دروع التكريم والتقاعد ولوحات الرول أب للمناسبات والفعاليات الرسمية بأسلوب متناسق وفخم.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="srvIdentityTitle">الهوية البصرية والبوسترات</h3>
+          <p data-i18n="srvIdentityDesc">بناء هويات بصرية متكاملة، بوسترات الإصدارات الخاصة، وأغلفة السجلات والتقارير بألوان متناغمة.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="srvWebTitle">تطوير مواقع الويب</h3>
+          <p data-i18n="srvWebDesc">تصميم وبناء صفحات ويب عصرية متجاوبة تدعم الاتجاهين RTL وLTR وتجربة مستخدم سلسة.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <div class="contact-grid">
-          <div class="contact-box">
-            <h3 data-i18n="contact_phone">الهاتف وواتساب</h3>
-            <a href="https://wa.me/966569060751" target="_blank" rel="noopener noreferrer">+966 56 906 0751</a>
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="portfolioTitle">معرض الأعمال</h2>
+        <p data-i18n="portfolioSubtitle">اختر تصنيفاً لاستعراض النماذج والمواصفات</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Portfolio Filters">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">الكل</button>
+        <button type="button" class="filter-btn" data-filter="shields" data-i18n="filterShields">الدروع والرول أب</button>
+        <button type="button" class="filter-btn" data-filter="posters" data-i18n="filterPosters">البوسترات والأغلفة</button>
+        <button type="button" class="filter-btn" data-filter="web" data-i18n="filterWeb">تطوير الويب</button>
+      </div>
+
+      <div id="portfolioGrid" class="portfolio-grid"></div>
+    </div>
+  </section>
+
+  <!-- Custom Order + Live Preview Section -->
+  <section id="order" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="orderTitle">نموذج طلب تصميم مع معاينة حية</h2>
+        <p data-i18n="orderSubtitle">أدخل بيانات مشروعك لمشاهدة المعاينة الفورية وتجهيز ملخص الطلب</p>
+      </div>
+
+      <div class="order-layout">
+        <form id="orderForm" class="order-form">
+          <div class="form-group">
+            <label for="clientName" data-i18n="lblName">الاسم / الجهة</label>
+            <input type="text" id="clientName" placeholder="مثال: إيهاب أبواليمن" required />
           </div>
-          <div class="contact-box">
-            <h3 data-i18n="contact_email">البريد الإلكتروني</h3>
-            <a href="mailto:eabuleyaman@gmail.com">eabuleyaman@gmail.com</a>
+
+          <div class="form-group">
+            <label for="projectType" data-i18n="lblType">نوع التصميم</label>
+            <select id="projectType">
+              <option value="shield-rollup" data-i18n="optShieldRollup">درع تذكاري + رول أب</option>
+              <option value="poster-cover" data-i18n="optPosterCover">بوستر إصدار / غلاف سجل</option>
+              <option value="web-ui" data-i18n="optWebUi">واجهة موقع إلكتروني</option>
+            </select>
           </div>
-        </div>
 
-        <div class="social-links" aria-label="Social Media Links">
-          <a href="https://www.behance.net/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" class="social-pill">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8.84 10.83c.86-.42 1.34-1.15 1.34-2.16 0-1.97-1.46-2.67-3.54-2.67H1v12h5.82c2.34 0 3.92-1.16 3.92-3.43 0-1.36-.66-2.32-1.9-2.76zM3.67 8.15h2.66c.88 0 1.44.36 1.44 1.18 0 .84-.56 1.22-1.44 1.22H3.67V8.15zm2.93 7.7H3.67v-2.85h3.05c1.04 0 1.66.44 1.66 1.42 0 .98-.62 1.43-1.78 1.43zM18.67 7.3h-4.78V5.8h4.78v1.5zm-2.38 1.6c-2.62 0-4.44 1.88-4.44 4.62 0 2.86 1.76 4.66 4.54 4.66 2.1 0 3.56-1.02 4.12-2.78h-2.24c-.28.62-.92 1.02-1.82 1.02-1.26 0-2.06-.74-2.18-2.06h6.44c.04-.24.06-.52.06-.82 0-2.62-1.74-4.22-4.48-4.22zm-2.12 3.74c.16-1.12.92-1.82 2.1-1.82 1.18 0 1.92.7 2.04 1.82h-4.14z"/></svg>
-            <span>Behance</span>
-          </a>
+          <div class="form-group">
+            <label for="headlineText" data-i18n="lblHeadline">العنوان الرئيسي أو نص التكريم</label>
+            <input type="text" id="headlineText" value="لمسة وفاء وتقدير" />
+          </div>
 
-          <a href="https://www.linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" class="social-pill">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94zM20.44 13.02c0-2.83-1.51-4.15-3.53-4.15-1.63 0-2.36.9-2.77 1.53V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.27-.66.88-1.35 1.9-1.35 1.34 0 1.88 1.02 1.88 2.52V19.5h3.38v-6.48z"/></svg>
-            <span>LinkedIn</span>
-          </a>
+          <div class="form-group">
+            <label for="detailsText" data-i18n="lblDetails">تفاصيل إضافية</label>
+            <textarea id="detailsText" rows="3">تكريم الرقيب أول / سعيدان السلمي — ١٤٤٨هـ</textarea>
+          </div>
 
-          <a href="https://github.com/ehab-mohammed98" target="_blank" rel="noopener noreferrer" class="social-pill">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.34 9.34 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.95.68 1.92v2.84c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></svg>
-            <span>GitHub</span>
-          </a>
+          <div class="form-actions">
+            <button type="button" id="copySummaryBtn" class="btn btn-gold" data-i18n="btnCopy">نسخ ملخص الطلب</button>
+            <a id="mailtoLink" href="mailto:eabuleyaman@gmail.com" class="btn btn-outline" data-i18n="btnEmail">إرسال عبر البريد</a>
+          </div>
+          <p id="copyFeedback" class="feedback-msg" aria-live="polite"></p>
+        </form>
 
-          <a href="https://www.pinterest.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" class="social-pill">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.63 7.86 6.35 9.31-.09-.79-.17-2 .03-2.86.19-.78 1.22-5.16 1.22-5.16s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.89 1.54 1.89 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.7 2.22-4.7 4.51 0 .89.34 1.85.77 2.37.09.1.1.19.07.3-.08.32-.26 1.04-.29 1.18-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.3 2.4-6.33 6.92-6.33 3.63 0 6.46 2.59 6.46 6.05 0 3.61-2.28 6.51-5.44 6.51-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.13.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
-            <span>Pinterest</span>
-          </a>
-
-          <a href="https://www.youtube.com/@YOUR_USERNAME" target="_blank" rel="noopener noreferrer" class="social-pill">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.19 28.8 28.8 0 0 0 1.96 12a28.8 28.8 0 0 0 .46 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22.04 12a28.8 28.8 0 0 0-.46-4.81zM10 15.02V8.98L15.2 12 10 15.02z"/></svg>
-            <span>YouTube</span>
-          </a>
-        </div>
+        <aside class="live-preview-box">
+          <span class="preview-tag" data-i18n="previewBadge">معاينة حية</span>
+          <div class="preview-card">
+            <div id="previewType" class="preview-kicker">درع تذكاري + رول أب</div>
+            <h3 id="previewHeadline">لمسة وفاء وتقدير</h3>
+            <p id="previewDetails">تكريم الرقيب أول / سعيدان السلمي — ١٤٤٨هـ</p>
+            <div class="preview-footer">
+              <span id="previewClient">الجهة: إيهاب للتصميم</span>
+              <span>eabuleyaman@gmail.com</span>
+            </div>
+          </div>
+        </aside>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button type="button" id="closeModalBtn" class="modal-close" aria-label="Close">✕</button>
+      <span id="modalCategory" class="badge"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <ul id="modalSpecs" class="specs-list"></ul>
+    </div>
+  </div>
 
   <!-- Footer -->
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <p data-i18n="footer_copy">&copy; 2026 Ehab Abuelyaman. جميع الحقوق محفوظة.</p>
-      <div class="footer-links">
-        <a href="#services" data-i18n="nav_services">الخدمات</a>
-        <a href="#projects" data-i18n="nav_projects">الأعمال</a>
-        <a href="#contact" data-i18n="nav_contact">تواصل معي</a>
-      </div>
+      <p data-i18n="footerCopy">© 2026 إيهاب للتصميم والهوية البصرية — جميع الحقوق محفوظة</p>
+      <a href="mailto:eabuleyaman@gmail.com">eabuleyaman@gmail.com</a>
     </div>
   </footer>
 
-  <!-- Project Lightbox Modal -->
-  <dialog id="projectModal" class="modal">
-    <div class="modal-inner">
-      <button type="button" class="modal-close" aria-label="Close">&times;</button>
-      <img id="modalImg" class="modal-img" src="" alt="" />
-      <div class="modal-pad">
-        <span id="modalTag" class="project-tag"></span>
-        <h3 id="modalTitle"></h3>
-        <p id="modalDesc" style="color: var(--text-muted);"></p>
-        <button type="button" class="btn btn-primary open-request" data-i18n="modal_order">اطلب تصميماً مشابهاً</button>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- Service Request Modal -->
-  <dialog id="requestModal" class="modal">
-    <form id="requestForm" class="modal-inner modal-pad">
-      <button type="button" class="modal-close" aria-label="Close">&times;</button>
-      <h3 data-i18n="form_title">ابدأ مشروعك الجديد</h3>
-      <p style="color: var(--text-muted); font-size: 0.92rem;" data-i18n="form_sub">
-        أدخل بياناتك وسيتم تجهيز رسالتك لإرسالها مباشرة عبر واتساب.
-      </p>
-
-      <label class="form-group">
-        <span data-i18n="form_name">الاسم الكريم</span>
-        <input type="text" id="clientName" required />
-      </label>
-
-      <label class="form-group">
-        <span data-i18n="form_service">نوع الخدمة</span>
-        <select id="serviceType">
-          <option value="Website Design & Development">تصميم وتطوير موقع إلكتروني</option>
-          <option value="Brand Identity & Logo">تصميم شعار وهوية بصرية</option>
-          <option value="Social Media & Print">تصاميم سوشيال ميديا ومطبوعات</option>
-        </select>
-      </label>
-
-      <label class="form-group">
-        <span data-i18n="form_notes">تفاصيل المشروع</span>
-        <textarea id="projectNotes" rows="3" required></textarea>
-      </label>
-
-      <button type="submit" class="btn btn-primary" data-i18n="form_submit">إرسال عبر واتساب</button>
-    </form>
-  </dialog>
-
-  <script src="script.js" defer></script>
+  <!-- External Script -->
+  <script src="script.js"></script>
 </body>
 </html>
