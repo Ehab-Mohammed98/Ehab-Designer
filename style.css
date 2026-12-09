@@ -29,7 +29,6 @@ body {
   line-height: 1.6;
 }
 
-/* شريط تمرير مخصص */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -267,6 +266,8 @@ html[dir="ltr"] .nav-links a.active::after {
   text-decoration: none;
   padding: 0.8rem 1.9rem;
   border-radius: 10px;
+  border: none;
+  cursor: pointer;
   font-weight: 700;
   font-size: 0.95rem;
   box-shadow: var(--shadow-glow);
@@ -723,7 +724,234 @@ html[dir="ltr"] .project-tag {
 }
 
 /* ========================
-   6. حركات الظهور والنافذة المنبثقة
+   6. قسم نبذة عني (About)
+======================== */
+.about {
+  padding: 5.5rem 5%;
+  border-top: 1px solid var(--border-color);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-text {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.85;
+  margin-bottom: 1.8rem;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.highlight-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.highlight-box strong {
+  color: var(--primary-color);
+  font-size: 0.98rem;
+}
+
+.highlight-box span {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.skills-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1.8rem;
+}
+
+.skills-heading {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+  color: var(--accent-color);
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.skills-tags span {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.22);
+  color: var(--text-main);
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  direction: ltr;
+}
+
+/* ========================
+   7. قسم تواصل معي (Contact)
+======================== */
+.contact {
+  padding: 5.5rem 5%;
+  border-top: 1px solid var(--border-color);
+  background: radial-gradient(circle at 80% 70%, rgba(16, 185, 129, 0.06), transparent 50%);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.contact-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 1.4rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.contact-icon {
+  font-size: 1.4rem;
+  background: rgba(16, 185, 129, 0.12);
+  padding: 0.65rem;
+  border-radius: 10px;
+}
+
+.contact-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.contact-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.copy-btn {
+  margin-top: 0.6rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border-color);
+  color: var(--primary-color);
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.copy-btn:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.contact-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  background: rgba(11, 17, 15, 0.8);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  color: var(--text-main);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--primary-color);
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.form-status {
+  font-size: 0.88rem;
+  color: var(--primary-color);
+  text-align: center;
+  min-height: 1.2rem;
+}
+
+/* ========================
+   8. الفوتر (Footer)
+======================== */
+.footer {
+  border-top: 1px solid var(--border-color);
+  padding: 1.8rem 5%;
+  background: rgba(8, 12, 11, 0.95);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.copyright {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--primary-color);
+}
+
+/* ========================
+   9. حركات الظهور والنافذة المنبثقة
 ======================== */
 .reveal {
   opacity: 0;
@@ -739,7 +967,7 @@ html[dir="ltr"] .project-tag {
 .project-modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.75);
+  background: rgba(0, 0, 0, 0.78);
   backdrop-filter: blur(6px);
   display: none;
   place-items: center;
@@ -755,11 +983,11 @@ html[dir="ltr"] .project-tag {
   background: #121b18;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 16px;
-  max-width: 520px;
+  max-width: 560px;
   width: 100%;
-  padding: 1.8rem;
+  overflow: hidden;
   position: relative;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.65);
   animation: modalFade 0.25s ease;
 }
 
@@ -770,21 +998,33 @@ html[dir="ltr"] .project-tag {
 
 .modal-close {
   position: absolute;
-  top: 14px;
-  left: 14px;
-  background: rgba(255, 255, 255, 0.06);
-  border: none;
+  top: 12px;
+  left: 12px;
+  background: rgba(11, 17, 15, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   color: var(--text-main);
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   border-radius: 8px;
   cursor: pointer;
   font-size: 1rem;
+  z-index: 2;
 }
 
 html[dir="ltr"] .modal-close {
   left: auto;
-  right: 14px;
+  right: 12px;
+}
+
+.modal-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.modal-body {
+  padding: 1.6rem;
 }
 
 .modal-tag {
@@ -796,9 +1036,9 @@ html[dir="ltr"] .modal-close {
 }
 
 .modal-title {
-  font-size: 1.4rem;
+  font-size: 1.35rem;
   font-weight: 800;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.7rem;
 }
 
 .modal-desc {
@@ -809,11 +1049,16 @@ html[dir="ltr"] .modal-close {
 }
 
 /* ========================
-   7. التجاوب مع الشاشات (Responsive)
+   10. التجاوب مع الشاشات (Responsive)
 ======================== */
 @media (max-width: 900px) {
-  .hero-container {
+  .hero-container,
+  .about-grid,
+  .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero-container {
     text-align: center;
   }
 
@@ -856,5 +1101,9 @@ html[dir="ltr"] .modal-close {
 
   .cta-btn {
     display: none;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
   }
 }
