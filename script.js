@@ -1,4 +1,11 @@
-// 1. فتح وإغلاق قائمة الجوال
+// 1. ضبط أيقونة الشعار تلقائياً لضمان عرضها بشكل سليم
+const logoBadge = document.querySelector('.logo-badge');
+if (logoBadge && !logoBadge.textContent.trim()) {
+  logoBadge.textContent = '</>';
+}
+
+// 2. قائمة الجوال وتأثير الهيدر عند التمرير
+const header = document.querySelector('.header');
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
@@ -14,24 +21,20 @@ document.querySelectorAll('.nav-links a').forEach(link => {
   });
 });
 
-// 2. التمرير السلس وتحديث الرابط النشط في الهيدر
+// 3. تحديث الرابط النشط في الهيدر وتقليص الهيدر عند التمرير
 const sections = document.querySelectorAll('section[id]');
 const navItems = document.querySelectorAll('.nav-links a');
 
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth' });
-    }
-  });
-});
-
 window.addEventListener('scroll', () => {
+  if (window.scrollY > 40) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+
   let current = '';
   sections.forEach(section => {
-    const sectionTop = section.offsetTop - 120;
+    const sectionTop = section.offsetTop - 130;
     if (window.scrollY >= sectionTop) {
       current = section.getAttribute('id');
     }
@@ -45,7 +48,7 @@ window.addEventListener('scroll', () => {
   });
 });
 
-// 3. فلترة المشاريع حسب التصنيف
+// 4. فلترة المشاريع حسب التصنيف
 const filterButtons = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.project-card');
 
@@ -67,7 +70,57 @@ filterButtons.forEach(button => {
   });
 });
 
-// 4. تبديل اللغة (عربي / إنجليزي)
+// 5. نافذة منبثقة لعرض تفاصيل المشروع عند الضغط على "التفاصيل"
+const modalBackdrop = document.createElement('div');
+modalBackdrop.className = 'project-modal-backdrop';
+modalBackdrop.innerHTML = `
+  <div class="project-modal" role="dialog" aria-modal="true">
+    <button class="modal-close" aria-label="إغلاق">✕</button>
+    <span class="modal-tag"></span>
+    <h3 class="modal-title"></h3>
+    <p class="modal-desc"></p>
+    <div class="project-tools modal-tools"></div>
+  </div>
+`;
+document.body.appendChild(modalBackdrop);
+
+const closeModal = () => modalBackdrop.classList.remove('open');
+modalBackdrop.querySelector('.modal-close').addEventListener('click', closeModal);
+modalBackdrop.addEventListener('click', (e) => {
+  if (e.target === modalBackdrop) closeModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
+
+document.querySelectorAll('.link-details').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    const card = btn.closest('.project-card');
+    modalBackdrop.querySelector('.modal-tag').textContent = card.querySelector('.project-tag').textContent;
+    modalBackdrop.querySelector('.modal-title').textContent = card.querySelector('.project-title').textContent;
+    modalBackdrop.querySelector('.modal-desc').textContent = card.querySelector('.project-summary').textContent;
+    modalBackdrop.querySelector('.modal-tools').innerHTML = card.querySelector('.project-tools').innerHTML;
+    modalBackdrop.classList.add('open');
+  });
+});
+
+// 6. حركة ظهور ناعمة للبطاقات والأقسام أثناء التمرير
+const revealElements = document.querySelectorAll('.project-card, .service-card, .step-item, .visual-card');
+revealElements.forEach(el => el.classList.add('reveal'));
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+revealElements.forEach(el => observer.observe(el));
+
+// 7. تبديل اللغة (عربي / إنجليزي)
 const langToggle = document.getElementById('langToggle');
 let currentLang = 'ar';
 
