@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>معرض الأعمال الشخصي</title>
+  <title>إيهاب أبواليمن | معرض الأعمال الشخصي</title>
   
   <!-- خط Cairo من Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,15 +15,14 @@
 </head>
 <body>
 
+  <!-- 1. الهيدر (Header) -->
   <header class="header">
     <div class="nav-container">
-      <!-- الشعار -->
       <a href="#home" class="logo">
         <span class="logo-badge"></></span>
         <span>ايهاب ابواليمن</span>
       </a>
 
-      <!-- روابط التنقل -->
       <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="active">الرئيسية</a></li>
         <li><a href="#projects">المشاريع</a></li>
@@ -32,7 +31,6 @@
         <li><a href="#contact">تواصل معي</a></li>
       </ul>
 
-      <!-- الأزرار -->
       <div class="nav-actions">
         <button class="lang-btn" id="langToggle" title="تغيير اللغة">EN</button>
         <a href="#contact" class="cta-btn">اطلب مشروعك</a>
@@ -40,7 +38,8 @@
       </div>
     </div>
   </header>
-<!-- قسم الواجهة الرئيسية (Hero Section) -->
+
+  <!-- 2. الواجهة الرئيسية (Hero Section) -->
   <section id="home" class="hero">
     <div class="hero-container">
       <div class="hero-content">
@@ -59,7 +58,6 @@
           <a href="#contact" class="btn-secondary">تواصل معي</a>
         </div>
 
-        <!-- إحصائيات سريعة -->
         <div class="hero-stats">
           <div class="stat-item">
             <span class="stat-number">+25</span>
@@ -78,7 +76,6 @@
         </div>
       </div>
 
-      <!-- بطاقة بصرية جانبية تعبر عن التخصصات -->
       <div class="hero-visual">
         <div class="visual-card">
           <div class="card-header">
@@ -97,7 +94,7 @@
     </div>
   </section>
 
-<!-- قسم معرض المشاريع (Projects Section) -->
+  <!-- 3. قسم معرض المشاريع (Projects Section) -->
   <section id="projects" class="projects">
     <div class="section-container">
       <div class="section-header">
@@ -106,7 +103,6 @@
         <p class="section-desc">نماذج متنوعة تجمع بين برمجة الواجهات، تصميم الهويات البصرية، والمطبوعات التجارية.</p>
       </div>
 
-      <!-- أزرار الفلترة -->
       <div class="filter-buttons">
         <button class="filter-btn active" data-filter="all">الكل</button>
         <button class="filter-btn" data-filter="web">تطوير الويب</button>
@@ -114,13 +110,12 @@
         <button class="filter-btn" data-filter="print">المطبوعات والفعاليات</button>
       </div>
 
-      <!-- شبكة المشاريع -->
       <div class="projects-grid">
         
         <!-- مشروع 1: تطوير ويب -->
         <article class="project-card" data-category="web">
           <div class="project-image">
-            <img src="https://placehold.co/600x400/182421/10b981?text=Web+Project" alt="منصة خدمات لوجستية">
+            <img src="images/project-1.jpg" onerror="this.src='https://placehold.co/600x400/182421/10b981?text=Web+Project'" alt="منصة خدمات التوصيل السريع" loading="lazy">
             <span class="project-tag">تطوير الويب</span>
           </div>
           <div class="project-info">
@@ -141,7 +136,7 @@
         <!-- مشروع 2: تطوير ويب -->
         <article class="project-card" data-category="web">
           <div class="project-image">
-            <img src="https://placehold.co/600x400/182421/f59e0b?text=School+Portal" alt="بوابة تعليمية">
+            <img src="images/project-2.jpg" onerror="this.src='https://placehold.co/600x400/182421/f59e0b?text=School+Portal'" alt="الموقع التعريفي وبوابة التسجيل" loading="lazy">
             <span class="project-tag">تطوير الويب</span>
           </div>
           <div class="project-info">
@@ -162,7 +157,7 @@
         <!-- مشروع 3: هويات بصرية -->
         <article class="project-card" data-category="branding">
           <div class="project-image">
-            <img src="https://placehold.co/600x400/182421/10b981?text=Brand+Identity" alt="هوية بصرية">
+            <img src="images/project-3.jpg" onerror="this.src='https://placehold.co/600x400/182421/10b981?text=Brand+Identity'" alt="هوية بصرية متكاملة" loading="lazy">
             <span class="project-tag">الهويات البصرية</span>
           </div>
           <div class="project-info">
@@ -173,7 +168,7 @@
               <span>Brand Guidelines</span>
             </div>
             <div class="project-links">
-              <a href="#" class="link-demo">عرض الهوية ↗</a>
+              <a href="#" target="_blank" class="link-demo">عرض الهوية ↗</a>
               <a href="#" class="link-details">التفاصيل</a>
             </div>
           </div>
@@ -182,7 +177,7 @@
         <!-- مشروع 4: مطبوعات وفعاليات -->
         <article class="project-card" data-category="print">
           <div class="project-image">
-            <img src="https://placehold.co/600x400/182421/f59e0b?text=Event+Materials" alt="مطبوعات وفعاليات">
+            <img src="images/project-4.jpg" onerror="this.src='https://placehold.co/600x400/182421/f59e0b?text=Event+Materials'" alt="دروع تذكارية وبنرات المعارض" loading="lazy">
             <span class="project-tag">المطبوعات والفعاليات</span>
           </div>
           <div class="project-info">
@@ -194,16 +189,17 @@
               <span>Shields</span>
             </div>
             <div class="project-links">
-              <a href="#" class="link-demo">عرض النماذج ↗</a>
+              <a href="#" target="_blank" class="link-demo">عرض النماذج ↗</a>
               <a href="#" class="link-details">التفاصيل</a>
             </div>
           </div>
         </article>
+
       </div>
     </div>
   </section>
 
-<!-- قسم الخدمات (Services Section) -->
+  <!-- 4. قسم الخدمات (Services Section) -->
   <section id="services" class="services">
     <div class="section-container">
       <div class="section-header">
@@ -212,9 +208,7 @@
         <p class="section-desc">أساعد الأفراد والشركات على بناء حضور رقمي وبصري قوي من الفكرة وحتى الإطلاق.</p>
       </div>
 
-      <!-- شبكة بطاقات الخدمات -->
       <div class="services-grid">
-        
         <div class="service-card">
           <div class="service-icon">💻</div>
           <h3 class="service-title">تصميم وتطوير مواقع الويب</h3>
@@ -238,10 +232,8 @@
           <h3 class="service-title">اختبار الجودة وتجربة المستخدم</h3>
           <p class="service-desc">فحص المواقع والتطبيقات للتأكد من خلوها من الأخطاء البرمجية وسلاسة التصفح وفق معايير الجودة.</p>
         </div>
-
       </div>
 
-      <!-- شريط منهجية العمل -->
       <div class="workflow-box">
         <h3 class="workflow-heading">منهجية العمل في 4 خطوات</h3>
         <div class="workflow-steps">
@@ -267,10 +259,113 @@
           </div>
         </div>
       </div>
-
     </div>
   </section>
-  
+
+  <!-- 5. قسم نبذة عني (About Section) -->
+  <section id="about" class="about">
+    <div class="section-container about-grid">
+      <div class="about-content">
+        <span class="section-subtitle">من أنا؟</span>
+        <h2 class="section-title">أجمع بين الدقة التقنية والإبداع البصري</h2>
+        <p class="about-text">
+          أنا إيهاب أبواليمن، متخصص في تقنية المعلومات وتصميم وتطوير الويب والهويات البصرية. أؤمن بأن نجاح أي مشروع يبدأ من الانطباع الأول، لذلك أحرص على تقديم حلول متكاملة تجمع بين جمالية التصميم، وضوح الرسالة، وسلاسة الأداء.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-box">
+            <strong>التركيز على التفاصيل</strong>
+            <span>اهتمام دقيق بالتناسق اللوني والخطوط وتجربة المستخدم.</span>
+          </div>
+          <div class="highlight-box">
+            <strong>معايير الجودة</strong>
+            <span>اختبار مستمر للمشاريع لضمان الأداء السريع والتوافق التام.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-box">
+        <h3 class="skills-heading">المهارات والأدوات</h3>
+        <div class="skills-tags">
+          <span>HTML5 & CSS3</span>
+          <span>JavaScript (ES6+)</span>
+          <span>Responsive Web Design</span>
+          <span>UI / UX Design</span>
+          <span>Brand Identity</span>
+          <span>Print & Exhibition Design</span>
+          <span>Software QA Testing</span>
+          <span>Content & Technical Writing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. قسم تواصل معي (Contact Section) -->
+  <section id="contact" class="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-subtitle">لنبدأ العمل معاً</span>
+        <h2 class="section-title">تواصل معي</h2>
+        <p class="section-desc">هل لديك فكرة مشروع أو استفسار؟ يسعدني تواصلك لمناقشة التفاصيل.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <h4>البريد الإلكتروني</h4>
+              <p id="emailText">eabuleyaman@gmail.com</p>
+              <button type="button" class="copy-btn" id="copyEmailBtn">نسخ البريد</button>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-icon">🌐</span>
+            <div>
+              <h4>العمل عن بُعد والتعاون</h4>
+              <p>متاح لتنفيذ مشاريع المواقع والهويات البصرية للأفراد والشركات.</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="senderName" placeholder="الاسم الكامل" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="senderEmail" placeholder="البريد الإلكتروني" required>
+          </div>
+          <div class="form-group">
+            <select id="projectType">
+              <option value="تطوير موقع ويب">تطوير موقع ويب</option>
+              <option value="تصميم هوية بصرية">تصميم هوية بصرية</option>
+              <option value="مطبوعات وفعاليات">مطبوعات وفعاليات</option>
+              <option value="استفسار آخر">استفسار آخر</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="senderMessage" rows="4" placeholder="اكتب تفاصيل مشروعك هنا..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary submit-btn">إرسال الرسالة</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. الفوتر (Footer) -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="copyright">© 2026 إيهاب أبواليمن. جميع الحقوق محفوظة.</p>
+      <div class="footer-links">
+        <a href="#home">الرئيسية</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#services">الخدمات</a>
+        <a href="#contact">تواصل معي</a>
+      </div>
+    </div>
+  </footer>
+
   <!-- ربط ملف الجافاسكريبت الخارجي -->
   <script src="script.js"></script>
 </body>
