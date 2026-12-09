@@ -1,10 +1,4 @@
-// 1. ضبط أيقونة الشعار تلقائياً لضمان عرضها بشكل سليم
-const logoBadge = document.querySelector('.logo-badge');
-if (logoBadge && !logoBadge.textContent.trim()) {
-  logoBadge.textContent = '</>';
-}
-
-// 2. قائمة الجوال وتأثير الهيدر عند التمرير
+// 1. قائمة الجوال وتأثير الهيدر عند التمرير
 const header = document.querySelector('.header');
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
@@ -21,7 +15,7 @@ document.querySelectorAll('.nav-links a').forEach(link => {
   });
 });
 
-// 3. تحديث الرابط النشط في الهيدر وتقليص الهيدر عند التمرير
+// 2. تحديث الرابط النشط وتقليص الهيدر أثناء التمرير
 const sections = document.querySelectorAll('section[id]');
 const navItems = document.querySelectorAll('.nav-links a');
 
@@ -48,7 +42,7 @@ window.addEventListener('scroll', () => {
   });
 });
 
-// 4. فلترة المشاريع حسب التصنيف
+// 3. فلترة المشاريع حسب التصنيف
 const filterButtons = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.project-card');
 
@@ -70,16 +64,19 @@ filterButtons.forEach(button => {
   });
 });
 
-// 5. نافذة منبثقة لعرض تفاصيل المشروع عند الضغط على "التفاصيل"
+// 4. نافذة منبثقة لعرض صورة وتفاصيل المشروع
 const modalBackdrop = document.createElement('div');
 modalBackdrop.className = 'project-modal-backdrop';
 modalBackdrop.innerHTML = `
   <div class="project-modal" role="dialog" aria-modal="true">
     <button class="modal-close" aria-label="إغلاق">✕</button>
-    <span class="modal-tag"></span>
-    <h3 class="modal-title"></h3>
-    <p class="modal-desc"></p>
-    <div class="project-tools modal-tools"></div>
+    <img class="modal-img" src="" alt="">
+    <div class="modal-body">
+      <span class="modal-tag"></span>
+      <h3 class="modal-title"></h3>
+      <p class="modal-desc"></p>
+      <div class="project-tools modal-tools"></div>
+    </div>
   </div>
 `;
 document.body.appendChild(modalBackdrop);
@@ -97,6 +94,11 @@ document.querySelectorAll('.link-details').forEach(btn => {
   btn.addEventListener('click', (e) => {
     e.preventDefault();
     const card = btn.closest('.project-card');
+    const imgEl = card.querySelector('.project-image img');
+    const modalImg = modalBackdrop.querySelector('.modal-img');
+    
+    modalImg.src = imgEl.src;
+    modalImg.alt = imgEl.alt;
     modalBackdrop.querySelector('.modal-tag').textContent = card.querySelector('.project-tag').textContent;
     modalBackdrop.querySelector('.modal-title').textContent = card.querySelector('.project-title').textContent;
     modalBackdrop.querySelector('.modal-desc').textContent = card.querySelector('.project-summary').textContent;
@@ -105,8 +107,40 @@ document.querySelectorAll('.link-details').forEach(btn => {
   });
 });
 
-// 6. حركة ظهور ناعمة للبطاقات والأقسام أثناء التمرير
-const revealElements = document.querySelectorAll('.project-card, .service-card, .step-item, .visual-card');
+// 5. نسخ البريد الإلكتروني ونموذج التواصل
+const copyEmailBtn = document.getElementById('copyEmailBtn');
+const emailText = document.getElementById('emailText');
+
+copyEmailBtn.addEventListener('click', () => {
+  navigator.clipboard.writeText(emailText.textContent.trim());
+  const originalText = copyEmailBtn.textContent;
+  copyEmailBtn.textContent = currentLang === 'ar' ? 'تم النسخ ✓' : 'Copied ✓';
+  setTimeout(() => {
+    copyEmailBtn.textContent = originalText;
+  }, 2000);
+});
+
+const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+
+contactForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('senderName').value;
+  const type = document.getElementById('projectType').value;
+  const message = document.getElementById('senderMessage').value;
+
+  const subject = encodeURIComponent(`طلب مشروع (${type}) - من ${name}`);
+  const body = encodeURIComponent(message);
+  window.location.href = `mailto:eabuleyaman@gmail.com?subject=${subject}&body=${body}`;
+
+  formStatus.textContent = currentLang === 'ar'
+    ? 'جاري فتح تطبيق البريد لإرسال رسالتك...'
+    : 'Opening your email client to send the message...';
+  contactForm.reset();
+});
+
+// 6. حركة ظهور ناعمة أثناء التمرير
+const revealElements = document.querySelectorAll('.project-card, .service-card, .step-item, .visual-card, .about-content, .skills-box, .contact-card, .contact-form');
 revealElements.forEach(el => el.classList.add('reveal'));
 
 const observer = new IntersectionObserver((entries) => {
@@ -163,7 +197,17 @@ const translations = {
       'رسم التصور البصري وتجربة المستخدم المناسبة.',
       'تحويل التصاميم إلى واقع رقمي أو مطبوع بجودة عالية.',
       'مراجعة شاملة لضمان الجودة وتسليم كافة الملفات.'
-    ]
+    ],
+    aboutSub: 'من أنا؟',
+    aboutTitle: 'أجمع بين الدقة التقنية والإبداع البصري',
+    aboutText: 'أنا إيهاب أبواليمن، متخصص في تقنية المعلومات وتصميم وتطوير الويب والهويات البصرية. أؤمن بأن نجاح أي مشروع يبدأ من الانطباع الأول، لذلك أحرص على تقديم حلول متكاملة تجمع بين جمالية التصميم، وضوح الرسالة، وسلاسة الأداء.',
+    skillsHeading: 'المهارات والأدوات',
+    contactSub: 'لنبدأ العمل معاً',
+    contactTitle: 'تواصل معي',
+    contactDesc: 'هل لديك فكرة مشروع أو استفسار؟ يسعدني تواصلك لمناقشة التفاصيل.',
+    copyBtn: 'نسخ البريد',
+    submitBtn: 'إرسال الرسالة',
+    copyright: '© 2026 إيهاب أبواليمن. جميع الحقوق محفوظة.'
   },
   en: {
     dir: 'ltr',
@@ -203,7 +247,17 @@ const translations = {
       'Crafting the visual concept and intuitive user flow.',
       'Turning designs into high-quality web or print outputs.',
       'Thorough quality assurance review and final handover.'
-    ]
+    ],
+    aboutSub: 'About Me',
+    aboutTitle: 'Combining Technical Precision with Visual Creativity',
+    aboutText: 'I am Ehab Abuleyaman, an IT specialist focused on web design, front-end development, and visual branding. I believe every successful project starts with a strong first impression, delivering clean, responsive, and memorable results.',
+    skillsHeading: 'Skills & Tools',
+    contactSub: "Let's Work Together",
+    contactTitle: 'Contact Me',
+    contactDesc: 'Have a project idea or inquiry? Feel free to reach out and discuss the details.',
+    copyBtn: 'Copy Email',
+    submitBtn: 'Send Message',
+    copyright: '© 2026 Ehab Abuleyaman. All Rights Reserved.'
   }
 };
 
@@ -257,4 +311,16 @@ langToggle.addEventListener('click', () => {
   document.querySelectorAll('.step-desc').forEach((el, index) => {
     if (t.stepDescs[index]) el.textContent = t.stepDescs[index];
   });
+
+  document.querySelector('.about .section-subtitle').textContent = t.aboutSub;
+  document.querySelector('.about .section-title').textContent = t.aboutTitle;
+  document.querySelector('.about-text').textContent = t.aboutText;
+  document.querySelector('.skills-heading').textContent = t.skillsHeading;
+
+  document.querySelector('.contact .section-subtitle').textContent = t.contactSub;
+  document.querySelector('.contact .section-title').textContent = t.contactTitle;
+  document.querySelector('.contact .section-desc').textContent = t.contactDesc;
+  copyEmailBtn.textContent = t.copyBtn;
+  document.querySelector('.submit-btn').textContent = t.submitBtn;
+  document.querySelector('.copyright').textContent = t.copyright;
 });
