@@ -324,3 +324,10 @@ langToggle.addEventListener('click', () => {
   document.querySelector('.submit-btn').textContent = t.submitBtn;
   document.querySelector('.copyright').textContent = t.copyright;
 });
+// فتح نافذة التفاصيل عند النقر على صورة المشروع أيضاً
+document.querySelectorAll('.project-image img').forEach(img => {
+  img.addEventListener('click', () => {
+    const detailsBtn = img.closest('.project-card')?.querySelector('.link-details');
+    if (detailsBtn) detailsBtn.click();
+  });
+});
